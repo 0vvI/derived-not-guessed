@@ -1,0 +1,30 @@
+```json
+{
+  "total_mass_kg": 0.9,
+  "wheel_mass_kg": 0.025,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 120,
+      "damping_N_s_per_m": 4.2,
+      "springref_m": -0.0122625,
+      "bump_m": 0.009,
+      "droop_m": 0.011
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 90,
+      "damping_N_s_per_m": 3.15,
+      "springref_m": -0.0122625,
+      "bump_m": 0.009,
+      "droop_m": 0.011
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 90,
+      "damping_N_s_per_m": 3.15,
+      "springref_m": -0.0122625,
+      "bump_m": 0.009,
+      "droop_m": 0.011
+    }
+  },
+  "rationale": "The 0.75 kg sprung mass is distributed 40/30/30 percent across the front, middle and rear axles, with negative spring references providing the preload required for static equilibrium at q = 0. The 20 mm total suspension travel and approximately 0.5 damping ratio provide compliant off-road articulation with controlled, visually convincing body motion."
+}
+```

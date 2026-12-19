@@ -1,0 +1,21 @@
+seen: olive, olive, olive, olive
+```json
+{
+  "total_mass_kg": 40000,
+  "gear_unsprung_mass_kg": {
+    "nose": 200,
+    "main": 500
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 227800,
+    "damping_N_s_per_m": 75000,
+    "springref_m": -0.168
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1694800,
+    "damping_N_s_per_m": 250000,
+    "springref_m": -0.101
+  },
+  "rationale": "A 28 m twin-engine heavy bomber with 1.6 m main tires has a typical landing mass of 40,000 kg (38,800 kg sprung), and setting springref at full extension with stiffnesses matched to the 10%/90% static weight split holds q = 0 at rest while avoiding airborne preload bounce. Damping ratios around 0.75 in heave and 0.53 in pitch absorb a 3.05 m/s touchdown well within the 0.302 m main and 0.504 m nose strokes and settle rapidly without rebound."
+}
+```

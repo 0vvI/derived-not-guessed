@@ -1,0 +1,30 @@
+```json
+{
+  "total_mass_kg": 12000,
+  "wheel_mass_kg": 200,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 129600,
+      "damping_N_s_per_m": 11000,
+      "springref_m": -0.14715,
+      "bump_m": 0.16,
+      "droop_m": 0.14
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 115200,
+      "damping_N_s_per_m": 9800,
+      "springref_m": -0.14715,
+      "bump_m": 0.16,
+      "droop_m": 0.14
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 115200,
+      "damping_N_s_per_m": 9800,
+      "springref_m": -0.14715,
+      "bump_m": 0.16,
+      "droop_m": 0.14
+    }
+  },
+  "rationale": "A 12000 kg expedition truck with 10800 kg of sprung mass and a 36/32/32 percent sprung load distribution gives realistic heavy-duty off-road suspension parameters. Negative spring references balance the static sprung weight at q = 0 under 9.81 m/s² gravity, while 300 mm of total travel and approximately 35 percent critical damping provide compliant, controlled off-road motion."
+}
+```

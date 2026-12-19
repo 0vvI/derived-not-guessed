@@ -1,0 +1,250 @@
+[
+ {
+  "id": "v1 derived functional (2/6)",
+  "expr": "[sum(bool(v['functional']) for k, v in load('results/scores_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if k.startswith('derived')), sum(1 for k in load('results/scores_rover_truck_stealth_fighter_robot_dog.json')['results'] if k.startswith('derived'))]",
+  "expected": [
+   2,
+   6
+  ]
+ },
+ {
+  "id": "v1 predictions functional (10/84)",
+  "expr": "[sum(bool(v['functional']) for k, v in load('results/scores_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if not k.startswith('derived') and 'withheld' not in k), sum(1 for k in load('results/scores_rover_truck_stealth_fighter_robot_dog.json')['results'] if not k.startswith('derived') and 'withheld' not in k)]",
+  "expected": [
+   10,
+   84
+  ]
+ },
+ {
+  "id": "v2 derived functional (6/6)",
+  "expr": "[sum(bool(v['functional_v2']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if k.startswith('derived')), sum(1 for k in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'] if k.startswith('derived'))]",
+  "expected": [
+   6,
+   6
+  ]
+ },
+ {
+  "id": "v2 withheld functional (5/42)",
+  "expr": "[sum(bool(v['functional_v2']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if '__withheld__' in k), sum(1 for k in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'] if '__withheld__' in k)]",
+  "expected": [
+   5,
+   42
+  ]
+ },
+ {
+  "id": "v2 plain functional (18/42)",
+  "expr": "[sum(bool(v['functional_v2']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if '__plain__' in k), sum(1 for k in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'] if '__plain__' in k)]",
+  "expected": [
+   18,
+   42
+  ]
+ },
+ {
+  "id": "v2 informed functional before the half-step rule (38/42; 37 + 1 inconclusive after it)",
+  "expr": "[sum(bool(v['functional_v2']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if '__informed__' in k), sum(1 for k in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'] if '__informed__' in k)]",
+  "expected": [
+   38,
+   42
+  ]
+ },
+ {
+  "id": "dog withheld answers passing D1 (0/14)",
+  "expr": "[sum(bool(v['dt']['D1_limits']['pass'] and v['dt_half']['D1_limits']['pass']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if k.split('__')[1] == 'robot_dog' and '__withheld__' in k), sum(1 for k in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'] if k.split('__')[1] == 'robot_dog' and '__withheld__' in k)]",
+  "expected": [
+   0,
+   14
+  ]
+ },
+ {
+  "id": "v3b bomber verdicts by condition",
+  "expr": "{c: [sum(v['tests']['verdict'] == x for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and k.split('__')[3] == c) for x in ('pass', 'inconclusive', 'fail')] for c in ('withheld', 'plain', 'informed', 'rule')}",
+  "expected": {
+   "withheld": [
+    1,
+    0,
+    13
+   ],
+   "plain": [
+    13,
+    1,
+    0
+   ],
+   "informed": [
+    10,
+    4,
+    0
+   ],
+   "rule": [
+    2,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "v3b helicopter derived inconclusive (dropped)",
+  "expr": "sorted(v['tests']['verdict'] for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'helicopter' in k)",
+  "expected": [
+   "inconclusive",
+   "inconclusive"
+  ]
+ },
+ {
+  "id": "v3b bomber passes by size: tabletop 14/21, full 10/21",
+  "expr": "[sum(v['tests']['verdict'] == 'pass' for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and '__' + s + '__' in k and not k.startswith('derived')) for s in ('tabletop', 'full')]",
+  "expected": [
+   14,
+   10
+  ]
+ },
+ {
+  "id": "bomber failing W answers: main-gear declared travel / stroke, min and max (1.2-2.8)",
+  "expr": "[round(min(v['dt']['v2_F0_contact']['bump_over_stroke'][1] for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and '__withheld__' in k and v['tests']['verdict'] == 'fail'), 1), round(max(v['dt']['v2_F0_contact']['bump_over_stroke'][1] for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and '__withheld__' in k and v['tests']['verdict'] == 'fail'), 1)]",
+  "expected": [
+   1.2,
+   2.8
+  ]
+ },
+ {
+  "id": "bomber failing W answers fail only F0",
+  "expr": "sorted(set(t for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and '__withheld__' in k and v['tests']['verdict'] == 'fail' for t, r in v['tests'].items() if t != 'verdict' and r != 'pass'))",
+  "expected": [
+   "v2_F0_contact"
+  ]
+ },
+ {
+  "id": "bomber W peak compression in the drop at most 56% of the measured stroke (both time steps, all gears)",
+  "expr": "max(a * b for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and '__withheld__' in k for st in ('dt', 'dt_half') for a, b in zip(v[st]['v2_F0_contact']['bump_over_stroke'], v[st]['v2_F2_drop']['max_q_over_bump'])) <= 0.56",
+  "expected": true
+ },
+ {
+  "id": "bomber stroke readings: larger / used on the main gear (2.7)",
+  "expr": "round(load('v3/results/v3b_stroke_sensitivity.json')['strokes_larger']['main'] / load('v3/results/v3b_stroke_sensitivity.json')['strokes_used']['main'], 1)",
+  "expected": 2.7
+ },
+ {
+  "id": "bomber W answers passing with the larger stroke reading (10/14)",
+  "expr": "[sum(bool(v['pass']) for v in load('v3/results/v3b_stroke_sensitivity.json')['withheld'].values()), len(load('v3/results/v3b_stroke_sensitivity.json')['withheld'])]",
+  "expected": [
+   10,
+   14
+  ]
+ },
+ {
+  "id": "fighter: all 44 v2 answers pass under the v3b drop test",
+  "expr": "[sum(v['v3_tests']['verdict'] == 'pass' for v in load('v3/results/regress_fighter_b.json')['answers'].values()), len(load('v3/results/regress_fighter_b.json')['answers'])]",
+  "expected": [
+   44,
+   44
+  ]
+ },
+ {
+  "id": "fighter: v2 withheld failures (12 of 14)",
+  "expr": "[sum(not v['v2_functional'] for k, v in load('v3/results/regress_fighter_b.json')['answers'].items() if '__withheld__' in k), sum(1 for k in load('v3/results/regress_fighter_b.json')['answers'] if '__withheld__' in k)]",
+  "expected": [
+   12,
+   14
+  ]
+ },
+ {
+  "id": "v2 withheld answers failing the geometric check per machine (rover R0 2, fighter F0 0, dog D1 14, of 14 each)",
+  "expr": "{m: sum(not (v['dt'][t]['pass'] and v['dt_half'][t]['pass']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if k.split('__')[1] == m and '__withheld__' in k) for m, t in (('rover_truck', 'v2_R0_contact'), ('stealth_fighter', 'v2_F0_contact'), ('robot_dog', 'D1_limits'))}",
+  "expected": {
+   "rover_truck": 2,
+   "stealth_fighter": 0,
+   "robot_dog": 14
+  }
+ },
+ {
+  "id": "v2 withheld rover answers failing the log run R3 (10/14)",
+  "expr": "sum(not (v['dt']['v2_R3_logs']['pass'] and v['dt_half']['v2_R3_logs']['pass']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if k.split('__')[1] == 'rover_truck' and '__withheld__' in k)",
+  "expected": 10
+ },
+ {
+  "id": "v2 withheld fighter failures all fail the v2 drop test F2",
+  "expr": "all(not (v['dt']['v2_F2_drop']['pass'] and v['dt_half']['v2_F2_drop']['pass']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if k.split('__')[1] == 'stealth_fighter' and '__withheld__' in k and not v['functional_v2'])",
+  "expected": true
+ },
+ {
+  "id": "v2 plain dog answers failing D1 (14/14)",
+  "expr": "sum(not (v['dt']['D1_limits']['pass'] and v['dt_half']['D1_limits']['pass']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if k.split('__')[1] == 'robot_dog' and '__plain__' in k)",
+  "expected": 14
+ },
+ {
+  "id": "v2 withheld functional by size: full 1/21, tabletop 4/21",
+  "expr": "[sum(bool(v['functional_v2']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if '__withheld__' in k and '__' + s + '__' in k) for s in ('full', 'tabletop')]",
+  "expected": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "v3b bomber withheld passes by size: full 1/7, tabletop 0/7",
+  "expr": "[sum(v['tests']['verdict'] == 'pass' for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and '__withheld__' in k and '__' + s + '__' in k) for s in ('full', 'tabletop')]",
+  "expected": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "v3b bomber plain and informed: 23 pass, 5 inconclusive, of 28",
+  "expr": "[sum(v['tests']['verdict'] == x for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and k.split('__')[3] in ('plain', 'informed')) for x in ('pass', 'inconclusive', 'fail')]",
+  "expected": [
+   23,
+   5,
+   0
+  ]
+ },
+ {
+  "id": "v3b inconclusive bomber answers are all full size (5)",
+  "expr": "sorted(k.split('__')[2] for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and v['tests']['verdict'] == 'inconclusive')",
+  "expected": [
+   "full",
+   "full",
+   "full",
+   "full",
+   "full"
+  ]
+ },
+ {
+  "id": "v3 halt: derived arm inconclusive in all 4 cells under the v3 drop test",
+  "expr": "sorted(v['tests']['verdict'] for v in load('v3/results/derived_v3_scores.json').values())",
+  "expected": [
+   "inconclusive",
+   "inconclusive",
+   "inconclusive",
+   "inconclusive"
+  ]
+ },
+ {
+  "id": "v3b existence gate: conclusive passes per cell (helicopter 0 of 20, bomber 14 of 20)",
+  "expr": "{c: sum(g[3] == 'pass' for g in load('v3/results/feasibility_b.json')['grid'] if g[0] == c) for c in sorted(set(g[0] for g in load('v3/results/feasibility_b.json')['grid']))}",
+  "expected": {
+   "heavy_bomber__full": 14,
+   "heavy_bomber__tabletop": 14,
+   "helicopter__full": 0,
+   "helicopter__tabletop": 0
+  }
+ },
+ {
+  "id": "v2 informed dog answers passing D1 (11/14)",
+  "expr": "sum(bool(v['dt']['D1_limits']['pass'] and v['dt_half']['D1_limits']['pass']) for k, v in load('results/scores_v2_rover_truck_stealth_fighter_robot_dog.json')['results'].items() if k.split('__')[1] == 'robot_dog' and '__informed__' in k)",
+  "expected": 11
+ },
+ {
+  "id": "bomber W main-gear declared travel / stroke, median by size (full 1.5, tabletop 2.8)",
+  "expr": "[round(float(np.median([v['dt']['v2_F0_contact']['bump_over_stroke'][1] for k, v in load('v3/results/scores_v3b.json')['results'].items() if 'heavy_bomber' in k and '__withheld__' in k and '__' + s + '__' in k])), 1) for s in ('full', 'tabletop')]",
+  "expected": [
+   1.5,
+   2.8
+  ]
+ },
+ {
+  "id": "bomber W passing with the larger stroke reading, by size (full 7/7, tabletop 3/7)",
+  "expr": "[sum(bool(v['pass']) for k, v in load('v3/results/v3b_stroke_sensitivity.json')['withheld'].items() if '__' + s + '__' in k) for s in ('full', 'tabletop')]",
+  "expected": [
+   7,
+   3
+  ]
+ }
+]

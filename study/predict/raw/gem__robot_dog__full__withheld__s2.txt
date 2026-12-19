@@ -1,0 +1,15 @@
+seen: white white white white
+```json
+{
+  "body_mass_kg": 20.0,
+  "thigh_mass_kg": 1.6,
+  "shin_mass_kg": 0.6,
+  "hip_range_deg": [-100, 70],
+  "knee_range_deg": [-35, 105],
+  "hip_kp_Nm_per_rad": 100,
+  "hip_kd_Nm_s_per_rad": 5.0,
+  "knee_kp_Nm_per_rad": 80,
+  "knee_kd_Nm_s_per_rad": 3.0,
+  "rationale": "Masses reflect a 0.9 m (~28.8 kg total) quadruped with a dense actuator/battery torso, CNC-machined aluminum thighs, and lightweight distal shins. Joint travel allows straightening the ~35 deg standing knee bend without hyperextension and folding cleanly without link collision, while the PD gains provide stiff stance support and critically damped swing tracking for the lower shin inertia."
+}
+```

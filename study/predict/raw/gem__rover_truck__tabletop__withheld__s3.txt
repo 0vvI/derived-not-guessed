@@ -1,0 +1,31 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 0.72,
+  "wheel_mass_kg": 0.025,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 120,
+      "damping_N_s_per_m": 2.5,
+      "springref_m": -0.0086,
+      "bump_m": 0.009,
+      "droop_m": 0.008
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 105,
+      "damping_N_s_per_m": 2.2,
+      "springref_m": -0.0086,
+      "bump_m": 0.01,
+      "droop_m": 0.008
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 100,
+      "damping_N_s_per_m": 2.1,
+      "springref_m": -0.0086,
+      "bump_m": 0.01,
+      "droop_m": 0.008
+    }
+  },
+  "rationale": "At 0.30 m length (1:23 scale), the 6x6 truck has ~55 mm tires, ~9–10 mm fender-arch bump clearance, and a 0.57 kg sprung mass concentrated slightly forward under the cab over an empty rear cargo box. Negative springref_m (-0.0086 m) balances the 1g static load at q = 0 with ~5.5 Hz Froude-scaled heave dynamics and ~0.35 damping ratio for realistic miniature filming."
+}
+```

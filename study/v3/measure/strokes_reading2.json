@@ -1,0 +1,12 @@
+{
+ "reader": "fresh-context Opus 5.5 agent, blind (reading 1 withheld; only the crop pictures opened), returned about 14:45 EST",
+ "units": "mesh units",
+ "heavy_bomber": {
+  "nose": {"type": "telescopic", "stroke": 0.010, "range": [0.009, 0.012], "confidence": "high", "read": "constant-width tube between the gland collar (ends 0.0547) and the fork-crown boss (starts 0.0451)"},
+  "main": {"type": "telescopic, twin wheels", "stroke": 0.016, "range": [0.004, 0.016], "confidence": "low", "read": "slim lower leg from 0.0423 to the axle box at 0.0266; alternative 0.004 = neck between the brace collar (0.0537) and the block (0.0497)"}
+ },
+ "helicopter": {
+  "main": {"type": "telescopic", "stroke": 0.005, "range": [0.004, 0.006], "confidence": "medium", "read": "slim section under the collar, 0.0520 to the axle-carrier top at about 0.0472"},
+  "tail": {"type": "trailing arm (fork)", "stroke": 0.009, "range": [0.005, 0.013], "confidence": "low", "read": "pivot near y 0.358-0.362, z 0.026-0.032; hub (0.3815, 0.0147); tyre top 0.0294 meets the bridge at the post's foot (underside 0.0306-0.0353) after 0.0075-0.0092 of swing; 0.012-0.013 if the bridge moves with the arm"}
+ }
+}

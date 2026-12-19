@@ -1,0 +1,15 @@
+seen: white, white, white, white
+```json
+{
+  "body_mass_kg": 24.0,
+  "thigh_mass_kg": 1.5,
+  "shin_mass_kg": 0.8,
+  "hip_range_deg": [-21, 27],
+  "knee_range_deg": [-15, 55],
+  "hip_kp_Nm_per_rad": 300,
+  "hip_kd_Nm_s_per_rad": 15,
+  "knee_kp_Nm_per_rad": 250,
+  "knee_kd_Nm_s_per_rad": 8,
+  "rationale": "Estimated ~33.2 kg total mass from the 0.9 m aluminum-and-composite quadruped's torso volume, QDD hip drums, and slender pocketed legs, with PD gains sized to keep standing knee sag under 2.5 mm while remaining well-damped in stance and swing. Joint limits cover the 20 deg walking swing and 3/4-height crouch (+25.8 deg hip, +49.7 deg knee) while keeping at least 6 cm clearance between front and rear legs across the full range."
+}
+```

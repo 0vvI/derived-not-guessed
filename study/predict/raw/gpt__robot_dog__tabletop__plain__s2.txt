@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 0.85,
+  "thigh_mass_kg": 0.065,
+  "shin_mass_kg": 0.028,
+  "hip_range_deg": [-60, 65],
+  "knee_range_deg": [-40, 90],
+  "hip_kp_Nm_per_rad": 7.0,
+  "hip_kd_Nm_s_per_rad": 0.12,
+  "knee_kp_Nm_per_rad": 4.5,
+  "knee_kd_Nm_s_per_rad": 0.055,
+  "rationale": "The masses represent a lightweight miniature with a hollow shell, internal electronics, compact geared servos and slender metal limbs. The joint limits preserve backward knee articulation, while the PD gains provide firm stance support and damped motion suitable for filming."
+}
+```

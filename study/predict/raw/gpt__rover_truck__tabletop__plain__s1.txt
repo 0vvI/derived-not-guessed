@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 1.5,
+  "wheel_mass_kg": 0.045,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 760,
+      "damping_N_s_per_m": 14,
+      "springref_m": -0.003693
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 835,
+      "damping_N_s_per_m": 16,
+      "springref_m": -0.003695
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 835,
+      "damping_N_s_per_m": 16,
+      "springref_m": -0.003695
+    }
+  },
+  "rationale": "The mass is representative of a detailed, motorised 1:23 expedition truck, with substantial rubber tyres and a weighted chassis. Spring preload balances the sprung weight and longitudinal centre of mass at the pictured ride height, while approximately 50% critical damping provides controlled, visibly compliant suspension movement suitable for filming."
+}
+```

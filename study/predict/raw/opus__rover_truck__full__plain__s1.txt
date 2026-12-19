@@ -1,0 +1,5 @@
+seen: tan, tan, tan, tan
+
+```json
+{"total_mass_kg": 12000, "wheel_mass_kg": 350, "axles": {"front": {"spring_stiffness_N_per_m": 204000, "damping_N_s_per_m": 14000, "springref_m": -0.110}, "middle": {"spring_stiffness_N_per_m": 119000, "damping_N_s_per_m": 8200, "springref_m": -0.110}, "rear": {"spring_stiffness_N_per_m": 119000, "damping_N_s_per_m": 8200, "springref_m": -0.110}, "rationale": "A 7 m 6x6 expedition truck with a crew cab and camper box weighs about 12 t, and each corner carries about 350 kg of tyre, rim and solid axle. The centre of mass at 1.76 m means the front axle takes about 46% of the 9.9 t sprung weight and each tandem axle about 27%; the springs are sized for 1.5 Hz ride with 0.11 m static sag, so springref is -0.110 m on every axle, and damping is about 0.33 of critical."}}
+```

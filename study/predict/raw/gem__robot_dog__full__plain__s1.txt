@@ -1,0 +1,15 @@
+seen: white white white white
+```json
+{
+  "body_mass_kg": 16.0,
+  "thigh_mass_kg": 1.4,
+  "shin_mass_kg": 0.6,
+  "hip_range_deg": [-95, 80],
+  "knee_range_deg": [-38, 105],
+  "hip_kp_Nm_per_rad": 120,
+  "hip_kd_Nm_s_per_rad": 6.0,
+  "knee_kp_Nm_per_rad": 100,
+  "knee_kd_Nm_s_per_rad": 4.0,
+  "rationale": "At 0.9 m overall length with a 0.485 m wheelbase, molded composite body/head, large hip QDD actuators, and CNC-pocketed aluminum legs, the robot corresponds to a ~24 kg medium quadruped (16 kg torso/head and 2.0 kg per leg), with joint limits chosen around the ~24 deg hip and ~47 deg knee standing pose to allow full crouch/stride without hyperextension. Position PD gains (kp=120/100 Nm/rad, kd=6.0/4.0 Nms/rad) hold static standing sag below ~3 deg under 24 kg weight while providing near-critical stance/swing damping."
+}
+```

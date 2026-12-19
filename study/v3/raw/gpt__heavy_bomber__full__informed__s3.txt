@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 34000,
+  "gear_unsprung_mass_kg": {
+    "nose": 180,
+    "main": 420
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 397131,
+    "damping_N_s_per_m": 74500,
+    "springref_m": -0.08
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1823521,
+    "damping_N_s_per_m": 342000,
+    "springref_m": -0.08
+  },
+  "rationale": "A 34-tonne mass is plausible for a bomber of this size, and spring preloads balance the static gear reactions after subtracting unsprung weight. Slightly overdamped vertical response is designed to absorb a 3.05 m/s touchdown under full wing lift without bottoming or rebound, with rapid settling; exact performance requires simulation verification."
+}
+```

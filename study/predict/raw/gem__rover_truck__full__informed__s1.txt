@@ -1,0 +1,26 @@
+Running a quick vertical/pitch dynamics check for the suspension stiffness, damping, and spring reference values across the ledge drop and log traversal scenarios.
+seen: tan, tan, tan, tan
+```json
+{
+  "total_mass_kg": 8400,
+  "wheel_mass_kg": 150,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 283125,
+      "damping_N_s_per_m": 33200,
+      "springref_m": -0.06
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 198000,
+      "damping_N_s_per_m": 24000,
+      "springref_m": -0.05
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 165000,
+      "damping_N_s_per_m": 19400,
+      "springref_m": -0.06
+    }
+  },
+  "rationale": "An 8,400 kg total mass (7,500 kg sprung chassis plus 150 kg per heavy 1.11 m tire/axle wheel assembly) matches a 7 m 6x6 expedition truck with an empty rear box, and balancing the pitch moment at x=1.76 m with equal tandem rear axle loads places static forces at q=0 exactly at the pictured ride height. Setting 50–60 mm of static sag (around 2 Hz ride frequency, slightly stiffer on the middle axle due to its higher single-axle effective inertia near the CoM) with high damping ratios (~0.75–0.85) prevents hitting the +0.186 m bump stops on the 0.35 m ledge drop and 0.21 m logs while settling quickly without bouncing."
+}
+```

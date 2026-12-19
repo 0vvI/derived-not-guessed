@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.24,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.003,
+    "main": 0.005
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 180,
+    "damping_N_s_per_m": 2.8,
+    "springref_m": -0.002361
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 240,
+    "damping_N_s_per_m": 4.7,
+    "springref_m": -0.003754
+  },
+  "rationale": "A 240 g total mass is plausible for a 0.3 m hollow miniature with functional landing gear. Spring references balance the static gravitational loads at the pictured pose after accounting for unsprung mass, while moderate damping limits bouncing during filmed motion."
+}
+```

@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 0.32,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.008,
+    "main": 0.012
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 180,
+    "damping_N_s_per_m": 4.5,
+    "springref_m": -0.0031392,
+    "bump_m": 0.005,
+    "droop_m": 0.0032
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 360,
+    "damping_N_s_per_m": 9.0,
+    "springref_m": -0.0031392,
+    "bump_m": 0.006,
+    "droop_m": 0.0032
+  },
+  "rationale": "The 320 g miniature assumes a lightweight rigid airframe with a sprung weight distribution of 20% on the nose gear and 40% on each main gear. Negative spring references establish static equilibrium at q = 0, while approximately 70% critical damping and millimetre-scale travel provide controlled, visually convincing suspension motion without excessive bouncing."
+}
+```

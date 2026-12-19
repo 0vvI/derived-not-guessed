@@ -1,0 +1,30 @@
+```json
+{
+  "total_mass_kg": 1.2,
+  "wheel_mass_kg": 0.04,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 180,
+      "damping_N_s_per_m": 5.4,
+      "springref_m": -0.00981,
+      "bump_m": 0.007,
+      "droop_m": 0.008
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 150,
+      "damping_N_s_per_m": 4.5,
+      "springref_m": -0.00981,
+      "bump_m": 0.008,
+      "droop_m": 0.008
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 150,
+      "damping_N_s_per_m": 4.5,
+      "springref_m": -0.00981,
+      "bump_m": 0.008,
+      "droop_m": 0.008
+    }
+  },
+  "rationale": "The 1.2 kg miniature assumes a 0.96 kg sprung chassis with a 37.5/31.25/31.25 percent front-to-rear axle load distribution; negative spring references balance gravity at the pictured ride height. Moderate damping and 15–16 mm of total suspension travel provide controlled, visibly compliant off-road motion suitable for filming."
+}
+```

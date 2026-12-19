@@ -1,0 +1,5 @@
+seen: grey, blue, grey, blue
+
+```json
+{"total_mass_kg": 20000, "gear_unsprung_mass_kg": {"nose": 70, "main": 180}, "nose": {"spring_stiffness_N_per_m": 192000, "damping_N_s_per_m": 17000, "springref_m": -0.12, "bump_m": 0.16, "droop_m": 0.10}, "main": {"spring_stiffness_N_per_m": 704000, "damping_N_s_per_m": 62000, "springref_m": -0.12, "bump_m": 0.15, "droop_m": 0.10}, "rationale": "An 18 m single-engine two-seat stealth fighter with an internal bay at ramp weight is about 20 t, with the nose gear carrying about 12% of the sprung load. Each spring holds its static load with springref at -0.12 m, which leaves a small top-out preload beyond the 0.10 m droop and gives about 1.4 Hz heave at a damping ratio of about 0.4."}
+```

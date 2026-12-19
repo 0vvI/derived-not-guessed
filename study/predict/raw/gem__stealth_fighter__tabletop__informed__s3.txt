@@ -1,0 +1,21 @@
+seen: blue blue blue blue
+```json
+{
+  "total_mass_kg": 0.5,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.006,
+    "main": 0.012
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 290.1,
+    "damping_N_s_per_m": 10.3,
+    "springref_m": -0.00306
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 405.6,
+    "damping_N_s_per_m": 17.5,
+    "springref_m": -0.00459
+  },
+  "rationale": "For a 0.5 kg tabletop miniature with 19.3% static load on the nose gear and 40.35% on each main gear, setting springref_m to the full-extension stops eliminates rebound preload at touchdown while matching the exact static sprung loads at q = 0. Critical damping (zeta ~ 1.0) absorbs the 0.394 m/s sink energy within the available stroke without bottoming or bouncing and settles rapidly."
+}
+```

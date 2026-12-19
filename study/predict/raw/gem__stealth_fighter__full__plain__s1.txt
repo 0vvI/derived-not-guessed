@@ -1,0 +1,21 @@
+seen: blue blue blue blue
+```json
+{
+  "total_mass_kg": 17000,
+  "gear_unsprung_mass_kg": {
+    "nose": 75,
+    "main": 180
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 168609,
+    "damping_N_s_per_m": 25300,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 239359,
+    "damping_N_s_per_m": 44100,
+    "springref_m": -0.275
+  },
+  "rationale": "For an 18 m twin-seat single-engine tactical fighter with 0.722 m nose and 1.064 m main tires, 17,000 kg represents a realistic nominal operational weight with 18.9% static load on the nose gear and 40.5% on each main gear. Setting springref_m to full extension (-0.183 m nose, -0.275 m main) places static equilibrium at q = 0 (one-third of total stroke, giving ~1 Hz bounce frequency and 3g bottoming capacity) with ~0.55 damping ratio for landing impact absorption."
+}
+```

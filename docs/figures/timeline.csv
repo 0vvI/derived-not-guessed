@@ -1,0 +1,174 @@
+kind,label,time_est,epoch_s,source
+freeze,v1 hash,06:51:04,1797594664,study/FROZEN.sha256
+freeze,v2 hash,07:16:03,1797596163,study/FROZEN_v2.sha256
+freeze,v3 hash,13:44:28,1797619468,study/FROZEN_v3.sha256
+freeze,v3b hash,15:06:30,1797624390,study/FROZEN_v3b.sha256
+text marker,"v3 halted, before any prediction",14:45,,"study/v3/DEVIATIONS_v3.md V3-F1 (text, not a file time)"
+answer v1,,06:52:14,1797594734,study/predict/raw
+answer v1,,06:52:18,1797594738,study/predict/raw
+answer v1,,06:52:20,1797594740,study/predict/raw
+answer v1,,06:52:21,1797594741,study/predict/raw
+answer v1,,06:52:22,1797594742,study/predict/raw
+answer v1,,06:52:26,1797594746,study/predict/raw
+answer v1,,06:52:34,1797594754,study/predict/raw
+answer v1,,06:52:37,1797594757,study/predict/raw
+answer v1,,06:52:39,1797594759,study/predict/raw
+answer v1,,06:52:43,1797594763,study/predict/raw
+answer v1,,06:52:45,1797594765,study/predict/raw
+answer v1,,06:52:46,1797594766,study/predict/raw
+answer v1,,06:52:53,1797594773,study/predict/raw
+answer v1,,06:52:56,1797594776,study/predict/raw
+answer v1,,06:52:57,1797594777,study/predict/raw
+answer v1,,06:52:58,1797594778,study/predict/raw
+answer v1,,06:53:04,1797594784,study/predict/raw
+answer v1,,06:53:07,1797594787,study/predict/raw
+answer v1,,06:53:09,1797594789,study/predict/raw
+answer v1,,06:53:11,1797594791,study/predict/raw
+answer v1,,06:53:18,1797594798,study/predict/raw
+answer v1,,06:53:20,1797594800,study/predict/raw
+answer v1,,06:53:21,1797594801,study/predict/raw
+answer v1,,06:53:22,1797594802,study/predict/raw
+answer v1,,06:53:30,1797594810,study/predict/raw
+answer v1,,06:53:34,1797594814,study/predict/raw
+answer v1,,06:53:34,1797594814,study/predict/raw
+answer v1,,06:53:36,1797594816,study/predict/raw
+answer v1,,06:53:42,1797594822,study/predict/raw
+answer v1,,06:53:44,1797594824,study/predict/raw
+answer v1,,06:53:45,1797594825,study/predict/raw
+answer v1,,06:53:50,1797594830,study/predict/raw
+answer v1,,06:53:54,1797594834,study/predict/raw
+answer v1,,06:53:54,1797594834,study/predict/raw
+answer v1,,06:53:54,1797594834,study/predict/raw
+answer v1,,06:53:54,1797594834,study/predict/raw
+answer v1,,06:53:54,1797594834,study/predict/raw
+answer v1,,06:53:57,1797594837,study/predict/raw
+answer v1,,06:53:59,1797594839,study/predict/raw
+answer v1,,06:55:00,1797594900,study/predict/raw
+answer v1,,06:56:44,1797595004,study/predict/raw
+answer v1,,06:57:13,1797595033,study/predict/raw
+answer v1,,06:59:14,1797595154,study/predict/raw
+answer v1,,06:59:14,1797595154,study/predict/raw
+answer v1,,06:59:14,1797595154,study/predict/raw
+answer v1,,06:59:32,1797595172,study/predict/raw
+answer v1,,07:03:42,1797595422,study/predict/raw
+answer v1,,07:05:46,1797595546,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v1,,07:07:47,1797595667,study/predict/raw
+answer v2 W,,07:14:42,1797596082,study/predict/raw (withheld)
+answer v2 W,,07:14:42,1797596082,study/predict/raw (withheld)
+answer v2 W,,07:14:42,1797596082,study/predict/raw (withheld)
+answer v2 W,,07:14:43,1797596083,study/predict/raw (withheld)
+answer v2 W,,07:14:50,1797596090,study/predict/raw (withheld)
+answer v2 W,,07:14:50,1797596090,study/predict/raw (withheld)
+answer v2 W,,07:14:51,1797596091,study/predict/raw (withheld)
+answer v2 W,,07:14:52,1797596092,study/predict/raw (withheld)
+answer v2 W,,07:14:59,1797596099,study/predict/raw (withheld)
+answer v2 W,,07:15:00,1797596100,study/predict/raw (withheld)
+answer v2 W,,07:15:01,1797596101,study/predict/raw (withheld)
+answer v2 W,,07:15:02,1797596102,study/predict/raw (withheld)
+answer v2 W,,07:15:09,1797596109,study/predict/raw (withheld)
+answer v2 W,,07:15:11,1797596111,study/predict/raw (withheld)
+answer v2 W,,07:15:11,1797596111,study/predict/raw (withheld)
+answer v2 W,,07:15:12,1797596112,study/predict/raw (withheld)
+answer v2 W,,07:15:19,1797596119,study/predict/raw (withheld)
+answer v2 W,,07:15:20,1797596120,study/predict/raw (withheld)
+answer v2 W,,07:16:27,1797596187,study/predict/raw (withheld)
+answer v2 W,,07:16:27,1797596187,study/predict/raw (withheld)
+answer v2 W,,07:16:27,1797596187,study/predict/raw (withheld)
+answer v2 W,,07:16:46,1797596206,study/predict/raw (withheld)
+answer v2 W,,07:16:46,1797596206,study/predict/raw (withheld)
+answer v2 W,,07:16:46,1797596206,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v2 W,,07:17:46,1797596266,study/predict/raw (withheld)
+answer v3b,,15:08:55,1797624535,study/v3/raw
+answer v3b,,15:08:58,1797624538,study/v3/raw
+answer v3b,,15:09:00,1797624540,study/v3/raw
+answer v3b,,15:09:06,1797624546,study/v3/raw
+answer v3b,,15:09:06,1797624546,study/v3/raw
+answer v3b,,15:09:09,1797624549,study/v3/raw
+answer v3b,,15:09:10,1797624550,study/v3/raw
+answer v3b,,15:09:18,1797624558,study/v3/raw
+answer v3b,,15:09:18,1797624558,study/v3/raw
+answer v3b,,15:09:21,1797624561,study/v3/raw
+answer v3b,,15:09:22,1797624562,study/v3/raw
+answer v3b,,15:10:01,1797624601,study/v3/raw
+answer v3b,,15:10:02,1797624602,study/v3/raw
+answer v3b,,15:10:07,1797624607,study/v3/raw
+answer v3b,,15:10:10,1797624610,study/v3/raw
+answer v3b,,15:10:11,1797624611,study/v3/raw
+answer v3b,,15:10:12,1797624612,study/v3/raw
+answer v3b,,15:10:21,1797624621,study/v3/raw
+answer v3b,,15:12:31,1797624751,study/v3/raw
+answer v3b,,15:13:33,1797624813,study/v3/raw
+answer v3b,,15:13:33,1797624813,study/v3/raw
+answer v3b,,15:13:41,1797624821,study/v3/raw
+answer v3b,,15:14:25,1797624865,study/v3/raw
+answer v3b,,15:17:07,1797625027,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw
+answer v3b,,15:21:10,1797625270,study/v3/raw

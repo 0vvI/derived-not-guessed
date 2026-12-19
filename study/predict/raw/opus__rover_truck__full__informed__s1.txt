@@ -1,0 +1,5 @@
+seen: tan, tan, tan, tan
+
+```json
+{"total_mass_kg": 12000, "wheel_mass_kg": 300, "axles": {"front": {"spring_stiffness_N_per_m": 242000, "damping_N_s_per_m": 27000, "springref_m": -0.10}, "middle": {"spring_stiffness_N_per_m": 129000, "damping_N_s_per_m": 14300, "springref_m": -0.10}, "rear": {"spring_stiffness_N_per_m": 129000, "damping_N_s_per_m": 14300, "springref_m": -0.10}, "rationale": "The truck weighs 12 t, and 1.8 t of that is unsprung on solid axles, so the springs carry 10.2 t. With the CoM 1.69 m behind the front axle, the front carries 48% of that weight and the middle and rear take 26% each. Every spring sits 0.10 m into its stroke at rest (springref -0.10, chosen so the chassis rests level at q=0; that gives about 1.6 Hz ride and keeps the wheels pressing down even at full droop), and damping is about 0.55 of critical. A rough check of a worst-case free-fall landing off the 0.35 m ledge peaks near q=0.10 m, under the 0.186 m bump stop, and a 0.21 m log is taken up mostly by chassis lift and pitch, so it settles in about one overshoot."}
+```

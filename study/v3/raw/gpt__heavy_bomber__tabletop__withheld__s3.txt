@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 0.48,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.008,
+    "main": 0.016
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 216,
+    "damping_N_s_per_m": 3.5,
+    "springref_m": -0.004,
+    "bump_m": 0.005,
+    "droop_m": 0.004
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 432,
+    "damping_N_s_per_m": 7.0,
+    "springref_m": -0.004,
+    "bump_m": 0.006,
+    "droop_m": 0.004
+  },
+  "rationale": "A 0.48 kg mass is plausible for a detailed 0.3 m moving miniature, with 20% of the sprung weight supported by the nose gear and 40% by each main gear. The negative spring references provide static preload at q = 0, while moderate damping and millimetre-scale travel allow visible, controlled suspension motion during filming."
+}
+```

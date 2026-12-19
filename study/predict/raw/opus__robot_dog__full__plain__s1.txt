@@ -1,0 +1,5 @@
+seen: white, white, white, white
+
+```json
+{"body_mass_kg": 20.0, "thigh_mass_kg": 1.8, "shin_mass_kg": 0.45, "hip_range_deg": [-60, 90], "knee_range_deg": [-40, 110], "hip_kp_Nm_per_rad": 120, "hip_kd_Nm_s_per_rad": 3.0, "knee_kp_Nm_per_rad": 160, "knee_kd_Nm_s_per_rad": 4.0, "rationale": "A 0.9 m machine with aluminium legs and a 0.46 m hip height is about 1.25 times a Go2 in size, so it should weigh about 29 kg, most of it in the torso and head; the pictured pose has the knee bent about 47 deg (knee pointing toward the tail), so the knee can straighten about 40 deg and fold about 110 deg further, and the hip can swing about 60 deg toward the head and 90 deg toward the tail, enough to lie down. The gains keep static droop near 3 deg under the roughly 9 Nm standing knee load, with damping that stays stable at a 2 ms timestep."}
+```

@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 15.0,
+  "thigh_mass_kg": 1.1,
+  "shin_mass_kg": 0.5,
+  "hip_range_deg": [-20, 27],
+  "knee_range_deg": [-30, 51],
+  "hip_kp_Nm_per_rad": 500,
+  "hip_kd_Nm_s_per_rad": 12,
+  "knee_kp_Nm_per_rad": 400,
+  "knee_kd_Nm_s_per_rad": 5,
+  "rationale": "The 21.4 kg total mass and stiff, damped actuators are plausible for a full-size electric quadruped and should minimize standing sag. The joint limits accommodate the specified crouch and walking swings while maintaining separation between leg centerlines; absolute collision clearance requires verification against the unspecified link and body cross-sections."
+}
+```

@@ -1,0 +1,31 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 0.75,
+  "wheel_mass_kg": 0.025,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 200,
+      "damping_N_s_per_m": 3.5,
+      "springref_m": -0.0053,
+      "bump_m": 0.009,
+      "droop_m": 0.012
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 175,
+      "damping_N_s_per_m": 3.1,
+      "springref_m": -0.0054,
+      "bump_m": 0.008,
+      "droop_m": 0.011
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 175,
+      "damping_N_s_per_m": 3.1,
+      "springref_m": -0.0054,
+      "bump_m": 0.008,
+      "droop_m": 0.011
+    }
+  },
+  "rationale": "At 0.3 m length (1:23 scale), a 0.75 kg detailed 6x6 miniature with 0.025 kg unsprung wheel assemblies splits its 0.60 kg sprung mass roughly 36%/32%/32% across front/middle/rear axles, with negative springref_m providing ~5.3–5.4 mm static sag and a Froude-scaled ~6.5–7 Hz ride frequency at ~0.38 damping ratio for film-ready body motion. Bump and droop travels reflect the ~8–9 mm tire-to-fender-flare gap and exposed coilover/link geometry visible in the side and front/rear views."
+}
+```

@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 16000,
+  "gear_unsprung_mass_kg": {
+    "nose": 90,
+    "main": 180
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 157648,
+    "damping_N_s_per_m": 43000,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 224902,
+    "damping_N_s_per_m": 75000,
+    "springref_m": -0.275
+  },
+  "rationale": "The spring rates balance the static sprung-weight distribution at the pictured height, with zero spring force at full extension. Near-critical damping targets rapid settling and minimal rebound, with ample compression travel for a 3.05 m/s touchdown; actual ground-contact behavior should be verified in MuJoCo with the intended contact parameters and lift decay."
+}
+```

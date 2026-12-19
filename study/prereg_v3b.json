@@ -1,0 +1,10 @@
+{
+ "id": "P-2026-12-18-V3 / v3b (PROVISIONAL)",
+ "written": "2026-12-18, about 15:10 EST, after V3-F1 (the frozen v3 drop test is close to infeasible on both machines and the derived arm failed it) and before the v3b existence grid, any v3b derived score or any prediction; file time and FROZEN_v3b.sha256 are authoritative",
+ "status": "post-hoc with respect to the v3 derived results (V3-F1); blind with respect to every prediction (none requested yet)",
+ "change": "one change to the F drop test: v3/air_b.py. Lift = weight at the centre of mass from the start until the airframe first stops descending after the first tyre contact; then lift = 0 for good. F3 (settle within 3 tau) counts from the lift removal; the run ends at removal + 6 tau. If the lift is never removed within 20 tau, F2 and F3 fail.",
+ "why": "under v2/v3 the lift stays at weight for 1.5 tau whatever the airframe does, so after a rebound the airframe is weightless, floats up and falls back from height when the lift is ramped off; short strokes cannot survive that (V3-F1). The reduced-mass certification drop has no such flight phase: lift cancels weight during the impact stroke only.",
+ "unchanged": "everything else in prereg_v3.json: machines, measurement (geom_v3.json as finalised with V3-D1), F0, F1, F2 and F3 thresholds, sink speed, half-step rule, derived rules, prompts and cells (the informed wording still describes the load case correctly), predictors, samples, decision rules H1/H3/H2 and the two-way V3-D1 reporting",
+ "existence_gate": "v3/feasibility_b.py: per gear, static sag c x stroke with c in {0.25, 0.5, 1, 2} and damping ratio in {0.5, 1, 2, 4, 8}, shared mass rule; a machine x size cell is feasible if at least one of the 20 settings passes conclusively. Predictions are requested only for machines with both sizes feasible; an infeasible machine is reported and dropped. The grid contains the derived rule's spring (c = 0.5, zeta = 1); the gate does not look at which settings pass.",
+ "fighter": "the v2 fighter answers are rescored under v3b for information only (v3/results/regress_fighter_b.json); this cannot change any v3b rule"
+}

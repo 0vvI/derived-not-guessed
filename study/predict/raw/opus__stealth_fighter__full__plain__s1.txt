@@ -1,0 +1,5 @@
+seen: grey, blue, grey, blue
+
+```json
+{"total_mass_kg": 20000, "gear_unsprung_mass_kg": {"nose": 90, "main": 250}, "nose": {"spring_stiffness_N_per_m": 198000, "damping_N_s_per_m": 24000, "springref_m": -0.183}, "main": {"spring_stiffness_N_per_m": 280000, "damping_N_s_per_m": 42000, "springref_m": -0.275}, "rationale": "This is an 18 m single-engine two-seat fighter, and its large Su-27-class tyres and wide gear point to about 20 t. The CoM sits 5.52 m behind the nose gear on a 6.81 m wheelbase, so the nose carries about 19% of the weight (~36 kN on the spring) and each main about 40.5% (~77 kN). The spring force is zero at full extension, so the gear hangs fully extended in the air and holds the static load exactly at the pictured pose (q=0); it reaches about 3x the static load when bottomed. The dampers give about 0.45 of critical damping on each gear's sprung mass (heave around 1 Hz), so a 3-4 m/s landing does not bottom out."}
+```

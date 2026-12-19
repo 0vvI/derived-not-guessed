@@ -1,0 +1,17 @@
+Checking the front-to-rear leg clearance across candidate hip and knee angle ranges.
+Checking surface clearance values across the remaining joint range combinations.
+seen: white white white white
+```json
+{
+  "body_mass_kg": 0.72,
+  "thigh_mass_kg": 0.045,
+  "shin_mass_kg": 0.025,
+  "hip_range_deg": [-20, 27],
+  "knee_range_deg": [-5, 60],
+  "hip_kp_Nm_per_rad": 6.0,
+  "hip_kd_Nm_s_per_rad": 0.18,
+  "knee_kp_Nm_per_rad": 6.0,
+  "knee_kd_Nm_s_per_rad": 0.06,
+  "rationale": "At 1:3 scale (0.3 m length), a ~1.0 kg total mass matches a compact aluminum-and-plastic robotic model, while hip [-20, 27] deg and knee [-5, 60] deg cover +/-20 deg walking swing and the (+25.9 deg, +50.0 deg) 3/4-height crouch while keeping positive clearance between same-side front and rear legs across the full range. Gains of 6.0 Nm/rad limit standing knee sag to under 0.4 mm (0.7 deg) with well-damped, numerically stable swing and stance response."
+}
+```

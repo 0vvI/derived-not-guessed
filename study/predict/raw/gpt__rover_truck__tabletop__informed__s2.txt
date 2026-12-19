@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 1.2,
+  "wheel_mass_kg": 0.035,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 2200,
+      "damping_N_s_per_m": 31,
+      "springref_m": -0.00107656
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 1200,
+      "damping_N_s_per_m": 16.5,
+      "springref_m": -0.00103647
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 1200,
+      "damping_N_s_per_m": 16.5,
+      "springref_m": -0.00103647
+    }
+  },
+  "rationale": "The spring preloads balance the sprung mass and longitudinal centre-of-mass moment at the pictured ride height, with equal loading across the tandem rear axles. The relatively stiff springs and approximately 67% critical damping target rapid settling and sufficient bump-travel reserve for the specified obstacles, subject to simulation verification."
+}
+```

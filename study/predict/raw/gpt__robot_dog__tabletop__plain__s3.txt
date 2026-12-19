@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 0.94,
+  "thigh_mass_kg": 0.065,
+  "shin_mass_kg": 0.025,
+  "hip_range_deg": [-60, 65],
+  "knee_range_deg": [-40, 95],
+  "hip_kp_Nm_per_rad": 8.0,
+  "hip_kd_Nm_s_per_rad": 0.18,
+  "knee_kp_Nm_per_rad": 5.0,
+  "knee_kd_Nm_s_per_rad": 0.075,
+  "rationale": "The 1.30 kg total mass is plausible for a tabletop moving model with a lightweight shell, metal linkages, miniature geared actuators and an onboard battery. The joint limits permit a useful walking and crouching envelope while avoiding knee hyperextension, and the PD gains provide firm posture control with moderate damping for smooth filmed motion."
+}
+```

@@ -1,0 +1,25 @@
+seen: green, green, green, green
+```json
+{
+  "total_mass_kg": 38000,
+  "gear_unsprung_mass_kg": {
+    "nose": 160,
+    "main": 570
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 160000,
+    "damping_N_s_per_m": 25000,
+    "springref_m": -0.25,
+    "bump_m": 0.28,
+    "droop_m": 0.20
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 640000,
+    "damping_N_s_per_m": 100000,
+    "springref_m": -0.25,
+    "bump_m": 0.25,
+    "droop_m": 0.18
+  },
+  "rationale": "At 28 m length with twin tail booms, four propellers, and a loaded bomb bay, 38,000 kg matches heavy bomber scaling with an ~11%/89% nose-to-main static load split at q=0 (springref_m = -0.25 m giving a ~1 Hz bounce frequency and ~0.5 damping ratio). Strut travels reflect the exposed oleo pistons and tyre-to-nacelle/belly clearances visible in the front and side views."
+}
+```

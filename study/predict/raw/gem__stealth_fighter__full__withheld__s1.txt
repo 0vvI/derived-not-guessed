@@ -1,0 +1,25 @@
+seen: grey grey grey grey
+```json
+{
+  "total_mass_kg": 16500,
+  "gear_unsprung_mass_kg": {
+    "nose": 55,
+    "main": 150
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 106000,
+    "damping_N_s_per_m": 15000,
+    "springref_m": -0.22,
+    "bump_m": 0.16,
+    "droop_m": 0.18
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 270000,
+    "damping_N_s_per_m": 42000,
+    "springref_m": -0.25,
+    "bump_m": 0.18,
+    "droop_m": 0.20
+  },
+  "rationale": "An 18 m clean single-engine tactical fighter typically has an operational gross mass around 16,500 kg, with roughly 14.7% static load on the nose gear and 42.6% on each main gear at q = 0. Strut travels match the visible oleo chrome lengths and tyre-to-bay clearances, while the preloaded springref values and damping rates yield ~1 Hz vertical bounce at ~0.47–0.49 damping ratio for stable taxi and touchdown energy absorption."
+}
+```

@@ -1,0 +1,5 @@
+seen: olive, olive, olive, olive
+
+```json
+{"total_mass_kg": 0.1, "gear_unsprung_mass_kg": {"nose": 0.0008, "main": 0.0025}, "nose": {"spring_stiffness_N_per_m": 46, "damping_N_s_per_m": 1.8, "springref_m": -0.00198}, "main": {"spring_stiffness_N_per_m": 350, "damping_N_s_per_m": 6.2, "springref_m": -0.00119}, "rationale": "Total mass is about 100 g, typical of a thin-walled 0.3 m resin film miniature, and the static load splits about 10% nose and 45% per main. Each springref equals minus the static sprung load divided by stiffness, so the airframe rests at q=0 with about 9% preload at full extension; this gives 11-15 Hz strut frequencies, which is the full-scale 1.2-1.5 Hz Froude-scaled. Damping is about 0.8 of critical in heave and pitch, so a 0.316 m/s touchdown uses only about 1.5-2 mm of main stroke (bottoming is at 3.24 mm) and about 2-3 mm of the 5.4 mm nose stroke, then settles in a few tens of milliseconds without rebounding to full extension."}
+```

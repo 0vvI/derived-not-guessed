@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 20.0,
+  "thigh_mass_kg": 1.6,
+  "shin_mass_kg": 0.8,
+  "hip_range_deg": [-65, 75],
+  "knee_range_deg": [-50, 85],
+  "hip_kp_Nm_per_rad": 250,
+  "hip_kd_Nm_s_per_rad": 10,
+  "knee_kp_Nm_per_rad": 180,
+  "knee_kd_Nm_s_per_rad": 5,
+  "rationale": "A total mass of 29.6 kg is plausible for a 0.9 m quadruped with a substantial actuator-equipped torso and lightweight metal legs. The joint limits assume approximately 60 degrees of knee flexion in the pictured pose, while the PD gains provide firm stance support with moderate damping."
+}
+```

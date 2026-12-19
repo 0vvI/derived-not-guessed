@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 0.85,
+  "thigh_mass_kg": 0.065,
+  "shin_mass_kg": 0.035,
+  "hip_range_deg": [-20, 26.2],
+  "knee_range_deg": [0, 51],
+  "hip_kp_Nm_per_rad": 18.0,
+  "hip_kd_Nm_s_per_rad": 0.24,
+  "knee_kp_Nm_per_rad": 14.0,
+  "knee_kd_Nm_s_per_rad": 0.10,
+  "rationale": "The 1.25 kg total mass represents a lightweight motorized miniature, with stiff, damped servos to minimize standing sag. Assuming the feet are directly beneath the hips, the joint limits accommodate the specified crouch and walking swing while limiting interference; full collision clearance requires verification against the actual proxy geometry."
+}
+```

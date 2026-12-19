@@ -1,0 +1,5 @@
+seen: white, white, white, white
+
+```json
+{"body_mass_kg": 25.0, "thigh_mass_kg": 1.3, "shin_mass_kg": 0.45, "hip_range_deg": [-60, 70], "knee_range_deg": [-38, 100], "hip_kp_Nm_per_rad": 120, "hip_kd_Nm_s_per_rad": 3.0, "knee_kp_Nm_per_rad": 150, "knee_kd_Nm_s_per_rad": 3.5, "rationale": "Scaled from the 0.9 m length, the body is about 0.7 x 0.2 x 0.25 m and carries four large hip actuators (about 0.18 m across). The legs are slim aluminium links about 0.25 m each. That puts the machine at about 32 kg, between a Go2 and an ANYmal, with most of the mass in the body. In the pictured pose the knee is already bent about 47 deg, so it can straighten by about 38 deg and fold by about 100 deg, and the gains are sized to hold a 32 kg stance with little sag."}
+```

@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 0.78,
+  "thigh_mass_kg": 0.065,
+  "shin_mass_kg": 0.035,
+  "hip_range_deg": [-20, 26.2],
+  "knee_range_deg": [0, 50.5],
+  "hip_kp_Nm_per_rad": 24,
+  "hip_kd_Nm_s_per_rad": 0.32,
+  "knee_kp_Nm_per_rad": 16,
+  "knee_kd_Nm_s_per_rad": 0.14,
+  "rationale": "The 1.18 kg total mass is plausible for a motorized tabletop miniature, and the stiff, damped servos limit gravitational sag. Assuming the feet are directly beneath the hips in the standing pose, these ranges accommodate the specified crouch and walking swing while preserving nominal foot clearance; complete self-collision clearance requires verification against the actual proxy geometry."
+}
+```

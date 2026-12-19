@@ -1,0 +1,26 @@
+seen: tan, tan, tan, tan
+
+```json
+{
+  "total_mass_kg": 0.9,
+  "wheel_mass_kg": 0.025,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 680,
+      "damping_N_s_per_m": 13.5,
+      "springref_m": -0.00249
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 500,
+      "damping_N_s_per_m": 10.5,
+      "springref_m": -0.00198
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 500,
+      "damping_N_s_per_m": 10.5,
+      "springref_m": -0.00198
+    }
+  },
+  "rationale": "Scaled by 1/23^3 from a ~11 t 6x6 expedition truck to 0.90 kg total (0.75 kg sprung), the springrefs balance the forward-biased CoM (46.1% front, 27.0% middle, 27.0% rear) at q=0 while providing ~63-70 rad/s suspension stiffness so the 0.015 m drop and 0.009 m logs stay clear of the +0.00798 m bump stops. Damping is tuned to roughly 0.55-0.69 critical across heave, pitch, and single-axle impacts for rapid settling without bounce."
+}
+```

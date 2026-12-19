@@ -1,0 +1,5 @@
+seen: olive, olive, olive, olive
+
+```json
+{"total_mass_kg": 40000, "gear_unsprung_mass_kg": {"nose": 220, "main": 750}, "nose": {"spring_stiffness_N_per_m": 207000, "damping_N_s_per_m": 20000, "springref_m": -0.180}, "main": {"spring_stiffness_N_per_m": 1500000, "damping_N_s_per_m": 115000, "springref_m": -0.1127}, "rationale": "I estimated about 40 t gross for a 28 m long, roughly 34 m span bomber carrying bombs on big dual main wheels; with the centre of mass 0.92 m ahead of the mains, the nose takes about 10% of the weight (about 37 kN on the strut, 169 kN on each main strut). The springrefs put static equilibrium at q=0 with a little preload at full extension, giving about 1.2 Hz (nose) and 1.5 Hz (main) heave at a damping ratio near 0.35; the nose still has margin under 0.3 g braking, and each main can absorb about 74 kJ of spring energy, before damping, in a 3 m/s landing."}
+```

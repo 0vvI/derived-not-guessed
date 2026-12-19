@@ -1,0 +1,126 @@
+{
+ "heavy_bomber__full": {
+  "total_mass_kg": 160085.9745049144,
+  "gear_unsprung_mass_kg": {
+   "nose": 3201.719490098288,
+   "main": 3201.719490098288
+  },
+  "_notes": {
+   "nose": {
+    "load_N": 147978.14646183487,
+    "zeta_stroke": 0.3,
+    "zeta_feasible": true,
+    "zeta": 1.0
+   },
+   "main": {
+    "load_N": 664119.3294188913,
+    "zeta_stroke": 0.3,
+    "zeta_feasible": true,
+    "zeta": 1.0
+   }
+  },
+  "nose": {
+   "spring_stiffness_N_per_m": 881908.0362752525,
+   "damping_N_s_per_m": 230677.87050781836,
+   "springref_m": -0.16779317159510426
+  },
+  "main": {
+   "spring_stiffness_N_per_m": 6596606.634877988,
+   "damping_N_s_per_m": 1336530.4139140185,
+   "springref_m": -0.10067590295706257
+  }
+ },
+ "heavy_bomber__tabletop": {
+  "total_mass_kg": 0.1968987477966786,
+  "gear_unsprung_mass_kg": {
+   "nose": 0.003937974955933572,
+   "main": 0.003937974955933572
+  },
+  "_notes": {
+   "nose": {
+    "load_N": 0.1820066488005439,
+    "zeta_stroke": 0.3,
+    "zeta_feasible": true,
+    "zeta": 1.0
+   },
+   "main": {
+    "load_N": 0.8168377320658741,
+    "zeta_stroke": 0.3,
+    "zeta_feasible": true,
+    "zeta": 1.0
+   }
+  },
+  "nose": {
+   "spring_stiffness_N_per_m": 101.23944293976108,
+   "damping_N_s_per_m": 2.741031282510702,
+   "springref_m": -0.0017977839813761172
+  },
+  "main": {
+   "spring_stiffness_N_per_m": 757.2635167589527,
+   "damping_N_s_per_m": 15.881331254274507,
+   "springref_m": -0.0010786703888256703
+  }
+ },
+ "helicopter__full": {
+  "total_mass_kg": 17801.422800161443,
+  "gear_unsprung_mass_kg": {
+   "tail": 356.0284560032289,
+   "main": 356.0284560032289
+  },
+  "_notes": {
+   "tail": {
+    "load_N": 8441.49514857069,
+    "zeta_stroke": 0.3,
+    "zeta_feasible": true,
+    "zeta": 1.0
+   },
+   "main": {
+    "load_N": 77856.27253041902,
+    "zeta_stroke": 0.51,
+    "zeta_feasible": true,
+    "zeta": 1.0
+   }
+  },
+  "tail": {
+   "spring_stiffness_N_per_m": 131197.96752998725,
+   "damping_N_s_per_m": 21250.479458827747,
+   "springref_m": -0.06434166098374398
+  },
+  "main": {
+   "spring_stiffness_N_per_m": 2178080.0870241933,
+   "damping_N_s_per_m": 262953.6587416896,
+   "springref_m": -0.035745367213191104
+  }
+ },
+ "helicopter__tabletop": {
+  "total_mass_kg": 0.17515977245056813,
+  "gear_unsprung_mass_kg": {
+   "tail": 0.0035031954490113626,
+   "main": 0.0035031954490113626
+  },
+  "_notes": {
+   "tail": {
+    "load_N": 0.08306135896917223,
+    "zeta_stroke": 0.3,
+    "zeta_feasible": true,
+    "zeta": 1.0
+   },
+   "main": {
+    "load_N": 0.7660784833532485,
+    "zeta_stroke": 0.51,
+    "zeta_feasible": true,
+    "zeta": 1.0
+   }
+  },
+  "tail": {
+   "spring_stiffness_N_per_m": 60.243964682137,
+   "damping_N_s_per_m": 1.4284063782134062,
+   "springref_m": -0.0013787498782230853
+  },
+  "main": {
+   "spring_stiffness_N_per_m": 1000.1388154702928,
+   "damping_N_s_per_m": 17.67511570969046,
+   "springref_m": -0.0007659721545683808
+  }
+ }
+}

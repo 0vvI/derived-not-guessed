@@ -1,0 +1,15 @@
+seen: white, white, white, white
+```json
+{
+  "body_mass_kg": 0.85,
+  "thigh_mass_kg": 0.045,
+  "shin_mass_kg": 0.025,
+  "hip_range_deg": [-75, 60],
+  "knee_range_deg": [-45, 95],
+  "hip_kp_Nm_per_rad": 2.5,
+  "hip_kd_Nm_s_per_rad": 0.07,
+  "knee_kp_Nm_per_rad": 3.0,
+  "knee_kd_Nm_s_per_rad": 0.045,
+  "rationale": "At 1:3 scale (~1.13 kg total, concentrated in the torso and hip actuators with slim machined aluminum legs), a 0.08–0.17 N·m static stance knee torque stays under 3° of sag with kp = 3.0 N·m/rad while avoiding swing oscillation. From the ~24° rearward thigh angle and ~46° knee bend in the neutral pose, the joint limits allow full extension without hyperextension, deep crouching without link collision, and symmetric fore-aft stride."
+}
+```

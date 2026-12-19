@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.24,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.016
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 109.0,
+    "damping_N_s_per_m": 5.0,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 835.6667,
+    "damping_N_s_per_m": 23.0,
+    "springref_m": -0.00108
+  },
+  "rationale": "The 240 g mass is plausible for a working tabletop miniature, and spring preload balances the static 10/45/45 percent wheel-load distribution after subtracting unsprung weight. Moderately overdamped struts are intended to absorb the specified touchdown without bottoming or excessive rebound and settle quickly; confirmation requires simulation with the actual airframe inertia, contact parameters and lift decay."
+}
+```

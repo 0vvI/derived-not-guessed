@@ -1,0 +1,15 @@
+seen: white, white, white, white
+```json
+{
+  "body_mass_kg": 20.0,
+  "thigh_mass_kg": 1.1,
+  "shin_mass_kg": 0.45,
+  "hip_range_deg": [-85, 65],
+  "knee_range_deg": [-38, 102],
+  "hip_kp_Nm_per_rad": 160,
+  "hip_kd_Nm_s_per_rad": 8,
+  "knee_kp_Nm_per_rad": 140,
+  "knee_kd_Nm_s_per_rad": 5,
+  "rationale": "At 0.9 m total length with a composite-shelled torso, large hip-mounted actuators, and slim machined-aluminum legs (total ~26.2 kg), hip and knee travels are bounded from the ~20-deg rear-angled thigh and ~138-deg knee pose to avoid hyperextending against the rear knee bumper or colliding with the torso. Stiffness and damping gains (160/8 and 140/5) keep static standing sag under ~2 deg while maintaining well-damped stance and smooth swing response for the lighter shins."
+}
+```

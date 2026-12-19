@@ -1,0 +1,25 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 0.85,
+  "wheel_mass_kg": 0.025,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 399,
+      "damping_N_s_per_m": 6.6,
+      "springref_m": -0.0042
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 209,
+      "damping_N_s_per_m": 3.5,
+      "springref_m": -0.0042
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 209,
+      "damping_N_s_per_m": 3.5,
+      "springref_m": -0.0042
+    }
+  },
+  "rationale": "At 1:23 scale (0.3 m length), geometric scaling of a ~10.3 t expedition truck and realistic 25 g rubber/alloy wheels give a 0.85 kg total mass (0.70 kg sprung) with ~49% of sprung load on the front axle and ~25.5% each on the middle and rear tandem axles. Setting springref_m to -0.0042 m provides ~4.2 mm static sag (matching Froude-scaled ~7.7 Hz ride frequency and slight droop preload) while matching per-wheel stiffnesses and ~0.40 critical damping keeps the chassis level at q=0 without excessive bounce during filming."
+}
+```

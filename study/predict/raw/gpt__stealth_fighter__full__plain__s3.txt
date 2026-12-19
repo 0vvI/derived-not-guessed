@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 16000,
+  "gear_unsprung_mass_kg": {
+    "nose": 100,
+    "main": 200
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 180000,
+    "damping_N_s_per_m": 23000,
+    "springref_m": -0.15973
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 260000,
+    "damping_N_s_per_m": 40500,
+    "springref_m": -0.23713
+  },
+  "rationale": "A 16000 kg operating mass is plausible for an 18 m single-engine fighter. The spring references balance the static sprung loads at the pictured pose, accounting for the centre of mass and unsprung masses, while the damping provides approximately 0.5 critical damping for each gear's equivalent supported mass."
+}
+```

@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 32000,
+  "gear_unsprung_mass_kg": {
+    "nose": 160,
+    "main": 480
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 336323,
+    "damping_N_s_per_m": 67265,
+    "springref_m": -0.089182
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1530238,
+    "damping_N_s_per_m": 306048,
+    "springref_m": -0.089182
+  },
+  "rationale": "A 32000 kg gross mass is plausible for a full-size bomber of this size, with spring preloads calculated from the static gear reactions after subtracting unsprung weight. Matched, slightly overdamped struts give an estimated peak compression of 0.10 m at a 3.05 m/s touchdown with weight-balanced lift, leaving travel margin and suppressing rebound in the idealized vertical landing model."
+}
+```

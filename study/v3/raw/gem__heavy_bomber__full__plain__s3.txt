@@ -1,0 +1,21 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 42000,
+  "gear_unsprung_mass_kg": {
+    "nose": 220,
+    "main": 650
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 233700,
+    "damping_N_s_per_m": 40000,
+    "springref_m": -0.168
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1771500,
+    "damping_N_s_per_m": 180000,
+    "springref_m": -0.101
+  },
+  "rationale": "A 28 m twin-engine heavy bomber with dual-wheel main gear and heavy ordnance reasonably weighs about 42,000 kg, distributing 10.05% of the weight to the nose gear and 44.97% to each main gear from the 8.23 m / 9.15 m wheelbase geometry. Setting springref_m at full extension (-0.168 m nose, -0.101 m main) and sizing stiffness to balance each gear's sprung static weight at q = 0 yields realistic oleo frequencies (1.22 Hz nose, 1.57 Hz main), with damping chosen around zeta ~ 0.50–0.65 on static gear load for stable landing impact absorption."
+}
+```

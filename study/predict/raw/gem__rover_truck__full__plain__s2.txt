@@ -1,0 +1,25 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 9000,
+  "wheel_mass_kg": 170,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 156000,
+      "damping_N_s_per_m": 13800,
+      "springref_m": -0.12
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 85000,
+      "damping_N_s_per_m": 7500,
+      "springref_m": -0.12
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 85000,
+      "damping_N_s_per_m": 7500,
+      "springref_m": -0.12
+    }
+  },
+  "rationale": "A 7 m full-size 6x6 expedition truck with a crew cab, external roll cage, empty rear cargo box, and 1.11 m off-road tires has an estimated curb mass of 9000 kg (170 kg unsprung per wheel), placing roughly 48% of the 7980 kg sprung weight on the front axle and 52% evenly across the middle/rear tandem bogie. Setting springref to -0.12 m gives ~1.44 Hz bounce natural frequency in static equilibrium at q = 0 with light spring preload remaining at full droop (-0.0931 m), and damping values correspond to a ~0.40 damping ratio per corner."
+}
+```

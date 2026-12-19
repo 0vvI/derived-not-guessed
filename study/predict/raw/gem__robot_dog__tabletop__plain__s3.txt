@@ -1,0 +1,15 @@
+seen: white white white white
+```json
+{
+  "body_mass_kg": 1.0,
+  "thigh_mass_kg": 0.065,
+  "shin_mass_kg": 0.035,
+  "hip_range_deg": [-75, 65],
+  "knee_range_deg": [-42, 95],
+  "hip_kp_Nm_per_rad": 2.5,
+  "hip_kd_Nm_s_per_rad": 0.09,
+  "knee_kp_Nm_per_rad": 1.8,
+  "knee_kd_Nm_s_per_rad": 0.035,
+  "rationale": "At 0.3 m (1:3 scale) with milled-looking aluminum legs, rubber feet, and a composite/metal torso housing actuators and electronics, a ~1.4 kg total mass (~71% body, ~19% thighs, ~10% shins) gives realistic inertia; joint ranges reflect the ~46 deg pre-bent zero pose to prevent knee hyperextension past straight while allowing full stride and crouch. The PD gains support standing and two-leg trot loads with minimal static sag while staying well-damped and numerically stable for the low-inertia miniature swing links."
+}
+```

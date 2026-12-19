@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 30000,
+  "gear_unsprung_mass_kg": {
+    "nose": 120,
+    "main": 240
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 250000,
+    "damping_N_s_per_m": 30000,
+    "springref_m": -0.16151,
+    "bump_m": 0.25,
+    "droop_m": 0.16
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 700000,
+    "damping_N_s_per_m": 90000,
+    "springref_m": -0.17717,
+    "bump_m": 0.32,
+    "droop_m": 0.175
+  },
+  "rationale": "A 30-tonne operating mass is plausible for a 28 m twin-engine bomber, with 14% of the sprung weight supported by the nose gear and 43% by each main gear. Negative spring references provide the required static preload at q = 0, while the travel and damping approximate heavy-aircraft oleo struts with substantial bump reserve for landing impacts."
+}
+```

@@ -1,0 +1,15 @@
+seen: white white white white
+```json
+{
+  "body_mass_kg": 0.68,
+  "thigh_mass_kg": 0.06,
+  "shin_mass_kg": 0.04,
+  "hip_range_deg": [-21, 28],
+  "knee_range_deg": [-5, 55],
+  "hip_kp_Nm_per_rad": 5.0,
+  "hip_kd_Nm_s_per_rad": 0.12,
+  "knee_kp_Nm_per_rad": 4.0,
+  "knee_kd_Nm_s_per_rad": 0.04,
+  "rationale": "At 1:3 scale, a 1.08 kg total mass reflects the machined aluminum legs and compact torso, with PD gains sized for sub-millimeter static sag and near-critical damping. Hip limits of [-21, 28] deg and knee limits of [-5, 55] deg permit +/-20 deg walking swings and a 3/4-height crouch (~26 deg hip, ~50 deg knee) while preventing front and rear feet or shins from colliding anywhere in the joint box."
+}
+```

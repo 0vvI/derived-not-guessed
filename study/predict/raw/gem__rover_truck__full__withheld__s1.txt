@@ -1,0 +1,31 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 7200,
+  "wheel_mass_kg": 140,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 80000,
+      "damping_N_s_per_m": 7200,
+      "springref_m": -0.14,
+      "bump_m": 0.21,
+      "droop_m": 0.24
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 75000,
+      "damping_N_s_per_m": 6800,
+      "springref_m": -0.14,
+      "bump_m": 0.18,
+      "droop_m": 0.22
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 70000,
+      "damping_N_s_per_m": 6400,
+      "springref_m": -0.135,
+      "bump_m": 0.18,
+      "droop_m": 0.22
+    }
+  },
+  "rationale": "At 7 m overall length with ~1.25 m tires, solid coil-sprung axles, a 4-door cab, roll cage, and empty rear camper box, a total mass of 7200 kg (with 140 kg unsprung mass per wheel/hub/axle share) distributes roughly 36%/33%/31% across the front, middle, and rear axles. Spring rates yield an off-road natural frequency near 1.35 Hz with ~0.14 m static sag (negative springref_m), ~0.38 damping ratio, and ~0.18–0.21 m bump and 0.22–0.24 m droop matching the visible fender clearances."
+}
+```

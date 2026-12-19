@@ -1,0 +1,21 @@
+seen: blue blue blue blue
+```json
+{
+  "total_mass_kg": 0.35,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.01
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 201,
+    "damping_N_s_per_m": 2.8,
+    "springref_m": -0.00306
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 280,
+    "damping_N_s_per_m": 4.9,
+    "springref_m": -0.00459
+  },
+  "rationale": "A 0.35 kg total mass suits a 0.3 m mechanized resin-and-metal filming miniature, with 0.005 kg nose and 0.01 kg main unsprung masses keeping the total CoM at 0.092 m. Setting springref_m at full extension places the aircraft in static equilibrium at q = 0 (19.3% nose / 80.7% main sprung load split, 3g bottoming capacity), and damping gives an oleo-like damping ratio near 0.40."
+}
+```

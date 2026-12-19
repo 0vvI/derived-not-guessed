@@ -1,0 +1,75 @@
+{
+ "stealth_fighter": {
+  "source": "v1/v2 measure/geom.json and proxy_geom.py constants (regression reference only; not a v3 test machine)",
+  "mesh_length": 0.981,
+  "full_L": 18.0,
+  "single": "nose",
+  "pair": "main",
+  "com": [
+   -0.002,
+   0.097,
+   0.14
+  ],
+  "body_half": [
+   0.25,
+   0.49,
+   0.05
+  ],
+  "filled_volume": 0.0166,
+  "gear": [
+   {
+    "name": "nose",
+    "kind": "nose",
+    "x": -0.0016,
+    "y": -0.2038,
+    "r": 0.0197,
+    "width": 0.0208,
+    "stroke": 0.02
+   },
+   {
+    "name": "main_L",
+    "kind": "main",
+    "x": -0.1228,
+    "y": 0.1675,
+    "r": 0.029,
+    "width": 0.0356,
+    "stroke": 0.03
+   },
+   {
+    "name": "main_R",
+    "kind": "main",
+    "x": 0.1226,
+    "y": 0.1675,
+    "r": 0.029,
+    "width": 0.0356,
+    "stroke": 0.03
+   }
+  ],
+  "belly_geoms": [
+   {
+    "half": [
+     0.06,
+     0.2,
+     0.005
+    ],
+    "pos": [
+     0,
+     0.06,
+     0.055
+    ]
+   },
+   {
+    "half": [
+     0.05,
+     0.05,
+     0.005
+    ],
+    "pos": [
+     0,
+     0.42,
+     0.105
+    ]
+   }
+  ]
+ }
+}

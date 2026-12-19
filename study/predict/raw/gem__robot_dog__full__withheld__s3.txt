@@ -1,0 +1,15 @@
+seen: white, white, white, white
+```json
+{
+  "body_mass_kg": 18.0,
+  "thigh_mass_kg": 1.5,
+  "shin_mass_kg": 0.6,
+  "hip_range_deg": [-80, 75],
+  "knee_range_deg": [-40, 105],
+  "hip_kp_Nm_per_rad": 120.0,
+  "hip_kd_Nm_s_per_rad": 4.5,
+  "knee_kp_Nm_per_rad": 140.0,
+  "knee_kd_Nm_s_per_rad": 4.5,
+  "rationale": "At 0.9 m overall length with machined aluminum legs, bulky hip actuators, and a composite body shell, a ~26.4 kg total mass (18 kg torso/head plus 2.1 kg per leg) matches full-size quadruped proportions, while the ~40–45° knee bend in the pictured stance limits extension to -40° before hyperextending and allows folding to +105°. PD gains of 120–140 N·m/rad with 4.5 N·m·s/rad damping keep static standing sag under a few millimeters while giving near-critical damping across both stance support and unloaded leg swing."
+}
+```

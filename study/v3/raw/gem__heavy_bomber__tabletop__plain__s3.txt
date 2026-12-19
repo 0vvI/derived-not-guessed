@@ -1,0 +1,21 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 0.45,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.012
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 218.0,
+    "damping_N_s_per_m": 4.5,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1730.4,
+    "damping_N_s_per_m": 14.0,
+    "springref_m": -0.00108
+  },
+  "rationale": "A 0.3 m resin-and-metal filming miniature weighs about 0.45 kg with 5 g nose and 12 g per-side dual-wheel main unsprung masses, putting 10% static load on the nose and 45% on each main gear (CoM at 0.0882/0.098 = 0.90). Setting springref_m to full extension yields static equilibrium at q = 0 with a 3g bottoming margin and Froude-scaled ~12–15 Hz bounce modes, while damping gives ~0.3–0.4 damping ratio in heave and pitch without wheel-hop chatter."
+}
+```

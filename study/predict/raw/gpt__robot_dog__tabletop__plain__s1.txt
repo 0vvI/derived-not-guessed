@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 0.85,
+  "thigh_mass_kg": 0.055,
+  "shin_mass_kg": 0.026,
+  "hip_range_deg": [-55, 65],
+  "knee_range_deg": [-40, 95],
+  "hip_kp_Nm_per_rad": 6.0,
+  "hip_kd_Nm_s_per_rad": 0.09,
+  "knee_kp_Nm_per_rad": 4.5,
+  "knee_kd_Nm_s_per_rad": 0.045,
+  "rationale": "The 1.174 kg total mass represents a lightweight miniature with a battery, compact servos, and metal leg assemblies. The joint limits accommodate walking and crouching without knee hyperextension, while the PD gains provide firm stance support and controlled motion suitable for filming."
+}
+```

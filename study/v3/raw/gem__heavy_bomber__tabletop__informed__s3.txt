@@ -1,0 +1,21 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 0.4,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.012
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 190.8,
+    "damping_N_s_per_m": 7.8,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1526.0,
+    "damping_N_s_per_m": 46.4,
+    "springref_m": -0.00108
+  },
+  "rationale": "A 0.3 m filming miniature of this twin-boom bomber weighs about 0.40 kg (with ~7% total unsprung wheel/strut mass), and the 0.0882/0.098 m COM geometry puts 10% of the weight on the nose gear and 45% on each main gear, giving exact static equilibrium at q=0 when springref_m is placed at full extension. Setting oleo damping to ~1.45-1.5x critical absorbs the 0.316 m/s touchdown well short of the positive stroke limits while preventing rebound bounce and settling quickly."
+}
+```

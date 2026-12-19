@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.25,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 125.35,
+    "damping_N_s_per_m": 1.7,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 985.54,
+    "damping_N_s_per_m": 10.34,
+    "springref_m": -0.00108
+  },
+  "rationale": "A 250 g mass is plausible for a detailed 0.3 m filming miniature. The springs balance the static loads at q = 0 after accounting for unsprung masses, with zero preload at full extension and approximately 50% critical damping based on each gear's supported sprung mass."
+}
+```

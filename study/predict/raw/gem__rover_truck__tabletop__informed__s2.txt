@@ -1,0 +1,25 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 0.8,
+  "wheel_mass_kg": 0.02,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 716.3,
+      "damping_N_s_per_m": 15.62,
+      "springref_m": -0.00225
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 383.1,
+      "damping_N_s_per_m": 8.35,
+      "springref_m": -0.00225
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 383.1,
+      "damping_N_s_per_m": 8.35,
+      "springref_m": -0.00225
+    }
+  },
+  "rationale": "Scaled to the 1:23 tabletop truck (0.8 kg total with 0.02 kg unsprung wheels), the spring stiffnesses and -0.00225 m springref balance vertical weight and pitch moment around the forward COM at q=0 while giving a ~10.5 Hz corner frequency (Froude-matched ~2.2 Hz full-scale). A 0.72 damping ratio prevents bottoming out on the 0.015 m ledge drop or 0.009 m logs and settles bumps quickly without bouncing."
+}
+```

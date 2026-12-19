@@ -1,0 +1,21 @@
+seen: blue, blue, blue, blue
+```json
+{
+  "total_mass_kg": 0.25,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 148.48,
+    "damping_N_s_per_m": 5.5,
+    "springref_m": -0.00306
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 206.98,
+    "damping_N_s_per_m": 9.4,
+    "springref_m": -0.00459
+  },
+  "rationale": "A 0.25 kg mass fits a 0.3 m tabletop filming miniature with 0.010 kg total unsprung gear mass, and setting springref_m to full extension with stiffnesses matched to the 19.3%/80.7% static weight split rests the airframe at q = 0. Choosing near-critical damping (zeta ~ 1.05) absorbs the 0.394 m/s touchdown well within strut travel without rebound lift-off and settles quickly."
+}
+```

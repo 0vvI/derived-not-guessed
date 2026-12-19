@@ -1,0 +1,5 @@
+seen: tan tan tan tan
+
+```json
+{"total_mass_kg": 0.55, "wheel_mass_kg": 0.018, "axles": {"front": {"spring_stiffness_N_per_m": 200, "damping_N_s_per_m": 5.9, "springref_m": -0.00499}, "middle": {"spring_stiffness_N_per_m": 117, "damping_N_s_per_m": 3.4, "springref_m": -0.005}, "rear": {"spring_stiffness_N_per_m": 117, "damping_N_s_per_m": 3.4, "springref_m": -0.005}, "rationale": "A 0.3 m, 1:23 hobby-built 6x6 with a box body should weigh about 0.55 kg with 18 g wheels; the 0.442 kg sprung weight is split so the moments balance at the CoM (0.0755 m), with the two rear axles sharing equally (front 1.0 N, middle and rear 0.585 N per wheel). Stiffness is set in proportion to load for an even 5 mm static sag (about 7 Hz, which is about 1.5 Hz at full scale by Froude scaling), so q=0 is level, and damping is about 0.65 of critical, so ledge landings (~0.4 m/s) and the 9 mm logs compress at most about 6 mm, below the 8 mm bump stop, and settle within about one cycle."}}
+```

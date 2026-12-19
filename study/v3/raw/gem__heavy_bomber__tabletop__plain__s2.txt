@@ -1,0 +1,21 @@
+seen: olive, olive, olive, olive
+```json
+{
+  "total_mass_kg": 0.45,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.018
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 223.5,
+    "damping_N_s_per_m": 3.0,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1676.0,
+    "damping_N_s_per_m": 15.8,
+    "springref_m": -0.00108
+  },
+  "rationale": "A 0.3 m sturdy filming miniature of a twin-engine bomber weighs about 0.45 kg with 0.004 kg on the single-wheel nose gear and 0.018 kg on each heavier twin-wheel main gear (preserving the 10%/45%/45% static weight split on the 0.41 kg sprung airframe). Setting springref_m to each strut's full-extension limit gives zero preload, 1g static equilibrium at q=0, and 3g bottoming capacity, with damping tuned to ~0.45-0.50 of corner critical damping to prevent bouncing when rolling or landing."
+}
+```

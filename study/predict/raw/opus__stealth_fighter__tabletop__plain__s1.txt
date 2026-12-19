@@ -1,0 +1,5 @@
+seen: grey, blue, grey, blue
+
+```json
+{"total_mass_kg": 0.2, "gear_unsprung_mass_kg": {"nose": 0.0012, "main": 0.003}, "nose": {"spring_stiffness_N_per_m": 105, "damping_N_s_per_m": 2.0, "springref_m": -0.0035}, "main": {"spring_stiffness_N_per_m": 147, "damping_N_s_per_m": 3.4, "springref_m": -0.0052}, "rationale": "A 0.3 m plastic or resin fighter model with metal gear weighs about 0.2 kg; with the CoM 0.092 m behind the nose gear and the mains 0.114 m behind it, the nose carries about 19% of the weight and each main about 40%. Each springref sits just beyond full extension, so q=0 is the static pose with a slight preload when airborne. That gives about 7-8 Hz bounce, which is roughly a full-scale oleo scaled by sqrt(60), at damping ratio about 0.5, and about 2.8x static load at bottoming."}
+```

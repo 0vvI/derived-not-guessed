@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 14500,
+  "gear_unsprung_mass_kg": {
+    "nose": 100,
+    "main": 200
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 180000,
+    "damping_N_s_per_m": 16000,
+    "springref_m": -0.11445,
+    "bump_m": 0.18,
+    "droop_m": 0.10
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 480000,
+    "damping_N_s_per_m": 43000,
+    "springref_m": -0.121603,
+    "bump_m": 0.22,
+    "droop_m": 0.11
+  },
+  "rationale": "A 14500 kg operating mass is plausible for an 18 m delta-wing fighter, with the 14000 kg sprung mass distributed 15% to the nose and 42.5% to each main gear. Negative spring references balance gravity at the pictured stance, while approximately 40% critical damping and greater main-gear travel provide controlled landing compression and rebound."
+}
+```

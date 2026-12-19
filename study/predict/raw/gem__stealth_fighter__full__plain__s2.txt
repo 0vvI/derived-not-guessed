@@ -1,0 +1,21 @@
+seen: grey blue grey blue
+```json
+{
+  "total_mass_kg": 18000,
+  "gear_unsprung_mass_kg": {
+    "nose": 75,
+    "main": 185
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 178800,
+    "damping_N_s_per_m": 24000,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 253600,
+    "damping_N_s_per_m": 42000,
+    "springref_m": -0.275
+  },
+  "rationale": "For an 18 m single-engine stealth tactical fighter with large tires and wide-track gear, 18,000 kg is a representative normal operational mass (giving 18.9% static sprung load on the nose and 40.5% on each main gear, minus 75 kg nose / 185 kg main unsprung wheel-and-lower-strut masses). Setting springref_m at full extension places the pictured q=0 pose at one-third stroke static equilibrium (~1 Hz bounce, 3g at bottoming), and linear damping is tuned to ~0.5 critical damping in heave for controlled touchdown energy absorption without excessive impact spikes."
+}
+```

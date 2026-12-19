@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 0.32,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.008,
+    "main": 0.016
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 140,
+    "damping_N_s_per_m": 2.2,
+    "springref_m": -0.003924,
+    "bump_m": 0.005,
+    "droop_m": 0.004
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 280,
+    "damping_N_s_per_m": 4.5,
+    "springref_m": -0.003924,
+    "bump_m": 0.006,
+    "droop_m": 0.004
+  },
+  "rationale": "A 320 g miniature with 280 g of sprung mass and a 20/40/40 percent sprung-load distribution gives static equilibrium at q = 0 with 3.924 mm of spring preload. Approximately 40 percent critical damping and 9–10 mm of total suspension travel provide controlled, visibly compliant motion for filming."
+}
+```

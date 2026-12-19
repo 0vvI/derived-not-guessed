@@ -1,0 +1,5 @@
+seen: olive, olive, olive, olive
+
+```json
+{"total_mass_kg": 0.2, "gear_unsprung_mass_kg": {"nose": 0.003, "main": 0.006}, "nose": {"spring_stiffness_N_per_m": 170, "damping_N_s_per_m": 1.55, "springref_m": -0.00128, "bump_m": 0.003, "droop_m": 0.001}, "main": {"spring_stiffness_N_per_m": 630, "damping_N_s_per_m": 5.7, "springref_m": -0.00127, "bump_m": 0.0025, "droop_m": 0.001}, "rationale": "A built-up 0.3 m plastic kit with about 0.3 m span weighs about 0.2 kg, including the gears. The nose carries about 12% of the sprung weight and each main about 44%. The stiffnesses give a Froude-scaled ride frequency of about 14 Hz (about 1.5 Hz at full scale). Each springref equals minus the static load divided by k, so q=0 is static equilibrium. Damping is about 0.4 of critical. The travel values are a heavy-bomber oleo stroke of about 0.3 m scaled by 1:93, so the strut bottoms before the tyre reaches the airframe and tops out with a small preload."}
+```

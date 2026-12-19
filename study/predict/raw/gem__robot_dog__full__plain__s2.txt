@@ -1,0 +1,15 @@
+seen: white, white, white, white
+```json
+{
+  "body_mass_kg": 16.0,
+  "thigh_mass_kg": 1.6,
+  "shin_mass_kg": 0.6,
+  "hip_range_deg": [-80, 75],
+  "knee_range_deg": [-40, 100],
+  "hip_kp_Nm_per_rad": 120,
+  "hip_kd_Nm_s_per_rad": 7.0,
+  "knee_kp_Nm_per_rad": 150,
+  "knee_kd_Nm_s_per_rad": 4.0,
+  "rationale": "At 0.9 m long with machined aluminum legs and large hip actuators, the robot's total mass is ~24.8 kg (16.0 kg chassis/battery/hip stators plus 2.2 kg per leg, keeping shin+foot inertia low at 0.6 kg). Relative to the pictured standing pose (thigh ~24 deg back, knee bent ~47 deg from straight), knee limits of [-40, 100] deg avoid hyperextension while allowing deep crouching, hip limits of [-80, 75] deg allow full stride sweep, and PD gains of 120/7 and 150/4 keep static knee sag around 2 deg with near-critical damping in stance and swing."
+}
+```

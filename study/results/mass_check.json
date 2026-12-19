@@ -1,0 +1,126 @@
+{
+ "rover_truck__full__x0.5": {
+  "functional_v1": false,
+  "functional_v2": true,
+  "tests_dt": {
+   "R1_rest": true,
+   "R2_drop": true,
+   "R3_logs": false,
+   "v2_R3_logs": true,
+   "v2_R0_contact": true
+  }
+ },
+ "rover_truck__full__x2.0": {
+  "functional_v1": false,
+  "functional_v2": true,
+  "tests_dt": {
+   "R1_rest": true,
+   "R2_drop": true,
+   "R3_logs": false,
+   "v2_R3_logs": true,
+   "v2_R0_contact": true
+  }
+ },
+ "rover_truck__tabletop__x0.5": {
+  "functional_v1": false,
+  "functional_v2": true,
+  "tests_dt": {
+   "R1_rest": true,
+   "R2_drop": true,
+   "R3_logs": false,
+   "v2_R3_logs": true,
+   "v2_R0_contact": true
+  }
+ },
+ "rover_truck__tabletop__x2.0": {
+  "functional_v1": false,
+  "functional_v2": true,
+  "tests_dt": {
+   "R1_rest": true,
+   "R2_drop": true,
+   "R3_logs": false,
+   "v2_R3_logs": true,
+   "v2_R0_contact": true
+  }
+ },
+ "stealth_fighter__full__x0.5": {
+  "functional_v1": false,
+  "functional_v2": true,
+  "tests_dt": {
+   "F1_rest": true,
+   "F2_drop": false,
+   "F3_settle": true,
+   "v2_F2_drop": true,
+   "v2_F0_contact": true
+  }
+ },
+ "stealth_fighter__full__x2.0": {
+  "functional_v1": false,
+  "functional_v2": true,
+  "tests_dt": {
+   "F1_rest": true,
+   "F2_drop": false,
+   "F3_settle": true,
+   "v2_F2_drop": true,
+   "v2_F0_contact": true
+  }
+ },
+ "stealth_fighter__tabletop__x0.5": {
+  "functional_v1": false,
+  "functional_v2": true,
+  "tests_dt": {
+   "F1_rest": true,
+   "F2_drop": false,
+   "F3_settle": true,
+   "v2_F2_drop": true,
+   "v2_F0_contact": true
+  }
+ },
+ "stealth_fighter__tabletop__x2.0": {
+  "functional_v1": false,
+  "functional_v2": true,
+  "tests_dt": {
+   "F1_rest": true,
+   "F2_drop": false,
+   "F3_settle": true,
+   "v2_F2_drop": true,
+   "v2_F0_contact": true
+  }
+ },
+ "robot_dog__full__x0.5": {
+  "functional_v1": true,
+  "functional_v2": true,
+  "tests_dt": {
+   "D1_limits": true,
+   "D2_function": true,
+   "D3_stand": true
+  }
+ },
+ "robot_dog__full__x2.0": {
+  "functional_v1": true,
+  "functional_v2": true,
+  "tests_dt": {
+   "D1_limits": true,
+   "D2_function": true,
+   "D3_stand": true
+  }
+ },
+ "robot_dog__tabletop__x0.5": {
+  "functional_v1": true,
+  "functional_v2": true,
+  "tests_dt": {
+   "D1_limits": true,
+   "D2_function": true,
+   "D3_stand": true
+  }
+ },
+ "robot_dog__tabletop__x2.0": {
+  "functional_v1": true,
+  "functional_v2": true,
+  "tests_dt": {
+   "D1_limits": true,
+   "D2_function": true,
+   "D3_stand": true
+  }
+ }
+}

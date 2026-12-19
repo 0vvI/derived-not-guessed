@@ -1,0 +1,25 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 42000,
+  "gear_unsprung_mass_kg": {
+    "nose": 220,
+    "main": 500
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 270000,
+    "damping_N_s_per_m": 33000,
+    "springref_m": -0.18,
+    "bump_m": 0.28,
+    "droop_m": 0.18
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1100000,
+    "damping_N_s_per_m": 125000,
+    "springref_m": -0.16,
+    "bump_m": 0.25,
+    "droop_m": 0.16
+  },
+  "rationale": "A 28 m twin-boom heavy propeller bomber scales to roughly 42,000 kg with a ~12% nose / 88% dual-wheel main static load split and ~1,220 kg total unsprung wheel-and-fork mass. Stiffness and negative springref values balance the sprung weight at q = 0 (~1.2 Hz bounce frequency) with ~0.45 critical damping to absorb touchdown energy within the visible oleo stroke and nacelle/fuselage clearances."
+}
+```

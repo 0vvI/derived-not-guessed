@@ -1,0 +1,25 @@
+seen: grey grey grey grey
+```json
+{
+  "total_mass_kg": 15000,
+  "gear_unsprung_mass_kg": {
+    "nose": 45,
+    "main": 110
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 100000,
+    "damping_N_s_per_m": 18000,
+    "springref_m": -0.2,
+    "bump_m": 0.22,
+    "droop_m": 0.14
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 280000,
+    "damping_N_s_per_m": 45000,
+    "springref_m": -0.22,
+    "bump_m": 0.25,
+    "droop_m": 0.15
+  },
+  "rationale": "An 18 m single-engine delta-wing fighter has a typical operational mass around 15,000 kg with roughly 14% static sprung weight on the nose gear and 43% on each main gear. Based on the exposed oleo chrome lengths and tyre-to-airframe clearances relative to the 18 m airframe, the struts have 0.22 m (nose) and 0.25 m (main) of bump travel, negative springref values to support static 1g weight at q=0 with ~30% preload at full droop, and ~1.1 Hz / ~0.55 damping ratio tuning to absorb a ~3 m/s landing sink rate."
+}
+```

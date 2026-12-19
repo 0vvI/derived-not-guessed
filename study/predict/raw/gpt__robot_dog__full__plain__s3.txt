@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 15.0,
+  "thigh_mass_kg": 1.35,
+  "shin_mass_kg": 0.65,
+  "hip_range_deg": [-70, 80],
+  "knee_range_deg": [-40, 105],
+  "hip_kp_Nm_per_rad": 180,
+  "hip_kd_Nm_s_per_rad": 6.0,
+  "knee_kp_Nm_per_rad": 140,
+  "knee_kd_Nm_s_per_rad": 3.5,
+  "rationale": "A total mass of 23 kg is plausible for a full-size quadruped with a battery-heavy torso, metal limbs and integrated electric actuators. The joint limits accommodate walking and crouching while preventing knee hyperextension, and the PD gains provide firm stance support with moderate damping."
+}
+```

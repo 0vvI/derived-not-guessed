@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 15500,
+  "gear_unsprung_mass_kg": {
+    "nose": 90,
+    "main": 175
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 152570,
+    "damping_N_s_per_m": 19000,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 217850,
+    "damping_N_s_per_m": 33000,
+    "springref_m": -0.275
+  },
+  "rationale": "A mass of 15500 kg is representative of an 18 m single-engine delta-wing fighter, with the specified centre of mass distributing approximately 18.9% of the static weight to the nose gear and 40.5% to each main gear. Spring stiffnesses account for unsprung masses and establish static equilibrium at the pictured pose, with zero spring force at full extension and damping ratios of approximately 0.45 for controlled landing and rebound."
+}
+```

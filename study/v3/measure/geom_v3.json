@@ -1,0 +1,206 @@
+{
+ "stealth_fighter": {
+  "source": "v1/v2 measure/geom.json and proxy_geom.py constants (regression reference only; not a v3 test machine)",
+  "mesh_length": 0.981,
+  "full_L": 18.0,
+  "single": "nose",
+  "pair": "main",
+  "com": [
+   -0.002,
+   0.097,
+   0.14
+  ],
+  "body_half": [
+   0.25,
+   0.49,
+   0.05
+  ],
+  "filled_volume": 0.0166,
+  "gear": [
+   {
+    "name": "nose",
+    "kind": "nose",
+    "x": -0.0016,
+    "y": -0.2038,
+    "r": 0.0197,
+    "width": 0.0208,
+    "stroke": 0.02
+   },
+   {
+    "name": "main_L",
+    "kind": "main",
+    "x": -0.1228,
+    "y": 0.1675,
+    "r": 0.029,
+    "width": 0.0356,
+    "stroke": 0.03
+   },
+   {
+    "name": "main_R",
+    "kind": "main",
+    "x": 0.1226,
+    "y": 0.1675,
+    "r": 0.029,
+    "width": 0.0356,
+    "stroke": 0.03
+   }
+  ],
+  "belly_geoms": [
+   {
+    "half": [
+     0.06,
+     0.2,
+     0.005
+    ],
+    "pos": [
+     0,
+     0.06,
+     0.055
+    ]
+   },
+   {
+    "half": [
+     0.05,
+     0.05,
+     0.005
+    ],
+    "pos": [
+     0,
+     0.42,
+     0.105
+    ]
+   }
+  ]
+ },
+ "heavy_bomber": {
+  "source": "v3/measure/heavy_bomber_measured.json + strokes_reading1/2.json (finalise.py)",
+  "mesh_length": 0.8343605324883483,
+  "full_L": 28.0,
+  "single": "nose",
+  "pair": "main",
+  "com": [
+   -0.00029320838345591084,
+   -0.10907063741018092,
+   0.1259583161115386
+  ],
+  "body_half": [
+   0.2499919392341974,
+   0.2982776216884082,
+   0.05319533750043429
+  ],
+  "filled_volume": 0.008471697568893433,
+  "single_gear_share_measured": -0.1646789263119177,
+  "gear": [
+   {
+    "name": "nose",
+    "kind": "nose",
+    "x": -0.0019501848943075323,
+    "y": -0.35432931982675236,
+    "r": 0.020303205572629164,
+    "width": 0.021551902095665605,
+    "stroke": 0.01
+   },
+   {
+    "name": "main_L",
+    "kind": "main",
+    "x": -0.13839507699673806,
+    "y": -0.08174653794492925,
+    "r": 0.02386006499095443,
+    "width": 0.04565432355111852,
+    "stroke": 0.006
+   },
+   {
+    "name": "main_R",
+    "kind": "main",
+    "x": 0.13738919200156402,
+    "y": -0.0818928074495278,
+    "r": 0.023916822048801405,
+    "width": 0.04560064774312875,
+    "stroke": 0.006
+   }
+  ],
+  "strokes": {
+   "nose": {
+    "reading1": 0.015,
+    "reading2": 0.01,
+    "used": 0.01,
+    "rule": "smaller (readings differ by more than 20%)"
+   },
+   "main": {
+    "reading1": 0.006,
+    "reading2": 0.016,
+    "used": 0.006,
+    "rule": "smaller (readings differ by more than 20%)"
+   }
+  },
+  "level_pitch_deg": -2.8160065991740577,
+  "level_roll_deg": -0.004425470660164387,
+  "deviation": {
+   "V3-D1": "centre of mass y moved from -0.0369 (single-gear share -0.165) to -0.1091 (nose gear 10% of the static weight)"
+  }
+ },
+ "helicopter": {
+  "source": "v3/measure/helicopter_measured.json + strokes_reading1/2.json (finalise.py)",
+  "mesh_length": 0.9791478652675293,
+  "full_L": 14.0,
+  "single": "tail",
+  "pair": "main",
+  "com": [
+   -0.00032078570746050253,
+   -0.06201554339404569,
+   0.1427802249403724
+  ],
+  "body_half": [
+   0.16182125126114802,
+   0.3369273738420771,
+   0.10199088518060215
+  ],
+  "filled_volume": 0.012179948389530182,
+  "single_gear_share_measured": 0.0513255340804898,
+  "gear": [
+   {
+    "name": "main_L",
+    "kind": "main",
+    "x": -0.25317936752768216,
+    "y": -0.0860633120002141,
+    "r": 0.02471677926774996,
+    "width": 0.02769573978528095,
+    "stroke": 0.005
+   },
+   {
+    "name": "main_R",
+    "kind": "main",
+    "x": 0.2533062785864033,
+    "y": -0.08596601045089737,
+    "r": 0.024873346848080662,
+    "width": 0.02806104675578555,
+    "stroke": 0.005
+   },
+   {
+    "name": "tail",
+    "kind": "tail",
+    "x": 4.047383666242344e-05,
+    "y": 0.38157166323185976,
+    "r": 0.015264468070727509,
+    "width": 0.017713436421578417,
+    "stroke": 0.009
+   }
+  ],
+  "strokes": {
+   "tail": {
+    "reading1": 0.017,
+    "reading2": 0.009,
+    "used": 0.009,
+    "rule": "smaller (readings differ by more than 20%)"
+   },
+   "main": {
+    "reading1": 0.007,
+    "reading2": 0.005,
+    "used": 0.005,
+    "rule": "smaller (readings differ by more than 20%)"
+   }
+  },
+  "level_pitch_deg": -0.46992561254812437,
+  "level_roll_deg": -0.0055713005374343995
+ }
+}

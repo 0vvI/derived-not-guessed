@@ -1,0 +1,5 @@
+seen: tan, tan, tan, tan
+
+```json
+{"total_mass_kg": 11000, "wheel_mass_kg": 280, "axles": {"front": {"spring_stiffness_N_per_m": 115000, "damping_N_s_per_m": 9000, "springref_m": -0.151, "bump_m": 0.20, "droop_m": 0.15}, "middle": {"spring_stiffness_N_per_m": 100000, "damping_N_s_per_m": 7500, "springref_m": -0.142, "bump_m": 0.18, "droop_m": 0.14}, "rear": {"spring_stiffness_N_per_m": 100000, "damping_N_s_per_m": 7500, "springref_m": -0.142, "bump_m": 0.18, "droop_m": 0.14}}, "rationale": "A 7 m 6x6 expedition truck with a crew cab, a composite camper box and tyres about 1.2 m across weighs about 11 t. Each wheel carries about 280 kg unsprung, because the beam axles with diff housings are part of it. The sprung mass splits about 38% to the front axle and 31% to each tandem axle. The coil rates give a ride of about 1.3 Hz with about 0.3 damping ratio, and each springref is minus the static sag (load/k). Bump is about 0.2 m before the axle reaches the frame rails (the tyre-to-arch gap is larger, about 0.35 m), and droop is about 0.15 m on the short coilovers."}
+```

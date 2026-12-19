@@ -1,0 +1,5 @@
+seen: tan, tan, tan, tan
+
+```json
+{"total_mass_kg": 0.5, "wheel_mass_kg": 0.018, "axles": {"front": {"spring_stiffness_N_per_m": 135, "damping_N_s_per_m": 2.2, "springref_m": -0.0051, "bump_m": 0.010, "droop_m": 0.008}, "middle": {"spring_stiffness_N_per_m": 120, "damping_N_s_per_m": 1.9, "springref_m": -0.0051, "bump_m": 0.011, "droop_m": 0.008}, "rear": {"spring_stiffness_N_per_m": 120, "damping_N_s_per_m": 1.9, "springref_m": -0.0051, "bump_m": 0.011, "droop_m": 0.008}, "rationale": "The 0.3 m model, built like a micro 6x6 crawler with solid axles and roughly 54 mm tyres, comes to about 0.5 kg; I put 36% of the sprung weight on the front axle and 32% on each rear axle, and chose springs for about 7 Hz (the real truck's 1.5 Hz scaled by sqrt(23)) with about 0.35 damping ratio. That gives about 5 mm of static sag, so springref is -0.0051 m. Bump is the 10-11 mm gap the side views show between the tyre tops and the arches or body, and droop is set to about 8 mm for the crawler-style link arms."}
+```

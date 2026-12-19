@@ -1,0 +1,5 @@
+seen: grey grey grey grey
+
+```json
+{"total_mass_kg": 17000, "gear_unsprung_mass_kg": {"nose": 60, "main": 180}, "nose": {"spring_stiffness_N_per_m": 190000, "damping_N_s_per_m": 122000, "springref_m": -0.162}, "main": {"spring_stiffness_N_per_m": 280000, "damping_N_s_per_m": 174000, "springref_m": -0.235}, "rationale": "A 17 t landing mass for an 18 m single-engine, two-seat fighter, split by the CoM lever (about 19% of the weight on the nose and 40.5% on each main); each spring's springref puts its static load exactly at q=0 and stays inside the extension stop, so with lift equal to weight the strut is not pushed onto its stop. The struts are heavily overdamped (zeta about 2 to 2.5, body modes 1.0 to 1.2 Hz), so the 3.05 m/s touchdown uses only about 0.1 to 0.15 m of stroke, rebounds without overshoot or wheel lift-off, and settles within about 2 s."}
+```

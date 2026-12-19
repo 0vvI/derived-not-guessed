@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.36,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.008
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 260,
+    "damping_N_s_per_m": 4.1,
+    "springref_m": -0.002471
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 400,
+    "damping_N_s_per_m": 7.4,
+    "springref_m": -0.003366
+  },
+  "rationale": "A 360 g total mass is plausible for a detailed 1:60 moving miniature with functional landing gear. Spring preloads balance the static weight distribution at the pictured pose, accounting for unsprung masses, while moderate damping suppresses bouncing and preserves compliant suspension motion."
+}
+```

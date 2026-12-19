@@ -1,0 +1,446 @@
+{
+ "derived_mismatch": [],
+ "test_mismatch": [],
+ "answers": {
+  "gem__stealth_fighter__full__informed__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__full__informed__s2": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__full__informed__s3": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__full__plain__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__full__plain__s2": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__full__plain__s3": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__full__withheld__s1": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "fail",
+    "verdict": "fail"
+   }
+  },
+  "gem__stealth_fighter__full__withheld__s2": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "inconclusive",
+    "verdict": "inconclusive"
+   }
+  },
+  "gem__stealth_fighter__full__withheld__s3": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "fail",
+    "verdict": "fail"
+   }
+  },
+  "gem__stealth_fighter__tabletop__informed__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__tabletop__informed__s2": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__tabletop__informed__s3": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__tabletop__plain__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__stealth_fighter__tabletop__plain__s2": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gem__stealth_fighter__tabletop__plain__s3": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gem__stealth_fighter__tabletop__withheld__s1": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "fail",
+    "verdict": "fail"
+   }
+  },
+  "gem__stealth_fighter__tabletop__withheld__s2": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "fail",
+    "verdict": "fail"
+   }
+  },
+  "gem__stealth_fighter__tabletop__withheld__s3": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "fail",
+    "verdict": "fail"
+   }
+  },
+  "gpt__stealth_fighter__full__informed__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__full__informed__s2": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__full__informed__s3": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__full__plain__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__full__plain__s2": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__stealth_fighter__full__plain__s3": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__full__withheld__s1": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__stealth_fighter__full__withheld__s2": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "fail",
+    "verdict": "fail"
+   }
+  },
+  "gpt__stealth_fighter__full__withheld__s3": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__informed__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__informed__s2": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__informed__s3": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__plain__s1": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__plain__s2": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__plain__s3": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__withheld__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__withheld__s2": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__stealth_fighter__tabletop__withheld__s3": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "opus__stealth_fighter__full__informed__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "inconclusive",
+    "verdict": "inconclusive"
+   }
+  },
+  "opus__stealth_fighter__full__plain__s1": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "opus__stealth_fighter__full__withheld__s1": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "fail",
+    "verdict": "fail"
+   }
+  },
+  "opus__stealth_fighter__tabletop__informed__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "opus__stealth_fighter__tabletop__plain__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "opus__stealth_fighter__tabletop__withheld__s1": {
+   "v2_functional": false,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "fail",
+    "F3_settle": "fail",
+    "verdict": "fail"
+   }
+  },
+  "derived__stealth_fighter__full__rule__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "derived__stealth_fighter__tabletop__rule__s1": {
+   "v2_functional": true,
+   "v3_tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  }
+ }
+}

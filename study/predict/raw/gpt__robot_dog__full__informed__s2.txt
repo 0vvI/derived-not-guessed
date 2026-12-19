@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 17.0,
+  "thigh_mass_kg": 1.15,
+  "shin_mass_kg": 0.65,
+  "hip_range_deg": [-23, 30],
+  "knee_range_deg": [-8, 55],
+  "hip_kp_Nm_per_rad": 650,
+  "hip_kd_Nm_s_per_rad": 28,
+  "knee_kp_Nm_per_rad": 550,
+  "knee_kd_Nm_s_per_rad": 18,
+  "rationale": "The 24.2 kg total mass and stiff PD gains are consistent with a full-size electric quadruped and should limit standing sag to a few millimetres. The ranges accommodate the required crouch and 20-degree swings while limiting interference, although guaranteed collision clearance requires verification against the actual proxy geometry."
+}
+```

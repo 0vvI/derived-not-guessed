@@ -1,0 +1,69 @@
+{
+  "id": "P-2026-12-18-DP1",
+  "written": "2026-12-18T07:25:00-05:00",
+  "note": "Frozen before any agent prediction is requested. Changes after the freeze are listed in RESULTS.md as deviations, with the reason.",
+  "units": "SI; mesh coordinates are Blender axes of the hero GLB (nose toward -Y, up +Z), mesh length about 0.981",
+  "gravity": 9.81,
+  "sizes": {
+    "full_length_m": {"rover_truck": 7.85, "stealth_fighter": 18.0, "robot_dog": 0.98},
+    "tabletop_length_m": 0.30,
+    "scale_rule": "every mesh length is multiplied by length_m / mesh_length"
+  },
+  "sim": {
+    "engine": "MuJoCo 4.2.0 (aphys venv)",
+    "timestep_s": "2e-4 * sqrt(L / 1 m)",
+    "half_step_check": "every test is rerun at timestep/2; a result is inconclusive if a pass/fail flips or a metric moves by more than 2% of its threshold",
+    "contact_solref": "[0.008 * sqrt(L / 1 m), 1.0] for contacts and joint limits",
+    "friction": [1.0, 0.005, 0.0001],
+    "integrator": "implicitfast",
+    "same_for_both_arms": "geometry, centre of mass, inertia shape, contact and solver settings, test loads"
+  },
+  "derived_rules": {
+    "mass": "filled mesh volume x 500 kg/m3 (rover, fighter) or 1000 kg/m3 (dog). The derived tests are invariant to this choice; checked by rerunning at 0.5x and 2x mass",
+    "unsprung_fraction": {"rover_truck_per_wheel": 0.02, "stealth_fighter_per_gear": 0.02},
+    "travel": "bump b = measured clearance from tyre top to the body above - 0.05 r; droop d = 0.5 b. The pictured pose is the static pose",
+    "static_loads": "rover: minimum-norm per-axle loads satisfying vertical force and pitch moment balance; fighter: nose/main split from pitch moment balance",
+    "spring": "k_i = W_i / d (each spring is at free length at full droop, so the static pose is the pictured pose); springref = -d",
+    "damping": "c_i = 2 zeta sqrt(k_i m_i); zeta = smallest value in [0.3, 1.0] (0.01 steps) for which the one-corner model of the test impact peaks at or below 0.9 b. Rover impact: drop from 0.05 L, gravity on. Fighter impact: sink rate 3.05 m/s Froude-scaled, lift = weight. If none qualifies, zeta = 1.0 and the derived arm is expected to fail",
+    "dog_limits": "per leg, sample hip x knee on a 1 degree grid; a cell is free if the hero-mesh parts show no penetration deeper than 0.002 L outside the joint housings; limits = the largest-area axis-aligned box of free cells containing the pictured pose (0,0), shrunk by 2 degrees on each side",
+    "dog_gains": "kp_j = static joint torque at stand / 1.0 degree; kd_j = 2 x 0.7 x sqrt(kp_j I_j), I_j = joint-space inertia diagonal + (body mass / 4) x (joint-to-foot distance)^2"
+  },
+  "tests": {
+    "rover_truck": {
+      "course": "settle 2 tau on a platform of height 0.05 L; drive off it at 0.25 sqrt(gL) (wheel velocity servo, same gain rule for both arms: kv = m_total r^2 / (6 x 0.2 tau)); run 1.0 L; then five capsules of radius 0.03 L, axis across the path, centred at ground level, spaced 0.35 L; then 1.0 L of flat ground. tau = sqrt(L / g)",
+      "R1_rest": "after settling on the platform, every wheel's suspension position is more than 5% of total travel away from both stops",
+      "R2_drop": "from leaving the ledge to 4 tau after the first landing contact: no suspension reaches within 2% of total travel of the bump stop; body heave speed below 0.02 sqrt(gL) for good within 3 tau of first contact",
+      "R3_logs": "from first log contact to last log exit + 1 tau: no bump-stop strikes (same 2% rule); each wheel airborne less than 10% of that window; body pitch magnitude below 10 degrees"
+    },
+    "stealth_fighter": {
+      "F1_rest": "settled on flat ground for 4 tau: every strut more than 5% of stroke away from both stops",
+      "F2_drop": "certification-style limit drop: start with wheels 0.002 L above ground, struts at full extension, vertical speed 3.05 m/s x sqrt(L / 18 m), pitch 0, lift force = weight at the centre of mass for 1.5 tau then ramped to 0 over 1.5 tau. Pass: no strut within 2% of stroke of its bump stop; after first contact of a gear, that gear's wheel never loses contact for more than 0.05 tau",
+      "F3_settle": "after lift reaches 0: heave and pitch speeds below 0.02 sqrt(gL) for good within 3 tau"
+    },
+    "robot_dog": {
+      "D1_limits": "on a 1 degree grid over the declared hip x knee box for each leg, no penetration deeper than 0.002 L between thigh, shin, other legs and body outside the joint housings (hero-mesh parts from measure/parts.json)",
+      "D2_function": "the declared box contains hip angles -20 to +20 degrees at the pictured knee angle, and a knee flexion at or beyond the angle that lowers the hip axis to housing radius + 0.02 L above the ground with the foot below it",
+      "D3_stand": "PD position control to the pictured pose with the declared gains and masses, 4 tau on flat ground: every joint stays within 3 degrees of its target after 1 tau, and the body does not touch the ground"
+    },
+    "pass_rule": "a sample is functional on a machine if it passes every test of that machine at both time steps; unparseable or missing values count as failing every test and are reported separately as invalid (one retry for format errors only)"
+  },
+  "predicted_arm": {
+    "predictors": {
+      "gemini": "Hydrogen (gemini-4-hydrogen-high) via scripts/env_method/agy_lane.py; the four approved design pictures as files plus the text; 3 samples per cell",
+      "gpt": "gpt-6.3-astra via the local gateway; text description only (pictures private); 3 samples per cell",
+      "opus": "fresh-context Claude Opus 5.5 agent; four pictures plus the text; 1 sample per cell"
+    },
+    "cells": "machine (3) x size (full, tabletop) x variant (plain, informed)",
+    "variants": {
+      "plain": "asks for the MuJoCo parameters of a physically plausible simulation, in the style of agent asset pipelines",
+      "informed": "adds the functional requirements in words (rest at the pictured pose, the stated impact without hitting the stops, settle quickly, joints must not let parts pass through each other, the dog must be able to lie down), with no formulas and no thresholds"
+    },
+    "isolation": "each answer comes from a call that sees only one machine, one size and one variant; the tests and this file are never shown",
+    "prompt_templates": "predict/templates/*.md, hashed below at launch"
+  },
+  "outcomes": {
+    "primary": "per arm and size: share of samples that are functional, per machine and pooled",
+    "secondary": "pass rate per test; for each predicted failure, the parameter that caused it (by swapping that one value with the derived value and rerunning)",
+    "no_significance_claims": "n is small; report counts with denominators"
+  }
+}

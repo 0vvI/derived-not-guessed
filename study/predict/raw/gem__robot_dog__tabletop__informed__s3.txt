@@ -1,0 +1,15 @@
+seen: white white white white
+```json
+{
+  "body_mass_kg": 0.75,
+  "thigh_mass_kg": 0.06,
+  "shin_mass_kg": 0.035,
+  "hip_range_deg": [-22, 27],
+  "knee_range_deg": [-15, 52],
+  "hip_kp_Nm_per_rad": 4.0,
+  "hip_kd_Nm_s_per_rad": 0.12,
+  "knee_kp_Nm_per_rad": 4.0,
+  "knee_kd_Nm_s_per_rad": 0.05,
+  "rationale": "Masses reflect a ~1.13 kg 0.3 m actuated miniature with hollowed aluminum shins and a heavier motor-housing torso. Joint limits cover the 3/4-height crouch (+25.9 deg hip, +50.0 deg knee) and +/-20 deg walking swing while keeping front and rear legs separated across all limit combinations, and PD gains hold standing sag under 1 mm while remaining well-damped."
+}
+```

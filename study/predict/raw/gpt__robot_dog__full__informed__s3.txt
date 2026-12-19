@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 18.0,
+  "thigh_mass_kg": 1.4,
+  "shin_mass_kg": 0.6,
+  "hip_range_deg": [-21, 28],
+  "knee_range_deg": [-3, 52],
+  "hip_kp_Nm_per_rad": 850,
+  "hip_kd_Nm_s_per_rad": 28,
+  "knee_kp_Nm_per_rad": 650,
+  "knee_kd_Nm_s_per_rad": 12,
+  "rationale": "The 26 kg total mass and relatively light distal links are plausible for a full-size electric quadruped, with stiff PD gains to minimize standing sag. The ranges accommodate the required crouch and walking swing while limiting interference, although collision-free operation cannot be guaranteed without the complete collision geometry."
+}
+```

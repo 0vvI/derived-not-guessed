@@ -1,0 +1,25 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 0.82,
+  "wheel_mass_kg": 0.022,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 355,
+      "damping_N_s_per_m": 5.3,
+      "springref_m": -0.0045
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 198,
+      "damping_N_s_per_m": 3.0,
+      "springref_m": -0.0045
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 198,
+      "damping_N_s_per_m": 3.0,
+      "springref_m": -0.0045
+    }
+  },
+  "rationale": "A 0.82 kg total mass (0.022 kg per wheel, 0.688 kg sprung chassis) matches a ~10 t 6x6 expedition truck scaled at 1:23^3 and a 0.3 m filming miniature, while negative springref_m (-0.0045 m) supports the static weight level at q=0 with mild droop preload and a Froude-scaled bounce frequency near 7.4 Hz (~1.55 Hz full-scale). Front and tandem-rear stiffnesses balance the forward-biased CoM (0.0755 m behind the front axle), and per-wheel damping gives ~0.35 chassis damping ratio for lifelike off-road articulation without wheel hop."
+}
+```

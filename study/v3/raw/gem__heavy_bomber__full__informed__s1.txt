@@ -1,0 +1,21 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 40000,
+  "gear_unsprung_mass_kg": {
+    "nose": 250,
+    "main": 600
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 190000,
+    "damping_N_s_per_m": 90000,
+    "springref_m": -0.2
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1420000,
+    "damping_N_s_per_m": 300000,
+    "springref_m": -0.12
+  },
+  "rationale": "A 28 m twin-engine heavy bomber with dual-wheel main bogies has an operating landing mass of ~40,000 kg (38,550 kg sprung), putting ~10% static load on the nose gear and ~45% on each main gear. Choosing negative springref values slightly beyond full extension (-0.20 m nose, -0.12 m main) satisfies static equilibrium at q=0 with ~16% preload, while near-critical heave damping (~1.01) and ~0.64 pitch damping absorb the 3.05 m/s sink rate well within strut travel limits without bouncing and settle rapidly."
+}
+```

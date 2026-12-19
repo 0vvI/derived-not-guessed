@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 0.85,
+  "thigh_mass_kg": 0.075,
+  "shin_mass_kg": 0.045,
+  "hip_range_deg": [-50, 60],
+  "knee_range_deg": [-50, 80],
+  "hip_kp_Nm_per_rad": 6.0,
+  "hip_kd_Nm_s_per_rad": 0.16,
+  "knee_kp_Nm_per_rad": 4.0,
+  "knee_kd_Nm_s_per_rad": 0.055,
+  "rationale": "The 1.33 kg total mass is plausible for a 0.3 m motorized miniature with a lightweight shell and metal linkages. The joint limits assume approximately 60 degrees of knee flexion in the pictured pose, while the PD gains provide firm posture control with moderate damping for smooth, filmable motion."
+}
+```

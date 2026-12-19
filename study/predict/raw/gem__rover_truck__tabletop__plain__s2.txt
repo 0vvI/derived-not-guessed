@@ -1,0 +1,25 @@
+seen: tan, tan, tan, tan
+```json
+{
+  "total_mass_kg": 0.95,
+  "wheel_mass_kg": 0.025,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 380,
+      "damping_N_s_per_m": 7.2,
+      "springref_m": -0.005
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 202,
+      "damping_N_s_per_m": 3.8,
+      "springref_m": -0.005
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 202,
+      "damping_N_s_per_m": 3.8,
+      "springref_m": -0.005
+    }
+  },
+  "rationale": "At 1:23 scale, 0.95 kg total mass (0.80 kg sprung chassis plus six 0.025 kg wheels/tires) matches both a ~11.5-tonne expedition truck scaled by 1/23^3 and a 0.3 m detailed miniature, with static pitch equilibrium putting ~48.5% of sprung load on the front axle and ~25.8% on each tandem rear axle. Setting springref_m to -0.005 m yields 1 mm of preload at full droop, preserves 8 mm of bump travel, and tunes the suspension to a Froude-scaled ~7.0 Hz ride frequency (~1.5 Hz full-scale equivalent) with a ~0.42 damping ratio for controlled motion."
+}
+```

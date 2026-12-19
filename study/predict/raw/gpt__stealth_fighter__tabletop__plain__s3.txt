@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.32,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.008
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 240,
+    "damping_N_s_per_m": 3.4,
+    "springref_m": -0.002361
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 340,
+    "damping_N_s_per_m": 6.4,
+    "springref_m": -0.003495
+  },
+  "rationale": "A 320 g mass is plausible for a detailed 0.3 m moving miniature with lightweight construction and functional landing gear. The spring references balance the static sprung loads at the pictured pose, while moderate damping suppresses bouncing and preserves realistic suspension movement."
+}
+```

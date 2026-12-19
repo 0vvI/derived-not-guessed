@@ -1,0 +1,169 @@
+{
+ "mesh_length": 0.981,
+ "method": "measure/geom.py (patches, tyre top by z-gap, clearance = 25th percentile of per-cell lowest point over the tyre footprint)",
+ "rover_truck": {
+  "wheels": [
+   {
+    "x": -0.1344,
+    "y": -0.3032,
+    "z": 0.0779,
+    "r": 0.0779,
+    "width": 0.0765,
+    "clearance": 0.0355
+   },
+   {
+    "x": 0.1354,
+    "y": -0.3044,
+    "z": 0.0779,
+    "r": 0.0779,
+    "width": 0.0755,
+    "clearance": 0.0355
+   },
+   {
+    "x": -0.1353,
+    "y": 0.0723,
+    "z": 0.0779,
+    "r": 0.0779,
+    "width": 0.075,
+    "clearance": 0.0318
+   },
+   {
+    "x": 0.135,
+    "y": 0.0727,
+    "z": 0.0779,
+    "r": 0.0779,
+    "width": 0.0757,
+    "clearance": 0.0318
+   },
+   {
+    "x": -0.135,
+    "y": 0.2354,
+    "z": 0.0779,
+    "r": 0.0779,
+    "width": 0.0753,
+    "clearance": 0.0303
+   },
+   {
+    "x": 0.1347,
+    "y": 0.2355,
+    "z": 0.0779,
+    "r": 0.0779,
+    "width": 0.0761,
+    "clearance": 0.03
+   }
+  ],
+  "r": 0.0779,
+  "clearance_min": 0.03,
+  "bump": 0.0261
+ },
+ "stealth_fighter": {
+  "note": "deviation D-1: strut bump = visible piston length at rest, read by hand from measure/fx_gear_crops.png; fork, axle and wheel move with the piston",
+  "gear": [
+   {
+    "name": "nose",
+    "x": -0.0016,
+    "y": -0.2038,
+    "z": 0.0197,
+    "r": 0.0197,
+    "width": 0.0208,
+    "bump": 0.02
+   },
+   {
+    "name": "main_L",
+    "x": -0.1228,
+    "y": 0.1675,
+    "z": 0.029,
+    "r": 0.029,
+    "width": 0.0356,
+    "bump": 0.03
+   },
+   {
+    "name": "main_R",
+    "x": 0.1226,
+    "y": 0.1675,
+    "z": 0.029,
+    "r": 0.029,
+    "width": 0.0356,
+    "bump": 0.03
+   }
+  ]
+ },
+ "robot_dog": {
+  "leg_plane_x": 0.215,
+  "hip_housing_r": 0.08,
+  "knee_housing_r": 0.05,
+  "foot_r": 0.044,
+  "legs": {
+   "FL": {
+    "hip": [
+     -0.215,
+     -0.2008,
+     0.4995
+    ],
+    "knee": [
+     -0.215,
+     -0.132,
+     0.267
+    ],
+    "foot": [
+     -0.215,
+     -0.2533,
+     0.0441
+    ]
+   },
+   "FR": {
+    "hip": [
+     0.215,
+     -0.2008,
+     0.4995
+    ],
+    "knee": [
+     0.215,
+     -0.132,
+     0.267
+    ],
+    "foot": [
+     0.215,
+     -0.2533,
+     0.0441
+    ]
+   },
+   "RL": {
+    "hip": [
+     -0.215,
+     0.3277,
+     0.4999
+    ],
+    "knee": [
+     -0.215,
+     0.43,
+     0.272
+    ],
+    "foot": [
+     -0.215,
+     0.3215,
+     0.0444
+    ]
+   },
+   "RR": {
+    "hip": [
+     0.215,
+     0.3277,
+     0.4999
+    ],
+    "knee": [
+     0.215,
+     0.43,
+     0.272
+    ],
+    "foot": [
+     0.215,
+     0.3215,
+     0.0444
+    ]
+   }
+  },
+  "body_underside_z": 0.4,
+  "housing_note": "deviation D-5 (before any dog prediction was scored): radii = measured outer extent of the hip disc (0.075) and knee housing (0.039-0.045) plus a 0.005 seam ring: hip 0.080, knee 0.045 at first; D-6 (after scoring, while repairing the hollow solids) sets the knee to 0.050 so that it follows the same rule (0.045 + 0.005)"
+ }
+}

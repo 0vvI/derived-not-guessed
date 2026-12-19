@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 16.0,
+  "thigh_mass_kg": 1.45,
+  "shin_mass_kg": 0.55,
+  "hip_range_deg": [-75, 85],
+  "knee_range_deg": [-43, 100],
+  "hip_kp_Nm_per_rad": 320,
+  "hip_kd_Nm_s_per_rad": 10,
+  "knee_kp_Nm_per_rad": 220,
+  "knee_kd_Nm_s_per_rad": 4.5,
+  "rationale": "A total mass of 24 kg with heavier actuator-bearing thighs and lightweight distal links is plausible for a full-size electric quadruped. The joint limits accommodate the approximately 47-degree resting knee bend while preventing hyperextension, and the PD gains provide stiff stance support with moderate damping."
+}
+```

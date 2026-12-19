@@ -1,0 +1,25 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 0.36,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.01
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 240,
+    "damping_N_s_per_m": 3.2,
+    "springref_m": -0.0025,
+    "bump_m": 0.0045,
+    "droop_m": 0.0025
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 450,
+    "damping_N_s_per_m": 6.5,
+    "springref_m": -0.003,
+    "bump_m": 0.006,
+    "droop_m": 0.003
+  },
+  "rationale": "A 0.3 m filming miniature of this twin-boom bomber weighs about 0.36 kg with a tricycle weight split of 18% nose and 41% per dual-wheel main gear, giving static oleo sags of 2.5 mm nose and 3.0 mm main (negative springref_m at q=0) within the visible strut and bay-door clearances. The resulting stiffnesses yield ~2.8-3g limit stroke and ~9 Hz Froude-scaled heave frequency, paired with ~0.4 body damping ratio (and overdamped unsprung wheel modes) to absorb bumps smoothly without chatter."
+}
+```

@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 32000,
+  "gear_unsprung_mass_kg": {
+    "nose": 140,
+    "main": 310
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 179700,
+    "damping_N_s_per_m": 21200,
+    "springref_m": -0.168
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1367700,
+    "damping_N_s_per_m": 124900,
+    "springref_m": -0.101
+  },
+  "rationale": "A 32000 kg operating mass is plausible for a full-size 28 m twin-engine bomber, with the specified geometry placing approximately 10.05% of the static weight on the nose gear and 44.97% on each main gear. Spring stiffnesses balance the respective static sprung loads at q = 0, with zero spring force at full extension and damping selected for approximately 45% of critical damping using each gear's equivalent supported sprung mass."
+}
+```

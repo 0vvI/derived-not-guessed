@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.24,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 150,
+    "damping_N_s_per_m": 6.0,
+    "springref_m": -0.00289825
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 210,
+    "damping_N_s_per_m": 9.0,
+    "springref_m": -0.00433705
+  },
+  "rationale": "The spring preloads balance the static loads at the pictured height, accounting for the centre-of-mass location and unsprung masses. Near-critical damping and generous compression travel are selected to absorb the specified touchdown and suppress rebound, assuming lift decays promptly after touchdown."
+}
+```

@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 19.0,
+  "thigh_mass_kg": 1.5,
+  "shin_mass_kg": 0.75,
+  "hip_range_deg": [-55, 65],
+  "knee_range_deg": [-50, 75],
+  "hip_kp_Nm_per_rad": 300.0,
+  "hip_kd_Nm_s_per_rad": 12.0,
+  "knee_kp_Nm_per_rad": 240.0,
+  "knee_kd_Nm_s_per_rad": 6.0,
+  "rationale": "A total mass of 28 kg is plausible for a 0.9 m quadruped with a substantial torso, heavy hip actuators and lightweight metal legs. The joint limits accommodate backward-bent knees, while the PD gains provide firm posture control with damping appropriate to the heavier proximal and lighter distal links."
+}
+```

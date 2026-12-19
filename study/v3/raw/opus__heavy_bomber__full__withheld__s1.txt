@@ -1,0 +1,5 @@
+seen: olive olive olive olive
+
+```json
+{"total_mass_kg": 30000, "gear_unsprung_mass_kg": {"nose": 90, "main": 320}, "nose": {"spring_stiffness_N_per_m": 250000, "damping_N_s_per_m": 24000, "springref_m": -0.141, "bump_m": 0.18, "droop_m": 0.13}, "main": {"spring_stiffness_N_per_m": 900000, "damping_N_s_per_m": 87000, "springref_m": -0.144, "bump_m": 0.20, "droop_m": 0.13}, "rationale": "A 28 m twin-boom bomber with a wingspan of about 32 m, loaded with bombs, is put at a 30 t gross weight, similar to a P-2 Neptune. The wheelbase is about 9.4 m and the centre of mass is about 1.1 m ahead of the main gear, so about 12% of the weight sits on the nose and 44% on each main gear. Each spring is sized to a bounce of about 1.3 Hz with roughly 0.4 damping ratio; springref equals minus the static deflection, and droop stays just inside it so the strut never pulls the wheel up at full extension."}
+```

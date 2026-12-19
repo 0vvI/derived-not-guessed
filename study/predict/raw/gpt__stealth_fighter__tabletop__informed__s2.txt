@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.24,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 142.07,
+    "damping_N_s_per_m": 5.5,
+    "springref_m": -0.00306
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 198.43,
+    "damping_N_s_per_m": 9.0,
+    "springref_m": -0.00459
+  },
+  "rationale": "The spring rates balance the static load distribution at the pictured height, accounting for unsprung masses, with zero spring force at full extension. Slightly overdamped struts are selected to absorb the specified touchdown velocity within the available travel and suppress rebound while settling quickly."
+}
+```

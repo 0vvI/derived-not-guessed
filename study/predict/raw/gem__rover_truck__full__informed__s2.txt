@@ -1,0 +1,25 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 7500,
+  "wheel_mass_kg": 130,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 275000,
+      "damping_N_s_per_m": 25000,
+      "springref_m": -0.05535
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 180000,
+      "damping_N_s_per_m": 16500,
+      "springref_m": -0.04928
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 180000,
+      "damping_N_s_per_m": 16500,
+      "springref_m": -0.04928
+    }
+  },
+  "rationale": "A 7 m unloaded 6x6 expedition truck with heavy solid axles and 1.11 m tires is modeled at 7500 kg total mass (130 kg unsprung per wheel), with springref_m values balancing the 6720 kg sprung mass at q=0 across the 46.2% front / 26.9% middle / 26.9% rear static load distribution. Stiffnesses around 2.2 Hz in heave and damping around 0.63 heave / 0.50 pitch damping ratio absorb both the 0.35 m ledge drop and 0.21 m logs well within the +0.186 m bump stop while settling rapidly without bouncing."
+}
+```

@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 12000,
+  "wheel_mass_kg": 220,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 250220,
+      "damping_N_s_per_m": 17680,
+      "springref_m": -0.1
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 136820,
+      "damping_N_s_per_m": 9670,
+      "springref_m": -0.1
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 136820,
+      "damping_N_s_per_m": 9670,
+      "springref_m": -0.1
+    }
+  },
+  "rationale": "A 12-tonne operating mass and 220 kg unsprung mass per wheel are plausible for a full-size 6x6 expedition truck. The springs balance the sprung weight at the pictured pose using the specified centre of mass and equal rear-tandem loading, with approximately 1.58 Hz sprung natural frequency, 35% critical damping and slight spring preload at full droop."
+}
+```

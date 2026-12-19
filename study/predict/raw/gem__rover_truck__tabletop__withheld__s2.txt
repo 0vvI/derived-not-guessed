@@ -1,0 +1,31 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 1.15,
+  "wheel_mass_kg": 0.045,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 280,
+      "damping_N_s_per_m": 5.5,
+      "springref_m": -0.0055,
+      "bump_m": 0.009,
+      "droop_m": 0.011
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 250,
+      "damping_N_s_per_m": 4.8,
+      "springref_m": -0.0055,
+      "bump_m": 0.008,
+      "droop_m": 0.010
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 250,
+      "damping_N_s_per_m": 4.8,
+      "springref_m": -0.0055,
+      "bump_m": 0.008,
+      "droop_m": 0.010
+    }
+  },
+  "rationale": "At 1:23 scale (0.3 m length, ~0.056 m tires), a 1.15 kg total mass with 0.045 kg per unsprung wheel matches both geometric density scaling of a ~14 t expedition truck and a filming-grade RC chassis, while ~5.5 mm of static compression (springref_m = -0.0055 m for upward-positive q) yields a Froude-scaled ~6.7 Hz bounce frequency with ~0.40 damping ratio and slightly stiffer front springs for the cab load. Bump and droop limits reflect the visible tire-to-fender clearances (slightly tighter at the rear tandem arches) and 4-link coilover travel."
+}
+```

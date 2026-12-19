@@ -1,0 +1,21 @@
+seen: grey, grey, grey, grey
+```json
+{
+  "total_mass_kg": 0.5,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.012
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 293.3,
+    "damping_N_s_per_m": 4.1,
+    "springref_m": -0.00306
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 405.6,
+    "damping_N_s_per_m": 7.0,
+    "springref_m": -0.00459
+  },
+  "rationale": "A 0.30 m rigid filming miniature in resin/composite with metal gear weighs about 0.50 kg, placing 19.3% of the weight on the nose gear and 40.35% on each main gear based on the 0.092 m CoM offset. Setting springref_m to full extension balances static sprung weight at q = 0 with a 3g bottom-out margin and Froude-scaled ~7.4-9.0 Hz bounce frequencies, while damping is tuned to ~0.40 of critical per strut."
+}
+```

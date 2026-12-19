@@ -1,0 +1,21 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 42000,
+  "gear_unsprung_mass_kg": {
+    "nose": 220,
+    "main": 650
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 237666,
+    "damping_N_s_per_m": 31100,
+    "springref_m": -0.168
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1768222,
+    "damping_N_s_per_m": 179400,
+    "springref_m": -0.101
+  },
+  "rationale": "A 28 m twin-engine heavy bomber with dual 1.60 m main tires and a loaded bomb bay has a realistic operating mass around 42,000 kg (40,480 kg sprung mass after subtracting wheel/lower-strut assemblies), putting 10.05% of static sprung weight on the nose gear and 44.97% on each main gear. Setting springref_m to full strut extension (-0.168 m nose, -0.101 m main) balances static weight at q=0 with ~1.5 Hz heave frequency and ~3g bottoming travel, while damping corresponds to a ~0.5 damping ratio per strut."
+}
+```

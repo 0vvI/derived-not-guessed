@@ -1,0 +1,31 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 9000,
+  "wheel_mass_kg": 160,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 72000,
+      "damping_N_s_per_m": 8500,
+      "springref_m": -0.22,
+      "bump_m": 0.2,
+      "droop_m": 0.2
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 59000,
+      "damping_N_s_per_m": 6700,
+      "springref_m": -0.2,
+      "bump_m": 0.18,
+      "droop_m": 0.18
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 59000,
+      "damping_N_s_per_m": 6700,
+      "springref_m": -0.2,
+      "bump_m": 0.18,
+      "droop_m": 0.18
+    }
+  },
+  "rationale": "At 7 m overall length with ~1.33 m tires, a forward-control crew cab, winch, exo-cage, and an empty rear box, total mass is 9,000 kg (160 kg unsprung per wheel) distributed 40/30/30 across front, middle, and rear axles. Visible arch gaps and coilover/4-link geometry support 0.20 m bump/droop up front and 0.18 m at the rear tandem, with springref_m providing static equilibrium at q = 0 plus slight droop preload, ~1.1 Hz bounce frequency, and ~0.40 damping ratio."
+}
+```

@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 16000,
+  "gear_unsprung_mass_kg": {
+    "nose": 100,
+    "main": 200
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 157112,
+    "damping_N_s_per_m": 45000,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 224188,
+    "damping_N_s_per_m": 80000,
+    "springref_m": -0.275
+  },
+  "rationale": "A 16000 kg mass is representative of a full-size delta-wing fighter, with spring stiffnesses calculated from the static load distribution after subtracting unsprung masses so that the pictured pose is the equilibrium at zero lift. Slightly overdamped struts provide substantial compression travel margin at a 3.05 m/s sink rate and suppress rebound for rapid settling as lift decays, although touchdown performance requires simulation verification."
+}
+```

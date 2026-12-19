@@ -1,0 +1,25 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 32000,
+  "gear_unsprung_mass_kg": {
+    "nose": 160,
+    "main": 420
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 180000,
+    "damping_N_s_per_m": 25000,
+    "springref_m": -0.2,
+    "bump_m": 0.25,
+    "droop_m": 0.15
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 670000,
+    "damping_N_s_per_m": 90000,
+    "springref_m": -0.2,
+    "bump_m": 0.3,
+    "droop_m": 0.15
+  },
+  "rationale": "Scaled to a 28 m twin-engine heavy bomber with dual-wheel main gears (~32,000 kg total mass, 12% static sprung weight on the nose strut and 44% on each main strut), spring stiffnesses produce 0.20 m of static compression at q=0 (springref_m = -0.2 m) with ~0.47-0.48 heave damping ratio for bounce-free landings. Bump and droop travels reflect the visible oleo piston stroke and wheel-to-airframe clearance in the side and front views."
+}
+```

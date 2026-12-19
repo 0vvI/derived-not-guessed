@@ -1,0 +1,25 @@
+seen: blue blue blue blue
+```json
+{
+  "total_mass_kg": 0.4,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.006,
+    "main": 0.012
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 190,
+    "damping_N_s_per_m": 2.8,
+    "springref_m": -0.0035,
+    "bump_m": 0.005,
+    "droop_m": 0.0035
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 330,
+    "damping_N_s_per_m": 5.6,
+    "springref_m": -0.0045,
+    "bump_m": 0.0065,
+    "droop_m": 0.0045
+  },
+  "rationale": "A 0.3 m filming miniature weighs roughly 0.40 kg (0.37 kg sprung airframe split ~18% on the nose gear and ~41% on each main gear, consistent with the aft main-gear placement in the side views). Strut travel and negative springref values match the visible oleo stroke and wheel-to-airframe clearances at q=0, with spring rates and damping chosen for ~7.5–8.5 Hz suspension frequencies and a ~0.4 damping ratio to avoid bounce."
+}
+```

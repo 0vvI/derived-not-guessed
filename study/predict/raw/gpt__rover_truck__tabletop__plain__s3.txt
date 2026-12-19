@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 1.2,
+  "wheel_mass_kg": 0.04,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 600,
+      "damping_N_s_per_m": 10.7,
+      "springref_m": -0.003866
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 309,
+      "damping_N_s_per_m": 5.52,
+      "springref_m": -0.003866
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 309,
+      "damping_N_s_per_m": 5.52,
+      "springref_m": -0.003866
+    }
+  },
+  "rationale": "A total mass of 1.2 kg is plausible for a detailed motorised tabletop miniature. Spring stiffnesses and negative spring references balance the sprung weight and longitudinal centre-of-mass moment at the pictured pose, with equal tandem-axle loading and approximately 0.45 critical damping for controlled, natural-looking suspension motion."
+}
+```

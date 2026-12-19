@@ -1,0 +1,15 @@
+seen: white, white, white, white
+```json
+{
+  "body_mass_kg": 22.0,
+  "thigh_mass_kg": 1.5,
+  "shin_mass_kg": 0.6,
+  "hip_range_deg": [-70, 65],
+  "knee_range_deg": [-45, 95],
+  "hip_kp_Nm_per_rad": 180,
+  "hip_kd_Nm_s_per_rad": 8.0,
+  "knee_kp_Nm_per_rad": 180,
+  "knee_kd_Nm_s_per_rad": 6.0,
+  "rationale": "At 0.9 m long with machined aluminum links and large hip actuators, the quadruped totals 30.4 kg (22.0 kg torso/actuators plus four 1.5 kg thighs and 0.6 kg shins with 0.04 m feet), while knee limits of [-45, 95] deg allow nearly full extension from the ~47 deg pre-bent zero pose without hyperextension and hip limits of [-70, 65] deg cover full strides and crouching. PD gains of kp=180 Nm/rad limit static knee sag to ~2 deg under standing load (~75 N per foot at an ~0.087 m moment arm), and kd values of 8.0 and 6.0 Nm*s/rad provide near-critical damping in swing and stance without destabilizing lightweight shin dynamics."
+}
+```

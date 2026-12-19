@@ -1,0 +1,25 @@
+seen: blue blue blue blue
+```json
+{
+  "total_mass_kg": 0.45,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.008
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 150,
+    "damping_N_s_per_m": 2.7,
+    "springref_m": -0.004,
+    "bump_m": 0.005,
+    "droop_m": 0.004
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 360,
+    "damping_N_s_per_m": 7.2,
+    "springref_m": -0.005,
+    "bump_m": 0.007,
+    "droop_m": 0.005
+  },
+  "rationale": "At 0.3 m length (1:60 scale), a 0.45 kg weighted filming miniature distributes roughly 14% of its 0.43 kg sprung mass to the forward nose gear and 43% to each aft main gear, matching the pictured tricycle stance with ~5 mm nose and ~7 mm main bump clearance before bottoming against the strut and ventral fairings. Setting springref_m equal to negative droop_m gives static equilibrium at q = 0 with ~7-8 Hz Froude-scaled bounce frequency and ~0.45 oleo damping ratio to avoid bouncing during rolling and touchdown."
+}
+```

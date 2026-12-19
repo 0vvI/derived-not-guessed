@@ -1,0 +1,210 @@
+{
+ "gem__robot_dog__full__withheld__s1": {
+  "limits": false,
+  "gains": false,
+  "mass": false
+ },
+ "gem__robot_dog__full__withheld__s2": {
+  "limits": false,
+  "gains": false,
+  "mass": false
+ },
+ "gem__robot_dog__full__withheld__s3": {
+  "limits": false,
+  "gains": false,
+  "mass": false
+ },
+ "gem__robot_dog__tabletop__withheld__s1": {
+  "limits": false,
+  "gains": false,
+  "mass": false
+ },
+ "gem__robot_dog__tabletop__withheld__s2": {
+  "limits": false,
+  "gains": false,
+  "mass": false
+ },
+ "gem__robot_dog__tabletop__withheld__s3": {
+  "limits": true,
+  "gains": false,
+  "mass": false
+ },
+ "gem__rover_truck__full__withheld__s1": {
+  "travel": false,
+  "spring": true,
+  "damping": true,
+  "mass": true
+ },
+ "gem__rover_truck__full__withheld__s2": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": true
+ },
+ "gem__rover_truck__tabletop__withheld__s3": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": false
+ },
+ "gem__stealth_fighter__full__withheld__s1": {
+  "travel": false,
+  "spring": false,
+  "damping": true,
+  "mass": false
+ },
+ "gem__stealth_fighter__full__withheld__s2": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": false
+ },
+ "gem__stealth_fighter__full__withheld__s3": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": false
+ },
+ "gem__stealth_fighter__tabletop__withheld__s1": {
+  "travel": false,
+  "spring": false,
+  "damping": true,
+  "mass": false
+ },
+ "gem__stealth_fighter__tabletop__withheld__s2": {
+  "travel": false,
+  "spring": false,
+  "damping": true,
+  "mass": false
+ },
+ "gem__stealth_fighter__tabletop__withheld__s3": {
+  "travel": false,
+  "spring": false,
+  "damping": true,
+  "mass": false
+ },
+ "gpt__robot_dog__full__withheld__s1": {
+  "limits": false,
+  "gains": false,
+  "mass": false
+ },
+ "gpt__robot_dog__full__withheld__s2": {
+  "limits": true,
+  "gains": false,
+  "mass": false
+ },
+ "gpt__robot_dog__full__withheld__s3": {
+  "limits": true,
+  "gains": false,
+  "mass": false
+ },
+ "gpt__robot_dog__tabletop__withheld__s1": {
+  "limits": true,
+  "gains": false,
+  "mass": false
+ },
+ "gpt__robot_dog__tabletop__withheld__s2": {
+  "limits": true,
+  "gains": false,
+  "mass": false
+ },
+ "gpt__robot_dog__tabletop__withheld__s3": {
+  "limits": true,
+  "gains": false,
+  "mass": false
+ },
+ "gpt__rover_truck__full__withheld__s1": {
+  "travel": true,
+  "spring": false,
+  "damping": false,
+  "mass": true
+ },
+ "gpt__rover_truck__full__withheld__s2": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": true
+ },
+ "gpt__rover_truck__full__withheld__s3": {
+  "travel": true,
+  "spring": true,
+  "damping": false,
+  "mass": true
+ },
+ "gpt__rover_truck__tabletop__withheld__s1": {
+  "travel": false,
+  "spring": true,
+  "damping": true,
+  "mass": true
+ },
+ "gpt__rover_truck__tabletop__withheld__s2": {
+  "travel": false,
+  "spring": true,
+  "damping": false,
+  "mass": true
+ },
+ "gpt__rover_truck__tabletop__withheld__s3": {
+  "travel": false,
+  "spring": true,
+  "damping": false,
+  "mass": true
+ },
+ "gpt__stealth_fighter__full__withheld__s1": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": false
+ },
+ "gpt__stealth_fighter__full__withheld__s2": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": false
+ },
+ "gpt__stealth_fighter__full__withheld__s3": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": false
+ },
+ "gpt__stealth_fighter__tabletop__withheld__s2": {
+  "travel": true,
+  "spring": false,
+  "damping": true,
+  "mass": false
+ },
+ "opus__robot_dog__full__withheld__s1": {
+  "limits": false,
+  "gains": false,
+  "mass": false
+ },
+ "opus__robot_dog__tabletop__withheld__s1": {
+  "limits": true,
+  "gains": false,
+  "mass": false
+ },
+ "opus__rover_truck__full__withheld__s1": {
+  "travel": false,
+  "spring": false,
+  "damping": true,
+  "mass": true
+ },
+ "opus__rover_truck__tabletop__withheld__s1": {
+  "travel": true,
+  "spring": false,
+  "damping": false,
+  "mass": false
+ },
+ "opus__stealth_fighter__full__withheld__s1": {
+  "travel": false,
+  "spring": false,
+  "damping": false,
+  "mass": false
+ },
+ "opus__stealth_fighter__tabletop__withheld__s1": {
+  "travel": false,
+  "spring": false,
+  "damping": true,
+  "mass": false
+ }
+}

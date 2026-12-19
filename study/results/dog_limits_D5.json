@@ -1,0 +1,77 @@
+{
+ "FL": {
+  "free_box_hip": [
+   -120.0,
+   120.0
+  ],
+  "free_box_knee": [
+   -90.0,
+   180.0
+  ],
+  "knee_free_range": [
+   -90.0,
+   180.0
+  ],
+  "rest_depth": 0.0010000000474974513,
+  "secs": 28.8
+ },
+ "FR": {
+  "free_box_hip": [
+   -120.0,
+   120.0
+  ],
+  "free_box_knee": [
+   -90.0,
+   133.0
+  ],
+  "knee_free_range": [
+   -90.0,
+   180.0
+  ],
+  "rest_depth": 0.0010000000474974513,
+  "secs": 28.9
+ },
+ "RL": {
+  "free_box_hip": [
+   -68.0,
+   120.0
+  ],
+  "free_box_knee": [
+   -90.0,
+   180.0
+  ],
+  "knee_free_range": [
+   -90.0,
+   180.0
+  ],
+  "rest_depth": 0.0010000000474974513,
+  "secs": 28.4
+ },
+ "RR": {
+  "free_box_hip": [
+   -73.0,
+   120.0
+  ],
+  "free_box_knee": [
+   -90.0,
+   180.0
+  ],
+  "knee_free_range": [
+   -90.0,
+   180.0
+  ],
+  "rest_depth": 0.0010000000474974513,
+  "secs": 28.7
+ },
+ "derived_limits": {
+  "hip_range_deg": [
+   -66.0,
+   118.0
+  ],
+  "knee_range_deg": [
+   -88.0,
+   131.0
+  ],
+  "rule": "per leg largest-area free box containing (0,0) on the 1 degree grid; common box = intersection; shrunk 2 degrees"
+ }
+}

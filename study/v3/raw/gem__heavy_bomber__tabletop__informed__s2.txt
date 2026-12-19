@@ -1,0 +1,21 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 0.3,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.009
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 152.6,
+    "damping_N_s_per_m": 4.13,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1144.5,
+    "damping_N_s_per_m": 24.02,
+    "springref_m": -0.00108
+  },
+  "rationale": "A 0.30 kg total mass matches a detailed 0.30 m resin/composite tabletop bomber miniature, with unsprung wheel/lower-strut masses (2 g nose, 9 g per twin-wheel main) matching the 10%/45%/45% static weight split so both sprung and total CoM sit at 0.0882 m behind the nose gear. Setting springref_m to full extension (-0.0018 m nose, -0.00108 m main) and spring stiffnesses to balance the 0.28 kg sprung weight at q=0 ensures level rest at the pictured height, while critical damping (zeta=1.0) absorbs the 0.316 m/s touchdown well within stroke limits without bouncing and settles rapidly."
+}
+```

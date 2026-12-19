@@ -1,0 +1,21 @@
+seen: blue, blue, blue, blue
+```json
+{
+  "total_mass_kg": 18000,
+  "gear_unsprung_mass_kg": {
+    "nose": 80,
+    "main": 220
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 163320,
+    "damping_N_s_per_m": 30000,
+    "springref_m": -0.2
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 231360,
+    "damping_N_s_per_m": 48500,
+    "springref_m": -0.3
+  },
+  "rationale": "An 18 m tandem delta-wing fighter with 1.06 m main tires has a typical operational mass around 18,000 kg (~520 kg total unsprung gear mass), placing 32.7 kN statically on the nose strut and 69.4 kN on each main strut. Setting springref slightly below full extension (-0.20 m nose, -0.30 m main) holds the struts against their stops in flight, equilibrates at q = 0 on the ground (~1 Hz bounce, ~2.8g bottoming force), and pairs with ~0.6 damping ratio to absorb touchdown sink rates without bouncing."
+}
+```

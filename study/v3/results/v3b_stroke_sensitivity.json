@@ -1,0 +1,126 @@
+{
+ "strokes_used": {
+  "nose": 0.01,
+  "main": 0.006
+ },
+ "strokes_larger": {
+  "nose": 0.015,
+  "main": 0.016
+ },
+ "withheld": {
+  "gem__heavy_bomber__full__withheld__s1": {
+   "bump_over_larger_stroke": [
+    0.497,
+    0.559,
+    0.559
+   ],
+   "pass": true
+  },
+  "gem__heavy_bomber__full__withheld__s2": {
+   "bump_over_larger_stroke": [
+    0.556,
+    0.466,
+    0.466
+   ],
+   "pass": true
+  },
+  "gem__heavy_bomber__full__withheld__s3": {
+   "bump_over_larger_stroke": [
+    0.556,
+    0.466,
+    0.466
+   ],
+   "pass": true
+  },
+  "gem__heavy_bomber__tabletop__withheld__s1": {
+   "bump_over_larger_stroke": [
+    0.835,
+    1.043,
+    1.043
+   ],
+   "pass": false
+  },
+  "gem__heavy_bomber__tabletop__withheld__s2": {
+   "bump_over_larger_stroke": [
+    0.927,
+    1.043,
+    1.043
+   ],
+   "pass": false
+  },
+  "gem__heavy_bomber__tabletop__withheld__s3": {
+   "bump_over_larger_stroke": [
+    0.835,
+    0.869,
+    0.869
+   ],
+   "pass": true
+  },
+  "gpt__heavy_bomber__full__withheld__s1": {
+   "bump_over_larger_stroke": [
+    0.576,
+    0.652,
+    0.652
+   ],
+   "pass": true
+  },
+  "gpt__heavy_bomber__full__withheld__s2": {
+   "bump_over_larger_stroke": [
+    0.497,
+    0.596,
+    0.596
+   ],
+   "pass": true
+  },
+  "gpt__heavy_bomber__full__withheld__s3": {
+   "bump_over_larger_stroke": [
+    0.636,
+    0.782,
+    0.782
+   ],
+   "pass": true
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s1": {
+   "bump_over_larger_stroke": [
+    0.927,
+    1.043,
+    1.043
+   ],
+   "pass": false
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s2": {
+   "bump_over_larger_stroke": [
+    0.927,
+    0.869,
+    0.869
+   ],
+   "pass": true
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s3": {
+   "bump_over_larger_stroke": [
+    0.927,
+    1.043,
+    1.043
+   ],
+   "pass": false
+  },
+  "opus__heavy_bomber__full__withheld__s1": {
+   "bump_over_larger_stroke": [
+    0.357,
+    0.372,
+    0.372
+   ],
+   "pass": true
+  },
+  "opus__heavy_bomber__tabletop__withheld__s1": {
+   "bump_over_larger_stroke": [
+    0.556,
+    0.435,
+    0.435
+   ],
+   "pass": true
+  }
+ },
+ "pass": 10,
+ "n": 14
+}

@@ -1,0 +1,5179 @@
+{
+ "results": {
+  "gem__heavy_bomber__full__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.331,
+      0.333,
+      0.333
+     ],
+     "metric": 0.28124764706157795,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.006,
+      0.186,
+      0.187
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08707215628431404,
+     "longest_contact_loss_over_tau": 0.07203811491148271,
+     "metric": 0.4582288558102272,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.04009077699421696,
+     "metric": 0.04009077699421696,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.331,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2812476470633844,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.001,
+      0.163,
+      0.164
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08801178387011646,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.44275424190205903,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.03664547584627644,
+     "metric": 0.03664547584627644,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__full__informed__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.337,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2827555324553951,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.155,
+      0.321,
+      0.322
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09270992179912581,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.5483081815394572,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.04635496089956336,
+     "metric": 0.04635496089956336,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.337,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2827555792091706,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.145,
+      0.297,
+      0.299
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09302313099439359,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5324859227995624,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__full__informed__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.331,
+      0.333,
+      0.334
+     ],
+     "metric": 0.281336120301866,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.077,
+      0.289,
+      0.29
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09145708501805652,
+     "longest_contact_loss_over_tau": 0.05888332871025544,
+     "metric": 0.5267217080359998,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.046981379290098005,
+     "metric": 0.046981379290098005,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.331,
+      0.333,
+      0.334
+     ],
+     "metric": 0.2813361209019546,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.058,
+      0.259,
+      0.26
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09208350340859163,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5067969940783912,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.028815245964593443,
+     "metric": 0.028815245964593443,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "pass",
+    "verdict": "inconclusive"
+   }
+  },
+  "gem__heavy_bomber__full__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.333,
+      0.333
+     ],
+     "metric": 0.28255997236884933,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.218,
+      0.459,
+      0.46
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10022694248554148,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.6398846769845344,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.13906488269869008,
+     "metric": 0.13906488269869008,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2825599882075448,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.209,
+      0.443,
+      0.444
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10022694248554194,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6293199447958041,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.14094413787028912,
+     "metric": 0.14094413787028912,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__full__plain__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.331,
+      0.333,
+      0.334
+     ],
+     "metric": 0.28135253458795983,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.252,
+      0.452,
+      0.453
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09772126892340292,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.6354098676320201,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.13530637235548224,
+     "metric": 0.13530637235548224,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.331,
+      0.333,
+      0.334
+     ],
+     "metric": 0.2813510636650062,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.242,
+      0.43,
+      0.432
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.0980344781186707,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6211429826592947,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.13718562752708158,
+     "metric": 0.13718562752708158,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__full__plain__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.337,
+      0.333,
+      0.333
+     ],
+     "metric": 0.282757823623738,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.22,
+      0.44,
+      0.441
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09834768731393756,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.6274240613849433,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.13154786201227442,
+     "metric": 0.13154786201227442,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.337,
+      0.333,
+      0.333
+     ],
+     "metric": 0.282757850797436,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.208,
+      0.419,
+      0.421
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09834768731393803,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.613678668515204,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.13405353557440852,
+     "metric": 0.13405353557440852,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__full__withheld__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.29,
+      0.343,
+      0.344
+     ],
+     "metric": 0.24039753549953852,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.324,
+      0.312,
+      0.313
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10586470800035325,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5777635057469249,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.10586470800035416,
+     "metric": 0.10586470800035416,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.745,
+      1.49,
+      1.49
+     ],
+     "metric": 1.489929522300622,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.29,
+      0.343,
+      0.344
+     ],
+     "metric": 0.2403962938555903,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.317,
+      0.304,
+      0.305
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.1058647080003537,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5730330988327449,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.11400814707730071,
+     "metric": 0.11400814707730071,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.745,
+      1.49,
+      1.49
+     ],
+     "metric": 1.489929522300622,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gem__heavy_bomber__full__withheld__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.359,
+      0.427,
+      0.427
+     ],
+     "metric": 0.308986996329119,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.237,
+      0.31,
+      0.312
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.11588740224890749,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5997295433407618,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.834,
+      1.242,
+      1.242
+     ],
+     "metric": 1.2416079352505183,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.359,
+      0.427,
+      0.427
+     ],
+     "metric": 0.3089880691264824,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.228,
+      0.299,
+      0.301
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.11620061144417526,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5933367195466728,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.834,
+      1.242,
+      1.242
+     ],
+     "metric": 1.2416079352505183,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gem__heavy_bomber__full__withheld__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.317,
+      0.4,
+      0.4
+     ],
+     "metric": 0.26701073016727417,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.261,
+      0.357,
+      0.359
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10899679995302644,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.608985126008621,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.10837038156249272,
+     "metric": 0.10837038156249272,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.834,
+      1.242,
+      1.242
+     ],
+     "metric": 1.2416079352505183,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.317,
+      0.4,
+      0.4
+     ],
+     "metric": 0.2670061533214171,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.251,
+      0.342,
+      0.344
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10931000914829422,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5997153692734644,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1205855401779139,
+     "metric": 0.1205855401779139,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.834,
+      1.242,
+      1.242
+     ],
+     "metric": 1.2416079352505183,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gem__heavy_bomber__tabletop__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.28213884978984183,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.03,
+      0.195,
+      0.197
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08769857467484883,
+     "longest_contact_loss_over_tau": 0.04698137929009746,
+     "metric": 0.46445513556678947,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.030694501136196737,
+     "metric": 0.030694501136196737,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.2821388497898418,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.018,
+      0.169,
+      0.171
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08863820226065024,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4471283504484339,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0278756183787909,
+     "metric": 0.0278756183787909,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__tabletop__informed__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.333,
+      0.334
+     ],
+     "metric": 0.28289728120462726,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.05,
+      0.14,
+      0.142
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08331364594110638,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4278302272648642,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.333,
+      0.334
+     ],
+     "metric": 0.2828972813726843,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.04,
+      0.128,
+      0.129
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08362685513637323,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4195141015278211,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__tabletop__informed__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.355,
+      0.331,
+      0.332
+     ],
+     "metric": 0.28065493653465284,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.036,
+      0.002,
+      0.003
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.07517020686415611,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.35750741591548396,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.355,
+      0.331,
+      0.332
+     ],
+     "metric": 0.28065493654321894,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.036,
+      -0.004,
+      -0.003
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.07548341605942308,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.3575203975187982,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__tabletop__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.333,
+      0.334
+     ],
+     "metric": 0.2827457398396273,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.211,
+      0.454,
+      0.456
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10210619765714528,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6370255792226418,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.14094413787029103,
+     "metric": 0.14094413787029103,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.333,
+      0.334
+     ],
+     "metric": 0.28274576788539296,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.204,
+      0.438,
+      0.44
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10179298846187741,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6265141706451586,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.14313660223716637,
+     "metric": 0.14313660223716637,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__tabletop__plain__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.333,
+      0.334
+     ],
+     "metric": 0.28293847848938075,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.244,
+      0.442,
+      0.444
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.1002269424855414,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.629236029492945,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.14344981143242952,
+     "metric": 0.14344981143242952,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.333,
+      0.334
+     ],
+     "metric": 0.28293846088516234,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.239,
+      0.436,
+      0.437
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09991373329027353,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6249368205930195,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.14470264821350293,
+     "metric": 0.14470264821350293,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__tabletop__plain__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.352,
+      0.331,
+      0.332
+     ],
+     "metric": 0.2808930488191187,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.221,
+      0.488,
+      0.49
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10398545282874916,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6598458081464816,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1522196688999143,
+     "metric": 0.1522196688999143,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.352,
+      0.331,
+      0.332
+     ],
+     "metric": 0.28089304975529145,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.216,
+      0.478,
+      0.48
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.1039854528287486,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6533978282194263,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.15315929648572119,
+     "metric": 0.15315929648572119,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gem__heavy_bomber__tabletop__withheld__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.184,
+      0.367,
+      0.368
+     ],
+     "metric": 0.13390876008815844,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.023,
+      0.079,
+      0.079
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.14094413787029214,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.38617028222514327,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.22989554932620881,
+     "metric": 0.22989554932620881,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.252,
+      2.781,
+      2.781
+     ],
+     "metric": 2.781201774961161,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.184,
+      0.367,
+      0.368
+     ],
+     "metric": 0.1339056214670445,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.021,
+      0.079,
+      0.079
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.14094413787029159,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.3861704992451268,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.23083517691202032,
+     "metric": 0.23083517691202032,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.252,
+      2.781,
+      2.781
+     ],
+     "metric": 2.781201774961161,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gem__heavy_bomber__tabletop__withheld__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.208,
+      0.44,
+      0.441
+     ],
+     "metric": 0.15774069168544907,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.143,
+      0.111,
+      0.112
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.1547253424620539,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.46707423562482187,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.3395187676697763,
+     "metric": 0.3395187676697763,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.391,
+      2.781,
+      2.781
+     ],
+     "metric": 2.781201774961161,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.208,
+      0.44,
+      0.441
+     ],
+     "metric": 0.15774257744414488,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.144,
+      0.111,
+      0.112
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.15472534246205336,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.46704362577423303,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.34014518606030486,
+     "metric": 0.34014518606030486,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.391,
+      2.781,
+      2.781
+     ],
+     "metric": 2.781201774961161,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gem__heavy_bomber__tabletop__withheld__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.231,
+      0.446,
+      0.447
+     ],
+     "metric": 0.18125807478962608,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.004,
+      0.096,
+      0.097
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.15096683211884615,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.46858235243079904,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.28000902056898275,
+     "metric": 0.28000902056898275,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.252,
+      2.318,
+      2.318
+     ],
+     "metric": 2.3176681458009676,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.231,
+      0.446,
+      0.447
+     ],
+     "metric": 0.1812645780386648,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.005,
+      0.096,
+      0.096
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.15065362292357828,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.46846557942420947,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.281261857350054,
+     "metric": 0.281261857350054,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.252,
+      2.318,
+      2.318
+     ],
+     "metric": 2.3176681458009676,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__heavy_bomber__full__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ],
+     "metric": 0.28286064478728423,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.042,
+      0.142,
+      0.143
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08080797237896764,
+     "longest_contact_loss_over_tau": 0.03946435860368185,
+     "metric": 0.4286420500834583,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.04886063446170192,
+     "metric": 0.04886063446170192,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2828606447852991,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.022,
+      0.116,
+      0.117
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08112118157423542,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.41130199400401,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__full__informed__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.28249977246513885,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.033,
+      0.132,
+      0.134
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.07955513559789837,
+     "longest_contact_loss_over_tau": 0.010022694248554127,
+     "metric": 0.42244069122949224,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.050113471242771206,
+     "metric": 0.050113471242771206,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.28249977233452417,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.017,
+      0.098,
+      0.099
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.07955513559789883,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.39954143837194045,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.03977756779894964,
+     "metric": 0.03977756779894964,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "pass",
+    "verdict": "inconclusive"
+   }
+  },
+  "gpt__heavy_bomber__full__informed__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.336,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2825554812842218,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.047,
+      0.15,
+      0.152
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08080797237896764,
+     "longest_contact_loss_over_tau": 0.05449839997651302,
+     "metric": 0.4345457000520158,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.04886063446170192,
+     "metric": 0.04886063446170192,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.336,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2825554813050287,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.024,
+      0.117,
+      0.119
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08049476318370079,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.41256960373715684,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.043849287337424804,
+     "metric": 0.043849287337424804,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "pass",
+    "verdict": "inconclusive"
+   }
+  },
+  "gpt__heavy_bomber__full__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.2824468106739073,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.293,
+      0.518,
+      0.519
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10022694248554148,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.6795567959272121,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1484611585567097,
+     "metric": 0.1484611585567097,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.28244749134733454,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.28,
+      0.486,
+      0.488
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09991373329027463,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6586108583042292,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1468951125803679,
+     "metric": 0.1468951125803679,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "pass",
+    "verdict": "inconclusive"
+   }
+  },
+  "gpt__heavy_bomber__full__plain__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.344,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2825788305080782,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.359,
+      0.611,
+      0.613
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10461187121928396,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.7419443757330061,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1628687815390064,
+     "metric": 0.1628687815390064,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.344,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2825804297810672,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.348,
+      0.584,
+      0.586
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10429866202401711,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.7236891036139341,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.16161594475793095,
+     "metric": 0.16161594475793095,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__full__plain__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.2824033102805504,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.319,
+      0.552,
+      0.554
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.1021061976571454,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.7024631737491571,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.15535176085259073,
+     "metric": 0.15535176085259073,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.2824042718179379,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.308,
+      0.527,
+      0.529
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10210619765714586,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6859144549207776,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.15472534246205039,
+     "metric": 0.15472534246205039,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__full__withheld__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.191,
+      0.297,
+      0.297
+     ],
+     "metric": 0.14109191973718915,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.258,
+      0.276,
+      0.277
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10022694248554148,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.47950745100643904,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.11087605512463129,
+     "metric": 0.11087605512463129,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.864,
+      1.738,
+      1.738
+     ],
+     "metric": 1.7382511093507256,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.191,
+      0.297,
+      0.297
+     ],
+     "metric": 0.1410923147911719,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.245,
+      0.265,
+      0.265
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10054015168080926,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4709715191930301,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.11275531029623177,
+     "metric": 0.11275531029623177,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.864,
+      1.738,
+      1.738
+     ],
+     "metric": 1.7382511093507256,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__heavy_bomber__full__withheld__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.271,
+      0.371,
+      0.371
+     ],
+     "metric": 0.2209970040345064,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.255,
+      0.265,
+      0.266
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.1083703815624918,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.5455758911453463,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.12277800454478945,
+     "metric": 0.12277800454478945,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.745,
+      1.589,
+      1.589
+     ],
+     "metric": 1.5892581571206634,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.271,
+      0.371,
+      0.371
+     ],
+     "metric": 0.22100182455418022,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.237,
+      0.244,
+      0.245
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10931000914829422,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.534562020308357,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.11432135627256783,
+     "metric": 0.11432135627256783,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.745,
+      1.589,
+      1.589
+     ],
+     "metric": 1.5892581571206634,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__heavy_bomber__full__withheld__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.231,
+      0.315,
+      0.315
+     ],
+     "metric": 0.18149937901655555,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.211,
+      0.211,
+      0.212
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.11150247351516501,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.47387497783843896,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.12653651488799728,
+     "metric": 0.12653651488799728,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.954,
+      2.086,
+      2.086
+     ],
+     "metric": 2.0859013312208705,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.232,
+      0.315,
+      0.315
+     ],
+     "metric": 0.18150469278109027,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.197,
+      0.196,
+      0.197
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.11181568271043278,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4645676052887092,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.11995912178737916,
+     "metric": 0.11995912178737916,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.954,
+      2.086,
+      2.086
+     ],
+     "metric": 2.0859013312208705,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.338,
+      0.332,
+      0.333
+     ],
+     "metric": 0.28209901966767814,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.032,
+      0.116,
+      0.118
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.07892871720736393,
+     "longest_contact_loss_over_tau": 0.03507942986993944,
+     "metric": 0.4119145461469011,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.05637765514811657,
+     "metric": 0.05637765514811657,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.338,
+      0.332,
+      0.333
+     ],
+     "metric": 0.2820990196694072,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.024,
+      0.092,
+      0.094
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.07955513559789816,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.3957189829686243,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.04009077699421612,
+     "metric": 0.04009077699421612,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__informed__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.349,
+      0.331,
+      0.332
+     ],
+     "metric": 0.28106887064486985,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.024,
+      0.109,
+      0.111
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08456648272217565,
+     "longest_contact_loss_over_tau": 0.1547253424620539,
+     "metric": 0.40751231095029383,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.06953244134934364,
+     "metric": 0.06953244134934364,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.349,
+      0.331,
+      0.332
+     ],
+     "metric": 0.28106887064045855,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.024,
+      0.086,
+      0.089
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08550611030797711,
+     "longest_contact_loss_over_tau": 0.11807986661577771,
+     "metric": 0.39235886105288803,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.057630491929185665,
+     "metric": 0.057630491929185665,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__informed__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.341,
+      0.332,
+      0.333
+     ],
+     "metric": 0.28228568379112456,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.013,
+      0.006,
+      0.007
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.07767588042629466,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.34185800842729996,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.018166133325504364,
+     "metric": 0.018166133325504364,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.341,
+      0.332,
+      0.333
+     ],
+     "metric": 0.2822856837906913,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.013,
+      0.001,
+      0.002
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.07798908962156159,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.3418463882493674,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.01691329654443493,
+     "metric": 0.01691329654443493,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.349,
+      0.331,
+      0.332
+     ],
+     "metric": 0.2810672710266961,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.18,
+      0.352,
+      0.354
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09458917697072976,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.569360654290532,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.11275531029623283,
+     "metric": 0.11275531029623283,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.349,
+      0.331,
+      0.332
+     ],
+     "metric": 0.2810672746055543,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.171,
+      0.331,
+      0.333
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09521559536126384,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5551011710203722,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.11369493788203665,
+     "metric": 0.11369493788203665,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__plain__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.349,
+      0.331,
+      0.332
+     ],
+     "metric": 0.28112907316930724,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.253,
+      0.434,
+      0.436
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09834768731393752,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6241439204871928,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.13906488269868714,
+     "metric": 0.13906488269868714,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.349,
+      0.331,
+      0.332
+     ],
+     "metric": 0.28112921598189816,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.246,
+      0.414,
+      0.416
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09866089650920427,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6106896499644594,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.14094413787029486,
+     "metric": 0.14094413787029486,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__plain__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.346,
+      0.331,
+      0.332
+     ],
+     "metric": 0.28143577426426025,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.169,
+      0.311,
+      0.313
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.090830666627522,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5417062274298959,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.10085336087607491,
+     "metric": 0.10085336087607491,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.346,
+      0.331,
+      0.332
+     ],
+     "metric": 0.2814357932640399,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.161,
+      0.288,
+      0.29
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09114387582278875,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.52669395061239,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1024194068524124,
+     "metric": 0.1024194068524124,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.206,
+      0.453,
+      0.453
+     ],
+     "metric": 0.15565117139134144,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.147,
+      0.156,
+      0.156
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.15973668958633094,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.49384488907728197,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.8606988685945803,
+     "metric": 0.8606988685945803,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.391,
+      2.781,
+      2.781
+     ],
+     "metric": 2.781201774961161,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.206,
+      0.453,
+      0.453
+     ],
+     "metric": 0.15565128088430202,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.147,
+      0.156,
+      0.156
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.15911027119579577,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.49368143586728425,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.8625781237661503,
+     "metric": 0.8625781237661503,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.391,
+      2.781,
+      2.781
+     ],
+     "metric": 2.781201774961161,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.16,
+      0.474,
+      0.474
+     ],
+     "metric": 0.1102393288280908,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.059,
+      0.187,
+      0.187
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.15535176085258856,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.521541990602842,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.8895141145591716,
+     "metric": 0.8895141145591716,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.391,
+      2.318,
+      2.318
+     ],
+     "metric": 2.3176681458009676,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.16,
+      0.474,
+      0.474
+     ],
+     "metric": 0.11023942058407861,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.06,
+      0.186,
+      0.186
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.15472534246205336,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.5212548600341719,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.8904537421449397,
+     "metric": 0.8904537421449397,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.391,
+      2.318,
+      2.318
+     ],
+     "metric": 2.3176681458009676,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.2,
+      0.454,
+      0.454
+     ],
+     "metric": 0.1501769569443302,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.138,
+      0.157,
+      0.157
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.16412161832007333,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4941756625967137,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.8394006433164041,
+     "metric": 0.8394006433164041,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.391,
+      2.781,
+      2.781
+     ],
+     "metric": 2.781201774961161,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.2,
+      0.454,
+      0.454
+     ],
+     "metric": 0.15017867021529413,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      -0.139,
+      0.157,
+      0.157
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.16380840912480546,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4940923502047991,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.8406534800974395,
+     "metric": 0.8406534800974395,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      1.391,
+      2.781,
+      2.781
+     ],
+     "metric": 2.781201774961161,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "opus__heavy_bomber__full__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ],
+     "metric": 0.28309678554373785,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.002,
+      0.152,
+      0.153
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.0864457378937794,
+     "longest_contact_loss_over_tau": 0.1710122206159558,
+     "metric": 0.4354665182579614,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.2367861516220925,
+     "metric": 0.2367861516220925,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ],
+     "metric": 0.28309678554306134,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.002,
+      0.132,
+      0.133
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.0870721562843145,
+     "longest_contact_loss_over_tau": 0.13624599994128375,
+     "metric": 0.4221272828454862,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.059822956296058126,
+     "metric": 0.059822956296058126,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "inconclusive",
+    "verdict": "inconclusive"
+   }
+  },
+  "opus__heavy_bomber__full__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.336,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2830673938517777,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.341,
+      0.584,
+      0.586
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10586470800035325,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.7236922407606403,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.16537445510114496,
+     "metric": 0.16537445510114496,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.336,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2830674965005708,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.337,
+      0.574,
+      0.575
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10555149880508638,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.7169336994074322,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.16725371027274236,
+     "metric": 0.16725371027274236,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "opus__heavy_bomber__full__withheld__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.331,
+      0.393,
+      0.393
+     ],
+     "metric": 0.2807531818891775,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.545,
+      0.544,
+      0.545
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09960052409500685,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.7357208063666891,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.15660459763366,
+     "metric": 0.15660459763366,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      0.536,
+      0.993,
+      0.993
+     ],
+     "metric": 0.9932863482004147,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.331,
+      0.393,
+      0.393
+     ],
+     "metric": 0.2807626657090146,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.519,
+      0.519,
+      0.521
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.0996005240950073,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.7204205737005882,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1544121332667832,
+     "metric": 0.1544121332667832,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      0.536,
+      0.993,
+      0.993
+     ],
+     "metric": 0.9932863482004147,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "opus__heavy_bomber__tabletop__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.2822187588495998,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.037,
+      0.215,
+      0.217
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.090830666627522,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4779652560174061,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.029441664355127455,
+     "metric": 0.029441664355127455,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.339,
+      0.332,
+      0.333
+     ],
+     "metric": 0.2822187588488985,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.03,
+      0.205,
+      0.207
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09145708501805608,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.47144505840999407,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0281888275740582,
+     "metric": 0.0281888275740582,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "opus__heavy_bomber__tabletop__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.349,
+      0.331,
+      0.333
+     ],
+     "metric": 0.28142061972648413,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.272,
+      0.463,
+      0.465
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.10147977926661066,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6433643852869222,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.14846115855670655,
+     "metric": 0.14846115855670655,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.349,
+      0.331,
+      0.333
+     ],
+     "metric": 0.2814202725996872,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.267,
+      0.444,
+      0.446
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.1014797792666101,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6309480582654513,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.15159325050938435,
+     "metric": 0.15159325050938435,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "opus__heavy_bomber__tabletop__withheld__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.194,
+      0.293,
+      0.294
+     ],
+     "metric": 0.14403122643608868,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.365,
+      0.474,
+      0.475
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09145708501805663,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.6250585020583382,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1547253424620528,
+     "metric": 0.1547253424620528,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.834,
+      1.159,
+      1.159
+     ],
+     "metric": 1.1588340729004838,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.194,
+      0.293,
+      0.294
+     ],
+     "metric": 0.14402877105481182,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.361,
+      0.467,
+      0.469
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.09114387582278875,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.620379961077134,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.1553517608525917,
+     "metric": 0.1553517608525917,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": false,
+     "bump_over_stroke": [
+      0.834,
+      1.159,
+      1.159
+     ],
+     "metric": 1.1588340729004838,
+     "tol": 0.02
+    },
+    "functional_v2": false
+   },
+   "tests": {
+    "v2_F0_contact": "fail",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "fail"
+   }
+  },
+  "derived__heavy_bomber__full__rule__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.332,
+      0.333,
+      0.334
+     ],
+     "metric": 0.2824203536311647,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.05,
+      0.158,
+      0.159
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08268722755057156,
+     "longest_contact_loss_over_tau": 0.0006264183905346331,
+     "metric": 0.43947227379076453,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.051366308023840485,
+     "metric": 0.051366308023840485,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.332,
+      0.333,
+      0.334
+     ],
+     "metric": 0.28242036608097554,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.043,
+      0.139,
+      0.14
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08268722755057202,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.42656307820509887,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "derived__heavy_bomber__tabletop__rule__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.332,
+      0.333,
+      0.334
+     ],
+     "metric": 0.2820590903692381,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.05,
+      0.151,
+      0.153
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08331364594110638,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.43515823811115173,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.04510212411849322,
+     "metric": 0.04510212411849322,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.332,
+      0.333,
+      0.334
+     ],
+     "metric": 0.28205910216460967,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.044,
+      0.131,
+      0.133
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.08394006433164054,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.4218640791451049,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0,
+     "metric": 0.0,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "pass",
+    "F3_settle": "pass",
+    "verdict": "pass"
+   }
+  },
+  "derived__helicopter__full__rule__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.333,
+      0.333
+     ],
+     "metric": 0.28255489059234984,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.633,
+      0.63,
+      0.319
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.06702676778720561,
+     "longest_contact_loss_over_tau": 0.008769857467484864,
+     "metric": 0.7552492663637512,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.08832499306538294,
+     "metric": 0.08832499306538294,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.333,
+      0.333
+     ],
+     "metric": 0.2825548909634118,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.592,
+      0.589,
+      0.309
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.06702676778720555,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.7280357501402623,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0999137332902759,
+     "metric": 0.0999137332902759,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "pass",
+    "verdict": "inconclusive"
+   }
+  },
+  "derived__helicopter__tabletop__rule__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.333,
+      0.332
+     ],
+     "metric": 0.28222113155701484,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.628,
+      0.625,
+      0.32
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.06702676778720583,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.7519452819524225,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.09521559536126362,
+     "metric": 0.09521559536126362,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.333,
+      0.332
+     ],
+     "metric": 0.2822211319876862,
+     "tol": 0.001
+    },
+    "v2_F2_drop": {
+     "pass": true,
+     "max_q_over_bump": [
+      0.586,
+      0.583,
+      0.31
+     ],
+     "all_tyres_touch": true,
+     "lift_off_at_over_tau": 0.06733997698247293,
+     "longest_contact_loss_over_tau": 0.0,
+     "metric": 0.7242053258892961,
+     "tol": 0.0196
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.10179298846187686,
+     "metric": 0.10179298846187686,
+     "tol": 0.06
+    },
+    "v2_F0_contact": {
+     "pass": true,
+     "bump_over_stroke": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "metric": 1.0,
+     "tol": 0.02
+    },
+    "functional_v2": true
+   },
+   "tests": {
+    "v2_F0_contact": "pass",
+    "F1_rest": "pass",
+    "v2_F2_drop": "inconclusive",
+    "F3_settle": "pass",
+    "verdict": "inconclusive"
+   }
+  }
+ },
+ "invalid": {},
+ "params": {
+  "gem__heavy_bomber__full__informed__s1": {
+   "total_mass_kg": 40000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 250.0,
+    "main": 600.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 190000.0,
+    "damping_N_s_per_m": 90000.0,
+    "springref_m": -0.2
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1420000.0,
+    "damping_N_s_per_m": 300000.0,
+    "springref_m": -0.12
+   }
+  },
+  "gem__heavy_bomber__full__informed__s2": {
+   "total_mass_kg": 45000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 250.0,
+    "main": 550.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 152000.0,
+    "damping_N_s_per_m": 44000.0,
+    "springref_m": -0.28
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1134000.0,
+    "damping_N_s_per_m": 254000.0,
+    "springref_m": -0.17
+   }
+  },
+  "gem__heavy_bomber__full__informed__s3": {
+   "total_mass_kg": 40000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 200.0,
+    "main": 500.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 227800.0,
+    "damping_N_s_per_m": 75000.0,
+    "springref_m": -0.168
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1694800.0,
+    "damping_N_s_per_m": 250000.0,
+    "springref_m": -0.101
+   }
+  },
+  "gem__heavy_bomber__full__plain__s1": {
+   "total_mass_kg": 45000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 300.0,
+    "main": 850.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 247000.0,
+    "damping_N_s_per_m": 45000.0,
+    "springref_m": -0.168
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1883000.0,
+    "damping_N_s_per_m": 175000.0,
+    "springref_m": -0.101
+   }
+  },
+  "gem__heavy_bomber__full__plain__s2": {
+   "total_mass_kg": 42000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 220.0,
+    "main": 650.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 237666.0,
+    "damping_N_s_per_m": 31100.0,
+    "springref_m": -0.168
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1768222.0,
+    "damping_N_s_per_m": 179400.0,
+    "springref_m": -0.101
+   }
+  },
+  "gem__heavy_bomber__full__plain__s3": {
+   "total_mass_kg": 42000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 220.0,
+    "main": 650.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 233700.0,
+    "damping_N_s_per_m": 40000.0,
+    "springref_m": -0.168
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1771500.0,
+    "damping_N_s_per_m": 180000.0,
+    "springref_m": -0.101
+   }
+  },
+  "gem__heavy_bomber__full__withheld__s1": {
+   "total_mass_kg": 32000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 160.0,
+    "main": 420.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 180000.0,
+    "damping_N_s_per_m": 25000.0,
+    "springref_m": -0.2,
+    "bump_m": 0.25,
+    "droop_m": 0.15
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 670000.0,
+    "damping_N_s_per_m": 90000.0,
+    "springref_m": -0.2,
+    "bump_m": 0.3,
+    "droop_m": 0.15
+   }
+  },
+  "gem__heavy_bomber__full__withheld__s2": {
+   "total_mass_kg": 38000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 160.0,
+    "main": 570.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 160000.0,
+    "damping_N_s_per_m": 25000.0,
+    "springref_m": -0.25,
+    "bump_m": 0.28,
+    "droop_m": 0.2
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 640000.0,
+    "damping_N_s_per_m": 100000.0,
+    "springref_m": -0.25,
+    "bump_m": 0.25,
+    "droop_m": 0.18
+   }
+  },
+  "gem__heavy_bomber__full__withheld__s3": {
+   "total_mass_kg": 42000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 220.0,
+    "main": 500.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 270000.0,
+    "damping_N_s_per_m": 33000.0,
+    "springref_m": -0.18,
+    "bump_m": 0.28,
+    "droop_m": 0.18
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1100000.0,
+    "damping_N_s_per_m": 125000.0,
+    "springref_m": -0.16,
+    "bump_m": 0.25,
+    "droop_m": 0.16
+   }
+  },
+  "gem__heavy_bomber__tabletop__informed__s1": {
+   "total_mass_kg": 0.3,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.0015,
+    "main": 0.0045
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 155.3,
+    "damping_N_s_per_m": 6.0,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1185.4,
+    "damping_N_s_per_m": 22.0,
+    "springref_m": -0.00108
+   }
+  },
+  "gem__heavy_bomber__tabletop__informed__s2": {
+   "total_mass_kg": 0.3,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.009
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 152.6,
+    "damping_N_s_per_m": 4.13,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1144.5,
+    "damping_N_s_per_m": 24.02,
+    "springref_m": -0.00108
+   }
+  },
+  "gem__heavy_bomber__tabletop__informed__s3": {
+   "total_mass_kg": 0.4,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.012
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 190.8,
+    "damping_N_s_per_m": 7.8,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1526.0,
+    "damping_N_s_per_m": 46.4,
+    "springref_m": -0.00108
+   }
+  },
+  "gem__heavy_bomber__tabletop__plain__s1": {
+   "total_mass_kg": 0.45,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.008
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 234.0,
+    "damping_N_s_per_m": 4.5,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1758.0,
+    "damping_N_s_per_m": 16.5,
+    "springref_m": -0.00108
+   }
+  },
+  "gem__heavy_bomber__tabletop__plain__s2": {
+   "total_mass_kg": 0.45,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.018
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 223.5,
+    "damping_N_s_per_m": 3.0,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1676.0,
+    "damping_N_s_per_m": 15.8,
+    "springref_m": -0.00108
+   }
+  },
+  "gem__heavy_bomber__tabletop__plain__s3": {
+   "total_mass_kg": 0.45,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.012
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 218.0,
+    "damping_N_s_per_m": 4.5,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1730.4,
+    "damping_N_s_per_m": 14.0,
+    "springref_m": -0.00108
+   }
+  },
+  "gem__heavy_bomber__tabletop__withheld__s1": {
+   "total_mass_kg": 0.36,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.01
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 240.0,
+    "damping_N_s_per_m": 3.2,
+    "springref_m": -0.0025,
+    "bump_m": 0.0045,
+    "droop_m": 0.0025
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 450.0,
+    "damping_N_s_per_m": 6.5,
+    "springref_m": -0.003,
+    "bump_m": 0.006,
+    "droop_m": 0.003
+   }
+  },
+  "gem__heavy_bomber__tabletop__withheld__s2": {
+   "total_mass_kg": 0.5,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.006,
+    "main": 0.012
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 240.0,
+    "damping_N_s_per_m": 4.5,
+    "springref_m": -0.0035,
+    "bump_m": 0.005,
+    "droop_m": 0.0035
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 475.0,
+    "damping_N_s_per_m": 9.5,
+    "springref_m": -0.004,
+    "bump_m": 0.006,
+    "droop_m": 0.004
+   }
+  },
+  "gem__heavy_bomber__tabletop__withheld__s3": {
+   "total_mass_kg": 0.5,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.006,
+    "main": 0.012
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 250.0,
+    "damping_N_s_per_m": 3.5,
+    "springref_m": -0.003,
+    "bump_m": 0.0045,
+    "droop_m": 0.003
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 550.0,
+    "damping_N_s_per_m": 8.3,
+    "springref_m": -0.0035,
+    "bump_m": 0.005,
+    "droop_m": 0.0035
+   }
+  },
+  "gpt__heavy_bomber__full__informed__s1": {
+   "total_mass_kg": 32000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 160.0,
+    "main": 480.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 336323.0,
+    "damping_N_s_per_m": 67265.0,
+    "springref_m": -0.089182
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1530238.0,
+    "damping_N_s_per_m": 306048.0,
+    "springref_m": -0.089182
+   }
+  },
+  "gpt__heavy_bomber__full__informed__s2": {
+   "total_mass_kg": 36000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 180.0,
+    "main": 440.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 210895.0,
+    "damping_N_s_per_m": 65000.0,
+    "springref_m": -0.16
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1609470.0,
+    "damping_N_s_per_m": 365000.0,
+    "springref_m": -0.096
+   }
+  },
+  "gpt__heavy_bomber__full__informed__s3": {
+   "total_mass_kg": 34000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 180.0,
+    "main": 420.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 397131.0,
+    "damping_N_s_per_m": 74500.0,
+    "springref_m": -0.08
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1823521.0,
+    "damping_N_s_per_m": 342000.0,
+    "springref_m": -0.08
+   }
+  },
+  "gpt__heavy_bomber__full__plain__s1": {
+   "total_mass_kg": 32000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 140.0,
+    "main": 310.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 179700.0,
+    "damping_N_s_per_m": 21200.0,
+    "springref_m": -0.168
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1367700.0,
+    "damping_N_s_per_m": 124900.0,
+    "springref_m": -0.101
+   }
+  },
+  "gpt__heavy_bomber__full__plain__s2": {
+   "total_mass_kg": 32000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 120.0,
+    "main": 310.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 177309.0,
+    "damping_N_s_per_m": 16200.0,
+    "springref_m": -0.168
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1367790.0,
+    "damping_N_s_per_m": 97200.0,
+    "springref_m": -0.101
+   }
+  },
+  "gpt__heavy_bomber__full__plain__s3": {
+   "total_mass_kg": 36000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 180.0,
+    "main": 420.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 200850.0,
+    "damping_N_s_per_m": 21000.0,
+    "springref_m": -0.168
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1531740.0,
+    "damping_N_s_per_m": 124000.0,
+    "springref_m": -0.101
+   }
+  },
+  "gpt__heavy_bomber__full__withheld__s1": {
+   "total_mass_kg": 32000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 160.0,
+    "main": 420.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 380000.0,
+    "damping_N_s_per_m": 38000.0,
+    "springref_m": -0.12004,
+    "bump_m": 0.29,
+    "droop_m": 0.12
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 950000.0,
+    "damping_N_s_per_m": 101000.0,
+    "springref_m": -0.13605,
+    "bump_m": 0.35,
+    "droop_m": 0.136
+   }
+  },
+  "gpt__heavy_bomber__full__withheld__s2": {
+   "total_mass_kg": 30000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 120.0,
+    "main": 240.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 250000.0,
+    "damping_N_s_per_m": 30000.0,
+    "springref_m": -0.16151,
+    "bump_m": 0.25,
+    "droop_m": 0.16
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 700000.0,
+    "damping_N_s_per_m": 90000.0,
+    "springref_m": -0.17717,
+    "bump_m": 0.32,
+    "droop_m": 0.175
+   }
+  },
+  "gpt__heavy_bomber__full__withheld__s3": {
+   "total_mass_kg": 30000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 120.0,
+    "main": 240.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 250000.0,
+    "damping_N_s_per_m": 29000.0,
+    "springref_m": -0.1615,
+    "bump_m": 0.32,
+    "droop_m": 0.16
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 690000.0,
+    "damping_N_s_per_m": 84000.0,
+    "springref_m": -0.17974,
+    "bump_m": 0.42,
+    "droop_m": 0.18
+   }
+  },
+  "gpt__heavy_bomber__tabletop__informed__s1": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 371.8,
+    "damping_N_s_per_m": 5.72,
+    "springref_m": -0.0005804734
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1757.6,
+    "damping_N_s_per_m": 27.04,
+    "springref_m": -0.0005804734
+   }
+  },
+  "gpt__heavy_bomber__tabletop__informed__s2": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 119.9,
+    "damping_N_s_per_m": 7.0,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 944.667,
+    "damping_N_s_per_m": 21.0,
+    "springref_m": -0.00108
+   }
+  },
+  "gpt__heavy_bomber__tabletop__informed__s3": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.016
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 109.0,
+    "damping_N_s_per_m": 5.0,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 835.6667,
+    "damping_N_s_per_m": 23.0,
+    "springref_m": -0.00108
+   }
+  },
+  "gpt__heavy_bomber__tabletop__plain__s1": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 119.9,
+    "damping_N_s_per_m": 2.3,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 944.67,
+    "damping_N_s_per_m": 12.0,
+    "springref_m": -0.00108
+   }
+  },
+  "gpt__heavy_bomber__tabletop__plain__s2": {
+   "total_mass_kg": 0.25,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 125.35,
+    "damping_N_s_per_m": 1.7,
+    "springref_m": -0.0018
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 985.54,
+    "damping_N_s_per_m": 10.34,
+    "springref_m": -0.00108
+   }
+  },
+  "gpt__heavy_bomber__tabletop__plain__s3": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 147.15,
+    "damping_N_s_per_m": 2.34,
+    "springref_m": -0.00146667
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1133.6,
+    "damping_N_s_per_m": 14.12,
+    "springref_m": -0.0009
+   }
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s1": {
+   "total_mass_kg": 0.32,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.008,
+    "main": 0.016
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 140.0,
+    "damping_N_s_per_m": 2.2,
+    "springref_m": -0.003924,
+    "bump_m": 0.005,
+    "droop_m": 0.004
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 280.0,
+    "damping_N_s_per_m": 4.5,
+    "springref_m": -0.003924,
+    "bump_m": 0.006,
+    "droop_m": 0.004
+   }
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s2": {
+   "total_mass_kg": 0.32,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.008,
+    "main": 0.016
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 140.0,
+    "damping_N_s_per_m": 1.96,
+    "springref_m": -0.003924,
+    "bump_m": 0.005,
+    "droop_m": 0.0035
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 280.0,
+    "damping_N_s_per_m": 3.92,
+    "springref_m": -0.003924,
+    "bump_m": 0.005,
+    "droop_m": 0.0035
+   }
+  },
+  "gpt__heavy_bomber__tabletop__withheld__s3": {
+   "total_mass_kg": 0.48,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.008,
+    "main": 0.016
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 216.0,
+    "damping_N_s_per_m": 3.5,
+    "springref_m": -0.004,
+    "bump_m": 0.005,
+    "droop_m": 0.004
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 432.0,
+    "damping_N_s_per_m": 7.0,
+    "springref_m": -0.004,
+    "bump_m": 0.006,
+    "droop_m": 0.004
+   }
+  },
+  "opus__heavy_bomber__full__informed__s1": {
+   "total_mass_kg": 32000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 200.0,
+    "main": 600.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 178000.0,
+    "damping_N_s_per_m": 90000.0,
+    "springref_m": -0.168
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1338000.0,
+    "damping_N_s_per_m": 258000.0,
+    "springref_m": -0.101
+   }
+  },
+  "opus__heavy_bomber__full__plain__s1": {
+   "total_mass_kg": 40000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 220.0,
+    "main": 750.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 207000.0,
+    "damping_N_s_per_m": 20000.0,
+    "springref_m": -0.18
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1500000.0,
+    "damping_N_s_per_m": 115000.0,
+    "springref_m": -0.1127
+   }
+  },
+  "opus__heavy_bomber__full__withheld__s1": {
+   "total_mass_kg": 30000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 90.0,
+    "main": 320.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 250000.0,
+    "damping_N_s_per_m": 24000.0,
+    "springref_m": -0.141,
+    "bump_m": 0.18,
+    "droop_m": 0.13
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 900000.0,
+    "damping_N_s_per_m": 87000.0,
+    "springref_m": -0.144,
+    "bump_m": 0.2,
+    "droop_m": 0.13
+   }
+  },
+  "opus__heavy_bomber__tabletop__informed__s1": {
+   "total_mass_kg": 0.1,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.0008,
+    "main": 0.0025
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 46.0,
+    "damping_N_s_per_m": 1.8,
+    "springref_m": -0.00198
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 350.0,
+    "damping_N_s_per_m": 6.2,
+    "springref_m": -0.00119
+   }
+  },
+  "opus__heavy_bomber__tabletop__plain__s1": {
+   "total_mass_kg": 0.22,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.0015,
+    "main": 0.003
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 84.0,
+    "damping_N_s_per_m": 1.3,
+    "springref_m": -0.0024
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 735.0,
+    "damping_N_s_per_m": 8.4,
+    "springref_m": -0.00128
+   }
+  },
+  "opus__heavy_bomber__tabletop__withheld__s1": {
+   "total_mass_kg": 0.2,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.003,
+    "main": 0.006
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 170.0,
+    "damping_N_s_per_m": 1.55,
+    "springref_m": -0.00128,
+    "bump_m": 0.003,
+    "droop_m": 0.001
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 630.0,
+    "damping_N_s_per_m": 5.7,
+    "springref_m": -0.00127,
+    "bump_m": 0.0025,
+    "droop_m": 0.001
+   }
+  },
+  "derived__heavy_bomber__full__rule__s1": {
+   "total_mass_kg": 160085.9745049144,
+   "gear_unsprung_mass_kg": {
+    "nose": 3201.719490098288,
+    "main": 3201.719490098288
+   },
+   "_notes": {
+    "nose": {
+     "load_N": 147978.14646183487,
+     "zeta_stroke": 0.3,
+     "zeta_feasible": true,
+     "zeta": 1.0
+    },
+    "main": {
+     "load_N": 664119.3294188913,
+     "zeta_stroke": 0.3,
+     "zeta_feasible": true,
+     "zeta": 1.0
+    }
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 881908.0362752525,
+    "damping_N_s_per_m": 230677.87050781836,
+    "springref_m": -0.16779317159510426
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 6596606.634877988,
+    "damping_N_s_per_m": 1336530.4139140185,
+    "springref_m": -0.10067590295706257
+   }
+  },
+  "derived__heavy_bomber__tabletop__rule__s1": {
+   "total_mass_kg": 0.1968987477966786,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.003937974955933572,
+    "main": 0.003937974955933572
+   },
+   "_notes": {
+    "nose": {
+     "load_N": 0.1820066488005439,
+     "zeta_stroke": 0.3,
+     "zeta_feasible": true,
+     "zeta": 1.0
+    },
+    "main": {
+     "load_N": 0.8168377320658741,
+     "zeta_stroke": 0.3,
+     "zeta_feasible": true,
+     "zeta": 1.0
+    }
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 101.23944293976108,
+    "damping_N_s_per_m": 2.741031282510702,
+    "springref_m": -0.0017977839813761172
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 757.2635167589527,
+    "damping_N_s_per_m": 15.881331254274507,
+    "springref_m": -0.0010786703888256703
+   }
+  },
+  "derived__helicopter__full__rule__s1": {
+   "total_mass_kg": 17801.422800161443,
+   "gear_unsprung_mass_kg": {
+    "tail": 356.0284560032289,
+    "main": 356.0284560032289
+   },
+   "_notes": {
+    "tail": {
+     "load_N": 8441.49514857069,
+     "zeta_stroke": 0.3,
+     "zeta_feasible": true,
+     "zeta": 1.0
+    },
+    "main": {
+     "load_N": 77856.27253041902,
+     "zeta_stroke": 0.51,
+     "zeta_feasible": true,
+     "zeta": 1.0
+    }
+   },
+   "tail": {
+    "spring_stiffness_N_per_m": 131197.96752998725,
+    "damping_N_s_per_m": 21250.479458827747,
+    "springref_m": -0.06434166098374398
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 2178080.0870241933,
+    "damping_N_s_per_m": 262953.6587416896,
+    "springref_m": -0.035745367213191104
+   }
+  },
+  "derived__helicopter__tabletop__rule__s1": {
+   "total_mass_kg": 0.17515977245056813,
+   "gear_unsprung_mass_kg": {
+    "tail": 0.0035031954490113626,
+    "main": 0.0035031954490113626
+   },
+   "_notes": {
+    "tail": {
+     "load_N": 0.08306135896917223,
+     "zeta_stroke": 0.3,
+     "zeta_feasible": true,
+     "zeta": 1.0
+    },
+    "main": {
+     "load_N": 0.7660784833532485,
+     "zeta_stroke": 0.51,
+     "zeta_feasible": true,
+     "zeta": 1.0
+    }
+   },
+   "tail": {
+    "spring_stiffness_N_per_m": 60.243964682137,
+    "damping_N_s_per_m": 1.4284063782134062,
+    "springref_m": -0.0013787498782230853
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 1000.1388154702928,
+    "damping_N_s_per_m": 17.67511570969046,
+    "springref_m": -0.0007659721545683808
+   }
+  }
+ }
+}

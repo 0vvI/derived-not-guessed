@@ -1,0 +1,56 @@
+{
+ "id": "P-2026-12-18-V3 (PROVISIONAL)",
+ "written": "2026-12-18, Fri, about 13:45 EST, before any v3 machine is measured and before any v3 prediction is requested; the file time and FROZEN_v3.sha256 are authoritative",
+ "why": "v2's tests and the fighter damping rule were revised after the v1 answers were scored, so v2 is exploratory. owl accepted the preliminary reading on 18 Dec: geometric measurements and functional requirements substantially improve parameter selection. v3 tests it on two machines that the rules, tests and prompts have never seen, with everything frozen first and nothing tuned afterwards.",
+ "machines": {
+  "heavy_bomber": "PB2 hero build hero_workflow/builds/heavy_bomber__v2/hero/heavy_bomber_hero.glb; full length 28 m (asset record size_m, read as the nose-to-tail length, as for the fighter, D-2); nose gear plus two main gears with twin wheels",
+  "helicopter": "PB2 hero build hero_workflow/builds/helicopter__v2/hero/helicopter_hero.glb; full length 14 m (asset record size_m); two main wheels plus a tail wheel",
+  "sizes": "full and tabletop (0.30 m), Froude scaling as v1",
+  "regression_reference": "stealth_fighter in v3/measure/geom_v3.json holds the v1 geometry; v3/regress_fighter.py reproduces every stored v2 fighter verdict (44 of 44 at dt and dt/2) and the derived numbers exactly. It is not a v3 test machine."
+ },
+ "measurement": {
+  "procedure": [
+   "points: the hero GLB sampled as in measure/proj.py (s0_orient.glb_points, yaw already in the hero; nose toward -Y, up +Z)",
+   "cleaning: parts that are not airframe are removed before anything else is measured: the two falling bombs under the bomber's bay (by voxel connected component at 1/512 mesh units; if the release cables join them to the airframe, by a box around the bombs and their cables, drawn on a side projection and saved with the measurement); nothing else is removed",
+   "levelling: the lowest band of each wheel gives a tyre-bottom point; the cleaned mesh is pitched and rolled (no yaw) so the three gears' tyre bottoms lie on z = 0. That pose is the pictured pose, taken as standing on its wheels (q = 0)",
+   "length: the Y extent of the cleaned, levelled mesh is the full length (rotor tips included for the helicopter)",
+   "wheels: measure/geom.py's patch, radius and width procedure; a main gear's twin wheels are one proxy wheel whose width spans both tyres",
+   "stroke (bump travel): the visible piston length of each gear, or for a trailing-arm gear the vertical travel at the wheel before the arm or tyre meets the airframe, read by hand from orthographic crops with a metric grid (as D-1), saved as pictures; a second, independent reading of the same crops by a fresh-context Opus 5.5 agent; if the two differ by more than 20%, the smaller value is used and both are reported",
+   "mass properties: the cleaned point set is filled at 1/512 mesh units (dilate 3, fill holes, erode 3, as pipeline/geometry.py voxel); filled volume and centre of mass from the voxels; the inertia box is the uniform box with the same mass and principal moments"
+  ],
+  "feasibility_gate": "a machine is dropped, before any prediction is requested, if (a) the cleaning cannot separate the bombs, (b) the wheel finder does not return exactly one centreline gear and one left-right pair, or (c) a stroke cannot be read on the crops. Dropping is reported; v3 continues with the other machine, or stops if both are dropped. No other reason, and no simulation result, can drop a machine."
+ },
+ "derived_rules": "v3/derive_air.py: the v2 fighter rules unchanged (filled volume x 500 kg/m3; unsprung 2% of the total per gear; static loads by moment balance; droop = half the visible stroke, k = load / droop, springref = -droop; damping ratio from the stroke limit at the sink speed, then max(that, 1.0))",
+ "tests": {
+  "code": "v3/air.py (sim.run_fighter generalised to any centreline gear plus a main pair)",
+  "v2_F0_contact": "declared bump travel of each gear <= its measured stroke",
+  "F1_rest": "after 4 tau on the ground from the pictured pose every strut is inside 5% to 95% of its travel",
+  "v2_F2_drop": "start at full extension, tyres 0.002 L above the ground, sink speed vs, lift = weight at the centre of mass for 1.5 tau then ramped to 0 over 1.5 tau; pass: no strut within 2% of travel of its bump stop and every tyre touches (amendment A2 kept)",
+  "F3_settle": "after the lift is gone, heave speed and roll rate x L/2 stay below 0.02 sqrt(gL) after at most 3 tau",
+  "sink_speed": "vs = 3.05 m/s x sqrt(L / L_full) for every machine (v1/v2 used sqrt(L / 18 m), correct only for the 18 m fighter)",
+  "half_step_rule": "prereg.json's rule, now implemented: every test runs at dt and dt/2; a test is inconclusive if its verdict flips or its metric moves by more than 2% of its threshold (F0 bump/stroke vs 1; F1 band margin vs 0.05; F2 deepest strut position as a fraction of travel vs 0.98; F3 settle time vs 3 tau). An answer passes only if every test passes; it fails if any test fails at both time steps without being inconclusive; otherwise it is inconclusive. Inconclusive counts as not passed and is listed. On the v2 fighter answers this rule turns 2 of 44 verdicts inconclusive (v3/results/regress_fighter.json)",
+  "belly": "the new machines have no belly contact geoms (the fighter's were report-only)"
+ },
+ "conditions": {
+  "withheld": "pictures or text, the length and the proxy's joints; the agent declares bump_m and droop_m (v2 condition W wording)",
+  "plain": "plus the measured geometry: wheel radii, gear and centre-of-mass positions, strut ranges (v1 plain wording)",
+  "informed": "plain plus the requirements and the load case: rest at the pictured height; survive a landing at the stated sink rate with lift equal to weight, without bottoming or bouncing off; settle quickly (v1 informed wording; it states the load case with numbers, as disclosed in D-8, but no pass threshold)",
+  "prompts": "v3/prompts_v3.py; the fighter's v3 wording differs from v1/v2 only by naming the three gears and saying the pictured pose is 'taken as the machine standing on its wheels' (the bomber is pictured with bombs falling)",
+  "pictures": "v3/pics/<machine>/{front,side,back,side_right}.jpg from the pack's build inputs (owl's approved design views), flattened on grey 128, 1024 px wide, JPEG quality 85",
+  "text": "v3/prompts_v3.py TEXT, written by Claude from the four pictures before any measurement"
+ },
+ "predictors": {
+  "gem": "Gemini (Hydrogen, agy), pictures, 3 samples per cell, read-only sandbox, only v3/pics readable as extra dir",
+  "gpt": "gpt-6.3-astra via the local gateway, text only (the pictures are private), 3 samples per cell",
+  "opus": "fresh Opus 5.5 agents, pictures, 1 sample per cell",
+  "cells": "2 machines x 2 sizes x 3 conditions = 12 cells; 7 answers per cell; 28 answers per condition; 84 in all",
+  "retry": "one retry for a format error only (no JSON, missing key), as v1"
+ },
+ "decision_rules": {
+  "H1": "supported if the derived set passes at least 3 of its 4 machine x size cells and condition W passes in fewer than 50% of its 28 answers",
+  "H3": "supported if the pass rate rises from withheld to plain and from plain to informed, by at least 15 percentage points each step, over 28 answers per condition (all predictors pooled)",
+  "H2": "the miniature hypothesis (tabletop answers are worse) is supported only if the tabletop pass rate, pooled over predictors and conditions (42 answers), is at least 15 points below the full-size rate",
+  "otherwise": "not supported. No test, rule, threshold, prompt or decision rule changes after FROZEN_v3.sha256 is written. Any later change is a numbered deviation (V3-D1, ...) and its results are reported both ways"
+ },
+ "clips": "lab drop-bay clips for each machine: the derived set beside the failing answer picked by the v2 tabletop pick rule (most common conclusive failure set, nearest the median key measure)"
+}

@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 18.0,
+  "thigh_mass_kg": 1.45,
+  "shin_mass_kg": 0.65,
+  "hip_range_deg": [-75, 85],
+  "knee_range_deg": [-42, 105],
+  "hip_kp_Nm_per_rad": 260,
+  "hip_kd_Nm_s_per_rad": 9.0,
+  "knee_kp_Nm_per_rad": 180,
+  "knee_kd_Nm_s_per_rad": 4.5,
+  "rationale": "A total mass of 26.4 kg with mass concentrated in the torso and proximal leg actuators is plausible for a 0.9 m electric quadruped. The joint limits allow substantial walking and crouching motion while avoiding knee hyperextension, and the PD gains provide relatively stiff, damped posture control under gravitational loading."
+}
+```

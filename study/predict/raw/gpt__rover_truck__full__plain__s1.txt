@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 10500,
+  "wheel_mass_kg": 200,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 155860,
+      "damping_N_s_per_m": 13030,
+      "springref_m": -0.14
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 183985,
+      "damping_N_s_per_m": 15385,
+      "springref_m": -0.14
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 183985,
+      "damping_N_s_per_m": 15385,
+      "springref_m": -0.14
+    }
+  },
+  "rationale": "A 10,500 kg operating mass with 200 kg per unsprung wheel is plausible for a full-size 6x6 expedition truck, assuming equal load sharing between the tandem rear axles. Spring preload balances the static sprung weight at the pictured pose, with approximately 1.33 Hz suspension natural frequency and a 0.35 damping ratio for compliant, controlled off-road travel."
+}
+```

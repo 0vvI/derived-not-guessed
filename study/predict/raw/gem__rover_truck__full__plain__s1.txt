@@ -1,0 +1,25 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 6500,
+  "wheel_mass_kg": 120,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 110000,
+      "damping_N_s_per_m": 8000,
+      "springref_m": -0.123
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 70000,
+      "damping_N_s_per_m": 5000,
+      "springref_m": -0.106
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 70000,
+      "damping_N_s_per_m": 5000,
+      "springref_m": -0.106
+    }
+  },
+  "rationale": "A 7 m unladen 6x6 expedition truck with heavy solid axles, exoskeleton, and 1.11 m tires has ~6500 kg total mass (~120 kg unsprung per wheel), with the forward CoM (1.76 m) placing ~48% of sprung weight on the front axle and ~26% each on the middle and rear axles. Spring stiffnesses yield ~1.43 Hz front and ~1.52 Hz rear ride frequencies with ~0.33 damping ratio, and negative springref values balance the sprung weight in static equilibrium at q=0 while maintaining slight preload at full droop."
+}
+```

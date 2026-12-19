@@ -1,0 +1,25 @@
+seen: tan tan tan tan
+```json
+{
+  "total_mass_kg": 0.85,
+  "wheel_mass_kg": 0.025,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 452.0,
+      "damping_N_s_per_m": 12.8,
+      "springref_m": -0.0035
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 264.5,
+      "damping_N_s_per_m": 7.5,
+      "springref_m": -0.0035
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 264.5,
+      "damping_N_s_per_m": 7.5,
+      "springref_m": -0.0035
+    }
+  },
+  "rationale": "At 1:23 scale, a 0.85 kg total mass (0.70 kg sprung, 0.025 kg per wheel) matches a detailed tabletop 6x6 miniature, and splitting the middle/rear tandem load equally balances the forward COM (0.0755 m) at q = 0 with a uniform -0.0035 m springref. Using a 3.5 mm static sag (~8.4 Hz Froude-scaled ride frequency) and damping ratio ~0.75 absorbs both the 0.015 m ledge drop and 0.009 m log bumps well clear of the +0.00798 m bump stops while settling rapidly without bounce."
+}
+```

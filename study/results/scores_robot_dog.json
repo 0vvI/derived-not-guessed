@@ -1,0 +1,1617 @@
+{
+ "results": {
+  "gpt__robot_dog__full__informed__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.9122537536935941,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.9119976479635763,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "gpt__robot_dog__full__informed__s2": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.6744390603524519,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.6745530824170838,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "gpt__robot_dog__full__informed__s3": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.6330810140353685,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.6330399099521103,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "gpt__robot_dog__full__plain__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": false,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 7,
+      "RR": 1
+     },
+     "max_depth_over_L": 0.002038736080524875,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 2.1052889606906153,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": false,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 7,
+      "RR": 1
+     },
+     "max_depth_over_L": 0.002038736080524875,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 2.1060268173878356,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__robot_dog__full__plain__s2": {
+   "dt": {
+    "D1_limits": {
+     "pass": false,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 7,
+      "RR": 1
+     },
+     "max_depth_over_L": 0.002038736080524875,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": false,
+     "max_joint_dev_deg": 3.245996761068903,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": false,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 7,
+      "RR": 1
+     },
+     "max_depth_over_L": 0.002038736080524875,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": false,
+     "max_joint_dev_deg": 3.2461002522375875,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__robot_dog__full__plain__s3": {
+   "dt": {
+    "D1_limits": {
+     "pass": false,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 4,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.002038736080524875,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": false,
+     "max_joint_dev_deg": 3.80632357105253,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": false,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 4,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.002038736080524875,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": false,
+     "max_joint_dev_deg": 3.8060704150067717,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__robot_dog__tabletop__informed__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.381298629739531,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.3815104721003682,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "gpt__robot_dog__tabletop__informed__s2": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.47561724457746857,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.475655132480943,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "gpt__robot_dog__tabletop__informed__s3": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.6161358254231021,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.6159376575904403,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "gpt__robot_dog__tabletop__plain__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.5349144458409525,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.5345574288756336,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "gpt__robot_dog__tabletop__plain__s2": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.553069393522145,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.552723795583596,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "gpt__robot_dog__tabletop__plain__s3": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.436338312224872,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.4361286676674931,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "opus__robot_dog__full__informed__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 2.3795687357022595,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 2.379665711057454,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "opus__robot_dog__full__plain__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.001765597254706207,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": false,
+     "max_joint_dev_deg": 4.743306539629447,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.001765597254706207,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": false,
+     "max_joint_dev_deg": 4.742961674467122,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__robot_dog__tabletop__informed__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.6101192732803926,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.0014416040391276735,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 0.6099573976048656,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "opus__robot_dog__tabletop__plain__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": false,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 10,
+      "RR": 2
+     },
+     "max_depth_over_L": 0.002038736080524875,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 2.026059873388072,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": false,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 10,
+      "RR": 2
+     },
+     "max_depth_over_L": 0.002038736080524875,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 2.0263380184680697,
+     "torso_touched_ground": false
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "derived__robot_dog__full__rule__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.001765597254706207,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.2778521414910502,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.001765597254706207,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.2780246935851667,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  },
+  "derived__robot_dog__tabletop__rule__s1": {
+   "dt": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.001765597254706207,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.1250412329301924,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "dt_half": {
+    "D1_limits": {
+     "pass": true,
+     "blocked_cells": {
+      "FL": 0,
+      "FR": 0,
+      "RL": 0,
+      "RR": 0
+     },
+     "max_depth_over_L": 0.001765597254706207,
+     "outside_swept_grid": false
+    },
+    "D2_function": {
+     "pass": true,
+     "swing": true,
+     "crouch": true,
+     "crouch_needed_deg": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       23.9,
+       48.0
+      ]
+     ]
+    },
+    "D3_stand": {
+     "pass": true,
+     "max_joint_dev_deg": 1.1253213365203452,
+     "torso_touched_ground": false
+    },
+    "functional": true
+   },
+   "inconclusive_tests": [],
+   "functional": true
+  }
+ },
+ "invalid": {},
+ "params": {
+  "gpt__robot_dog__full__informed__s1": {
+   "body_mass_kg": 15.0,
+   "thigh_mass_kg": 1.1,
+   "shin_mass_kg": 0.5,
+   "hip_kp_Nm_per_rad": 500.0,
+   "hip_kd_Nm_s_per_rad": 12.0,
+   "knee_kp_Nm_per_rad": 400.0,
+   "knee_kd_Nm_s_per_rad": 5.0,
+   "hip_range_deg": [
+    -20.0,
+    27.0
+   ],
+   "knee_range_deg": [
+    -30.0,
+    51.0
+   ]
+  },
+  "gpt__robot_dog__full__informed__s2": {
+   "body_mass_kg": 17.0,
+   "thigh_mass_kg": 1.15,
+   "shin_mass_kg": 0.65,
+   "hip_kp_Nm_per_rad": 650.0,
+   "hip_kd_Nm_s_per_rad": 28.0,
+   "knee_kp_Nm_per_rad": 550.0,
+   "knee_kd_Nm_s_per_rad": 18.0,
+   "hip_range_deg": [
+    -23.0,
+    30.0
+   ],
+   "knee_range_deg": [
+    -8.0,
+    55.0
+   ]
+  },
+  "gpt__robot_dog__full__informed__s3": {
+   "body_mass_kg": 18.0,
+   "thigh_mass_kg": 1.4,
+   "shin_mass_kg": 0.6,
+   "hip_kp_Nm_per_rad": 850.0,
+   "hip_kd_Nm_s_per_rad": 28.0,
+   "knee_kp_Nm_per_rad": 650.0,
+   "knee_kd_Nm_s_per_rad": 12.0,
+   "hip_range_deg": [
+    -21.0,
+    28.0
+   ],
+   "knee_range_deg": [
+    -3.0,
+    52.0
+   ]
+  },
+  "gpt__robot_dog__full__plain__s1": {
+   "body_mass_kg": 16.0,
+   "thigh_mass_kg": 1.45,
+   "shin_mass_kg": 0.55,
+   "hip_kp_Nm_per_rad": 320.0,
+   "hip_kd_Nm_s_per_rad": 10.0,
+   "knee_kp_Nm_per_rad": 220.0,
+   "knee_kd_Nm_s_per_rad": 4.5,
+   "hip_range_deg": [
+    -75.0,
+    85.0
+   ],
+   "knee_range_deg": [
+    -43.0,
+    100.0
+   ]
+  },
+  "gpt__robot_dog__full__plain__s2": {
+   "body_mass_kg": 18.0,
+   "thigh_mass_kg": 1.45,
+   "shin_mass_kg": 0.65,
+   "hip_kp_Nm_per_rad": 260.0,
+   "hip_kd_Nm_s_per_rad": 9.0,
+   "knee_kp_Nm_per_rad": 180.0,
+   "knee_kd_Nm_s_per_rad": 4.5,
+   "hip_range_deg": [
+    -75.0,
+    85.0
+   ],
+   "knee_range_deg": [
+    -42.0,
+    105.0
+   ]
+  },
+  "gpt__robot_dog__full__plain__s3": {
+   "body_mass_kg": 15.0,
+   "thigh_mass_kg": 1.35,
+   "shin_mass_kg": 0.65,
+   "hip_kp_Nm_per_rad": 180.0,
+   "hip_kd_Nm_s_per_rad": 6.0,
+   "knee_kp_Nm_per_rad": 140.0,
+   "knee_kd_Nm_s_per_rad": 3.5,
+   "hip_range_deg": [
+    -70.0,
+    80.0
+   ],
+   "knee_range_deg": [
+    -40.0,
+    105.0
+   ]
+  },
+  "gpt__robot_dog__tabletop__informed__s1": {
+   "body_mass_kg": 0.78,
+   "thigh_mass_kg": 0.065,
+   "shin_mass_kg": 0.035,
+   "hip_kp_Nm_per_rad": 24.0,
+   "hip_kd_Nm_s_per_rad": 0.32,
+   "knee_kp_Nm_per_rad": 16.0,
+   "knee_kd_Nm_s_per_rad": 0.14,
+   "hip_range_deg": [
+    -20.0,
+    26.2
+   ],
+   "knee_range_deg": [
+    0.0,
+    50.5
+   ]
+  },
+  "gpt__robot_dog__tabletop__informed__s2": {
+   "body_mass_kg": 0.85,
+   "thigh_mass_kg": 0.065,
+   "shin_mass_kg": 0.035,
+   "hip_kp_Nm_per_rad": 18.0,
+   "hip_kd_Nm_s_per_rad": 0.24,
+   "knee_kp_Nm_per_rad": 14.0,
+   "knee_kd_Nm_s_per_rad": 0.1,
+   "hip_range_deg": [
+    -20.0,
+    26.2
+   ],
+   "knee_range_deg": [
+    0.0,
+    51.0
+   ]
+  },
+  "gpt__robot_dog__tabletop__informed__s3": {
+   "body_mass_kg": 0.78,
+   "thigh_mass_kg": 0.058,
+   "shin_mass_kg": 0.025,
+   "hip_kp_Nm_per_rad": 12.0,
+   "hip_kd_Nm_s_per_rad": 0.16,
+   "knee_kp_Nm_per_rad": 10.0,
+   "knee_kd_Nm_s_per_rad": 0.065,
+   "hip_range_deg": [
+    -20.0,
+    27.0
+   ],
+   "knee_range_deg": [
+    -5.0,
+    51.0
+   ]
+  },
+  "gpt__robot_dog__tabletop__plain__s1": {
+   "body_mass_kg": 0.85,
+   "thigh_mass_kg": 0.055,
+   "shin_mass_kg": 0.026,
+   "hip_kp_Nm_per_rad": 6.0,
+   "hip_kd_Nm_s_per_rad": 0.09,
+   "knee_kp_Nm_per_rad": 4.5,
+   "knee_kd_Nm_s_per_rad": 0.045,
+   "hip_range_deg": [
+    -55.0,
+    65.0
+   ],
+   "knee_range_deg": [
+    -40.0,
+    95.0
+   ]
+  },
+  "gpt__robot_dog__tabletop__plain__s2": {
+   "body_mass_kg": 0.85,
+   "thigh_mass_kg": 0.065,
+   "shin_mass_kg": 0.028,
+   "hip_kp_Nm_per_rad": 7.0,
+   "hip_kd_Nm_s_per_rad": 0.12,
+   "knee_kp_Nm_per_rad": 4.5,
+   "knee_kd_Nm_s_per_rad": 0.055,
+   "hip_range_deg": [
+    -60.0,
+    65.0
+   ],
+   "knee_range_deg": [
+    -40.0,
+    90.0
+   ]
+  },
+  "gpt__robot_dog__tabletop__plain__s3": {
+   "body_mass_kg": 0.94,
+   "thigh_mass_kg": 0.065,
+   "shin_mass_kg": 0.025,
+   "hip_kp_Nm_per_rad": 8.0,
+   "hip_kd_Nm_s_per_rad": 0.18,
+   "knee_kp_Nm_per_rad": 5.0,
+   "knee_kd_Nm_s_per_rad": 0.075,
+   "hip_range_deg": [
+    -60.0,
+    65.0
+   ],
+   "knee_range_deg": [
+    -40.0,
+    95.0
+   ]
+  },
+  "opus__robot_dog__full__informed__s1": {
+   "body_mass_kg": 24.0,
+   "thigh_mass_kg": 1.6,
+   "shin_mass_kg": 0.45,
+   "hip_kp_Nm_per_rad": 300.0,
+   "hip_kd_Nm_s_per_rad": 8.0,
+   "knee_kp_Nm_per_rad": 300.0,
+   "knee_kd_Nm_s_per_rad": 6.0,
+   "hip_range_deg": [
+    -22.0,
+    30.0
+   ],
+   "knee_range_deg": [
+    -10.0,
+    60.0
+   ]
+  },
+  "opus__robot_dog__full__plain__s1": {
+   "body_mass_kg": 20.0,
+   "thigh_mass_kg": 1.8,
+   "shin_mass_kg": 0.45,
+   "hip_kp_Nm_per_rad": 120.0,
+   "hip_kd_Nm_s_per_rad": 3.0,
+   "knee_kp_Nm_per_rad": 160.0,
+   "knee_kd_Nm_s_per_rad": 4.0,
+   "hip_range_deg": [
+    -60.0,
+    90.0
+   ],
+   "knee_range_deg": [
+    -40.0,
+    110.0
+   ]
+  },
+  "opus__robot_dog__tabletop__informed__s1": {
+   "body_mass_kg": 1.1,
+   "thigh_mass_kg": 0.08,
+   "shin_mass_kg": 0.035,
+   "hip_kp_Nm_per_rad": 12.0,
+   "hip_kd_Nm_s_per_rad": 0.12,
+   "knee_kp_Nm_per_rad": 15.0,
+   "knee_kd_Nm_s_per_rad": 0.06,
+   "hip_range_deg": [
+    -22.0,
+    30.0
+   ],
+   "knee_range_deg": [
+    -5.0,
+    75.0
+   ]
+  },
+  "opus__robot_dog__tabletop__plain__s1": {
+   "body_mass_kg": 0.85,
+   "thigh_mass_kg": 0.06,
+   "shin_mass_kg": 0.03,
+   "hip_kp_Nm_per_rad": 4.0,
+   "hip_kd_Nm_s_per_rad": 0.08,
+   "knee_kp_Nm_per_rad": 4.0,
+   "knee_kd_Nm_s_per_rad": 0.06,
+   "hip_range_deg": [
+    -80.0,
+    100.0
+   ],
+   "knee_range_deg": [
+    -40.0,
+    100.0
+   ]
+  },
+  "derived__robot_dog__full__rule__s1": {
+   "body_mass_kg": 7.8762714966228575,
+   "thigh_mass_kg": 0.5791376100457983,
+   "shin_mass_kg": 0.34748256602747896,
+   "hip_range_deg": [
+    -66.0,
+    118.0
+   ],
+   "knee_range_deg": [
+    -88.0,
+    131.0
+   ],
+   "hip_kp_Nm_per_rad": 82.61444073917347,
+   "hip_kd_Nm_s_per_rad": 8.07200230489546,
+   "knee_kp_Nm_per_rad": 158.95968040123057,
+   "knee_kd_Nm_s_per_rad": 6.03815028997291,
+   "_notes": {
+    "_hip_static_torque_Nm": 1.441894000592315,
+    "_knee_static_torque_Nm": 2.7743698009193745
+   }
+  },
+  "derived__robot_dog__tabletop__rule__s1": {
+   "body_mass_kg": 0.2917137591341798,
+   "thigh_mass_kg": 0.021449541112807335,
+   "shin_mass_kg": 0.012869724667684402,
+   "hip_range_deg": [
+    -66.0,
+    118.0
+   ],
+   "knee_range_deg": [
+    -88.0,
+    131.0
+   ],
+   "hip_kp_Nm_per_rad": 1.3997188292924898,
+   "hip_kd_Nm_s_per_rad": 0.06740165855094071,
+   "knee_kp_Nm_per_rad": 2.1367967336682923,
+   "knee_kd_Nm_s_per_rad": 0.044909569994930836,
+   "_notes": {
+    "_hip_static_torque_Nm": 0.0244297021733144,
+    "_knee_static_torque_Nm": 0.03729413844837207
+   }
+  }
+ }
+}

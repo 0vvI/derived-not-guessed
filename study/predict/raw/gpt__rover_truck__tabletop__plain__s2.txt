@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 1.2,
+  "wheel_mass_kg": 0.04,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 618.2,
+      "damping_N_s_per_m": 11.9,
+      "springref_m": -0.0045
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 265.5,
+      "damping_N_s_per_m": 5.12,
+      "springref_m": -0.0045
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 265.5,
+      "damping_N_s_per_m": 5.12,
+      "springref_m": -0.0045
+    }
+  },
+  "rationale": "A total mass of 1.2 kg is plausible for a detailed motorised miniature, with 40 g of unsprung mass per wheel. Spring rates and preload maintain the pictured ride height under gravity at the specified centre of mass, assuming equal tandem-axle loading, while approximately 45% critical damping provides controlled, visually natural suspension motion."
+}
+```

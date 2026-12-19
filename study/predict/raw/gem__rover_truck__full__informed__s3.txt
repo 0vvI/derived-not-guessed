@@ -1,0 +1,25 @@
+seen: tan, tan, tan, tan
+```json
+{
+  "total_mass_kg": 7500,
+  "wheel_mass_kg": 110,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 252691,
+      "damping_N_s_per_m": 30163,
+      "springref_m": -0.0621
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 143687,
+      "damping_N_s_per_m": 17151,
+      "springref_m": -0.0621
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 143687,
+      "damping_N_s_per_m": 17151,
+      "springref_m": -0.0621
+    }
+  },
+  "rationale": "A 7 m empty-cargo 6x6 expedition truck with 1.11 m off-road tires and solid axles has an estimated 7500 kg total mass (6840 kg sprung, 110 kg unsprung per wheel), with the forward 1.76 m CoM placing ~46.8% of sprung weight on the front axle and ~26.6% each on the middle and rear tandem axles. Tuning each corner to a 2.0 Hz natural frequency (springref = -0.0621 m for level static equilibrium at q = 0) and a 0.75 damping ratio absorbs the 0.35 m ledge drop and 0.21 m half-buried logs well inside the +0.186 m bump stop while settling rapidly without bouncing."
+}
+```

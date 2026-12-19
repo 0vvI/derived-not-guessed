@@ -1,0 +1,25 @@
+seen: grey grey grey grey
+```json
+{
+  "total_mass_kg": 16000,
+  "gear_unsprung_mass_kg": {
+    "nose": 60,
+    "main": 140
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 125000,
+    "damping_N_s_per_m": 12000,
+    "springref_m": -0.15,
+    "bump_m": 0.25,
+    "droop_m": 0.15
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 450000,
+    "damping_N_s_per_m": 45000,
+    "springref_m": -0.15,
+    "bump_m": 0.25,
+    "droop_m": 0.15
+  },
+  "rationale": "An 18 m single-engine tandem stealth fighter has an operational mass around 16,000 kg with ~12.2% of sprung weight on the nose gear and ~43.9% on each main gear, giving 1.29 Hz vertical bounce frequency and ~0.40 damping ratio at 0.15 m static compression (springref_m = -0.15). The pictured oleo piston lengths and under-wing/belly clearances support 0.25 m upward bump travel before bottoming and 0.15 m downward droop."
+}
+```

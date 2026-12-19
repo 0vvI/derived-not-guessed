@@ -1,0 +1,5 @@
+seen: tan tan tan tan
+
+```json
+{"total_mass_kg": 0.8, "wheel_mass_kg": 0.03, "axles": {"front": {"spring_stiffness_N_per_m": 330, "damping_N_s_per_m": 6.3, "springref_m": -0.0044}, "middle": {"spring_stiffness_N_per_m": 180, "damping_N_s_per_m": 3.4, "springref_m": -0.0044}, "rear": {"spring_stiffness_N_per_m": 180, "damping_N_s_per_m": 3.4, "springref_m": -0.0044}, "rationale": "A 0.3 m hard-bodied 6x6 model weighs about 0.8 kg, between a light plastic RC crawler and a 15 t truck scaled by 23^3. The CoM at 0.0755 m with an equal tandem split puts about 1.45 N of sprung load on each front wheel and 0.79 N on each middle and rear wheel. Springs are set for a Froude-scaled ride of about 7.5 Hz (a full-size 1.5 Hz times sqrt 23), which gives a static sag of about 4.4 mm, so q=0 holds at rest with the spring nearly unloaded at full droop, and damping is about 0.45 of critical."}
+```

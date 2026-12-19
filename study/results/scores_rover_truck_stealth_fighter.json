@@ -1,0 +1,2801 @@
+{
+ "results": {
+  "gpt__rover_truck__full__informed__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.325,
+      0.325,
+      0.338,
+      0.338,
+      0.343,
+      0.343
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.4752550690974146,
+     "settle_over_tau": 2.414216477119462
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2557963163596967,
+     "pitch_max_deg": 4.74531153806808,
+     "max_q_over_bump": 0.6717135397904906,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.325,
+      0.325,
+      0.338,
+      0.338,
+      0.343,
+      0.343
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.47494331023238023,
+     "settle_over_tau": 2.415469313904485
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2558983666061706,
+     "pitch_max_deg": 4.7454887530542,
+     "max_q_over_bump": 0.6716274578598502,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__full__informed__s2": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.327,
+      0.327,
+      0.337,
+      0.337,
+      0.341,
+      0.341
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.4558292988448371,
+     "settle_over_tau": 2.3684879346103833
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.28634197988353627,
+     "pitch_max_deg": 4.585571536755643,
+     "max_q_over_bump": 0.5985833763020867,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.327,
+      0.327,
+      0.337,
+      0.337,
+      0.341,
+      0.341
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.45503427061408047,
+     "settle_over_tau": 2.3713068173717398
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2860055067245578,
+     "pitch_max_deg": 4.585305424579442,
+     "max_q_over_bump": 0.5978442948692234,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__full__informed__s3": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.328,
+      0.328,
+      0.336,
+      0.336,
+      0.339,
+      0.339
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.4394545117145433,
+     "settle_over_tau": 2.3340349231309667
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.3186818862662053,
+     "pitch_max_deg": 4.446067130933075,
+     "max_q_over_bump": 0.558408434773419,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.328,
+      0.328,
+      0.336,
+      0.336,
+      0.339,
+      0.339
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.4390055560846789,
+     "settle_over_tau": 2.3384198518686325
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.3189098424179798,
+     "pitch_max_deg": 4.444959187428701,
+     "max_q_over_bump": 0.558204613514678,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__full__plain__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": false,
+     "q_over_travel": [
+      0.306,
+      0.306,
+      0.117,
+      0.116,
+      0.035,
+      0.035
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.528853319532594,
+     "settle_over_tau": 2.5019150517944446
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.3345203409949282,
+     "pitch_max_deg": 5.459576152781145,
+     "max_q_over_bump": 0.604842001298593,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": false,
+     "q_over_travel": [
+      0.306,
+      0.306,
+      0.117,
+      0.116,
+      0.035,
+      0.035
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.5287972627831043,
+     "settle_over_tau": 2.5022282609936375
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.3347995034810297,
+     "pitch_max_deg": 5.458615404185235,
+     "max_q_over_bump": 0.6042599275280893,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__full__plain__s2": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.321,
+      0.321,
+      0.341,
+      0.341,
+      0.349,
+      0.349
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.661967098841031,
+     "settle_over_tau": 2.564556890847956
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2647222841846978,
+     "pitch_max_deg": 5.3096559613966905,
+     "max_q_over_bump": 0.9241826396665548,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.321,
+      0.321,
+      0.341,
+      0.341,
+      0.349,
+      0.349
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.6619535435569012,
+     "settle_over_tau": 2.564556890851909
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2648412012380448,
+     "pitch_max_deg": 5.3100757398386245,
+     "max_q_over_bump": 0.9245907155039695,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__full__plain__s3": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.314,
+      0.314,
+      0.345,
+      0.345,
+      0.358,
+      0.358
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.8463090980585509,
+     "settle_over_tau": 2.2237852863969225
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 197,
+     "airborne_max": 0.24614074914869466,
+     "pitch_max_deg": 5.830681502513006,
+     "max_q_over_bump": 1.0185357353487547,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.314,
+      0.314,
+      0.345,
+      0.345,
+      0.358,
+      0.358
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.8471284381867401,
+     "settle_over_tau": 2.223785286400655
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 396,
+     "airborne_max": 0.24626082020718032,
+     "pitch_max_deg": 5.831252173165813,
+     "max_q_over_bump": 1.0170947928987313,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__tabletop__informed__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.309,
+      0.309,
+      0.335,
+      0.335,
+      0.346,
+      0.346
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.43178099662911285,
+     "settle_over_tau": 2.3647294242704624
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.3567179487179487,
+     "pitch_max_deg": 4.397602083959758,
+     "max_q_over_bump": 0.5363227965437114,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.309,
+      0.309,
+      0.335,
+      0.335,
+      0.346,
+      0.346
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.43160159411871557,
+     "settle_over_tau": 2.3650426334609365
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.3567618852248833,
+     "pitch_max_deg": 4.397317366687339,
+     "max_q_over_bump": 0.5370321147479109,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__tabletop__informed__s2": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.329,
+      0.329,
+      0.336,
+      0.336,
+      0.339,
+      0.339
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.37392557949612915,
+     "settle_over_tau": 2.3139895346371095
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.4009494609830877,
+     "pitch_max_deg": 3.9683198340256673,
+     "max_q_over_bump": 0.44523572352780394,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.329,
+      0.329,
+      0.336,
+      0.336,
+      0.339,
+      0.339
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.373839138100671,
+     "settle_over_tau": 2.31492916221822
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.39970322740200326,
+     "pitch_max_deg": 3.9681967283704394,
+     "max_q_over_bump": 0.4442003910647694,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__tabletop__informed__s3": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.33,
+      0.33,
+      0.336,
+      0.336,
+      0.338,
+      0.338
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.33015462277082075,
+     "settle_over_tau": 2.2983290748737293
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.42079110498868444,
+     "pitch_max_deg": 4.149279158696181,
+     "max_q_over_bump": 0.42083297367043937,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.33,
+      0.33,
+      0.336,
+      0.336,
+      0.338,
+      0.338
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.3298468233480212,
+     "settle_over_tau": 2.2992687024548712
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.419733346452819,
+     "pitch_max_deg": 4.151827423614379,
+     "max_q_over_bump": 0.42110460770221586,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__tabletop__plain__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.323,
+      0.324,
+      0.214,
+      0.214,
+      0.167,
+      0.167
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.32617343902790646,
+     "settle_over_tau": 2.38602764954866
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.3273535564853557,
+     "pitch_max_deg": 4.01741206669578,
+     "max_q_over_bump": 0.47975863787861184,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.323,
+      0.324,
+      0.214,
+      0.214,
+      0.167,
+      0.167
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.32593744962706134,
+     "settle_over_tau": 2.3869672771296244
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.3274924155246365,
+     "pitch_max_deg": 4.017968774740626,
+     "max_q_over_bump": 0.4798310583496888,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__tabletop__plain__s2": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.252,
+      0.251,
+      0.337,
+      0.337,
+      0.374,
+      0.374
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.7852023785841697,
+     "settle_over_tau": 2.255106205926799
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.23874755381604695,
+     "pitch_max_deg": 5.333998988000663,
+     "max_q_over_bump": 0.8399090113633502,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.252,
+      0.251,
+      0.337,
+      0.337,
+      0.374,
+      0.374
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.7852344980316899,
+     "settle_over_tau": 2.255419415117495
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.23889401436998514,
+     "pitch_max_deg": 5.3338179999935456,
+     "max_q_over_bump": 0.8397155595436893,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__rover_truck__tabletop__plain__s3": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.313,
+      0.313,
+      0.346,
+      0.346,
+      0.36,
+      0.36
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.6951773670533289,
+     "settle_over_tau": 2.261370389832151
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2427600801960348,
+     "pitch_max_deg": 5.106292819260017,
+     "max_q_over_bump": 0.8135024810738473,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.313,
+      0.313,
+      0.346,
+      0.346,
+      0.36,
+      0.36
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.6951625485295045,
+     "settle_over_tau": 2.2613703898275674
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.24289175415633968,
+     "pitch_max_deg": 5.106651712508385,
+     "max_q_over_bump": 0.8139040349641031,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__full__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.224,
+      0.0,
+      -0.001
+     ],
+     "longest_contact_loss_over_tau": 2.1197998335692048,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.225,
+      0.0,
+      -0.001
+     ],
+     "longest_contact_loss_over_tau": 2.111343185297131,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__full__informed__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.133,
+      -0.0,
+      -0.001
+     ],
+     "longest_contact_loss_over_tau": 2.094116679557281,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.128,
+      -0.0,
+      -0.001
+     ],
+     "longest_contact_loss_over_tau": 2.0853468220899405,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__full__informed__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.27,
+      0.0,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.1360867117231073,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.265,
+      0.0,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.1172941600072113,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__full__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.864,
+      0.342,
+      0.326
+     ],
+     "longest_contact_loss_over_tau": 2.2908120541851833,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.6188190421187915
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.862,
+      0.339,
+      0.326
+     ],
+     "longest_contact_loss_over_tau": 2.285800707061051,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.618505832922973
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__full__plain__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.088,
+      0.548,
+      0.534
+     ],
+     "longest_contact_loss_over_tau": 2.3615973323156068,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 1.4688687980744077
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.08,
+      0.548,
+      0.536
+     ],
+     "longest_contact_loss_over_tau": 2.358778449558346,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 1.4682423796824324
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__full__plain__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.913,
+      0.422,
+      0.412
+     ],
+     "longest_contact_loss_over_tau": 2.316495208197107,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.5831131938583124
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.335,
+      0.333,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.904,
+      0.417,
+      0.409
+     ],
+     "longest_contact_loss_over_tau": 2.3114838610729747,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.5815471478814631
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__tabletop__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.33,
+      0.335,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.139,
+      0.003,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.079709056574898,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.33,
+      0.335,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.137,
+      0.003,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.065301433592568,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__tabletop__informed__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.328,
+      0.336,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.203,
+      0.005,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.1191734151785773,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.328,
+      0.336,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.203,
+      0.005,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.1075846749536526,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__tabletop__informed__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.328,
+      0.336,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.155,
+      0.004,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.1003808634625396,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.328,
+      0.336,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.156,
+      0.004,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.091924215190288,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__tabletop__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.332,
+      0.335,
+      0.332
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.002,
+      0.358,
+      0.344
+     ],
+     "longest_contact_loss_over_tau": 2.3083517691200224,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 1.248369524605638
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.332,
+      0.335,
+      0.332
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.999,
+      0.357,
+      0.343
+     ],
+     "longest_contact_loss_over_tau": 2.306472513948384,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 1.2508751981691522
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__tabletop__plain__s2": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.329,
+      0.335,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.79,
+      0.388,
+      0.379
+     ],
+     "longest_contact_loss_over_tau": 2.298329074871469,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.46033518931312767
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.329,
+      0.335,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.788,
+      0.388,
+      0.378
+     ],
+     "longest_contact_loss_over_tau": 2.2973894472856324,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.46284086287584314
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "gpt__stealth_fighter__tabletop__plain__s3": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.33,
+      0.335,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.844,
+      0.399,
+      0.391
+     ],
+     "longest_contact_loss_over_tau": 2.3077253507294877,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.5361318145678127
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.33,
+      0.335,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.843,
+      0.399,
+      0.39
+     ],
+     "longest_contact_loss_over_tau": 2.306472513948384,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.538637488130605
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__rover_truck__full__informed__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.317,
+      0.317,
+      0.344,
+      0.344,
+      0.355,
+      0.355
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.6246602318857641,
+     "settle_over_tau": 2.2494684404088305
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2316557176260995,
+     "pitch_max_deg": 4.882564660834407,
+     "max_q_over_bump": 0.7971673462773525,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.317,
+      0.317,
+      0.344,
+      0.344,
+      0.355,
+      0.355
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.6246409922687878,
+     "settle_over_tau": 2.2491552312173386
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.23164077723957466,
+     "pitch_max_deg": 4.8828475403668925,
+     "max_q_over_bump": 0.7974787201871346,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__rover_truck__full__plain__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.332,
+      0.332,
+      0.333,
+      0.333,
+      0.333,
+      0.333
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.75744500070049,
+     "settle_over_tau": 2.577085258658673
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 30,
+     "airborne_max": 0.25809352517985606,
+     "pitch_max_deg": 5.33602542867022,
+     "max_q_over_bump": 0.9707183223069337,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.332,
+      0.332,
+      0.333,
+      0.333,
+      0.333,
+      0.333
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.7575229644536045,
+     "settle_over_tau": 2.5777116770531525
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 83,
+     "airborne_max": 0.25798111510791366,
+     "pitch_max_deg": 5.336400251173316,
+     "max_q_over_bump": 0.9714665702903468,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__rover_truck__tabletop__informed__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.334,
+      0.333,
+      0.333,
+      0.333,
+      0.333
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.6584043654238131,
+     "settle_over_tau": 2.224411704790573
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.21051155485752748,
+     "pitch_max_deg": 4.558986898500272,
+     "max_q_over_bump": 0.7806392648828024,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.334,
+      0.333,
+      0.333,
+      0.333,
+      0.333
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.6583025430320385,
+     "settle_over_tau": 2.224411704786064
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.21068573832562054,
+     "pitch_max_deg": 4.559726996667064,
+     "max_q_over_bump": 0.7805076075115224,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__rover_truck__tabletop__plain__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.321,
+      0.321,
+      0.342,
+      0.342,
+      0.35,
+      0.35
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.7713280076298763,
+     "settle_over_tau": 2.250721277193052
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.23524461400359065,
+     "pitch_max_deg": 5.071038694441823,
+     "max_q_over_bump": 0.8343305291676009,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.321,
+      0.321,
+      0.342,
+      0.342,
+      0.35,
+      0.35
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.7712709776921558,
+     "settle_over_tau": 2.25072127718849
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2353419738540089,
+     "pitch_max_deg": 5.071470644447458,
+     "max_q_over_bump": 0.8344469676156357,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__stealth_fighter__full__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.334,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.16,
+      0.007,
+      0.006
+     ],
+     "longest_contact_loss_over_tau": 2.387906904718065,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.44467472955013904
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.334,
+      0.334,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.002,
+      0.001,
+      0.0
+     ],
+     "longest_contact_loss_over_tau": 2.2554194151201172,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.167484591738446
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__stealth_fighter__full__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.334,
+      0.334
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.003,
+      0.636,
+      0.62
+     ],
+     "longest_contact_loss_over_tau": 2.3866540679369956,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.6144341133850484
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.334,
+      0.334
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.004,
+      0.634,
+      0.619
+     ],
+     "longest_contact_loss_over_tau": 2.381955930008131,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.6141209041892345
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__stealth_fighter__tabletop__informed__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.325,
+      0.337,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.131,
+      0.006,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.093490261166659,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.325,
+      0.337,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.119,
+      0.006,
+      -0.0
+     ],
+     "longest_contact_loss_over_tau": 2.1028865370246432,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.0
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "opus__stealth_fighter__tabletop__plain__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.324,
+      0.336,
+      0.332
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.968,
+      0.575,
+      0.551
+     ],
+     "longest_contact_loss_over_tau": 2.3553331484101165,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.6683060949706106
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.324,
+      0.336,
+      0.332
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      0.967,
+      0.575,
+      0.55
+     ],
+     "longest_contact_loss_over_tau": 2.352201056457409,
+     "belly_or_tail_contact": false
+    },
+    "F3_settle": {
+     "pass": true,
+     "settle_over_tau": 0.6733174420956777
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "derived__rover_truck__full__rule__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.333,
+      0.333,
+      0.333,
+      0.333,
+      0.333
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.7781712759048068,
+     "settle_over_tau": 2.560798380504754
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.289780292942743,
+     "pitch_max_deg": 5.5297635093069895,
+     "max_q_over_bump": 0.9204703854223214,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.333,
+      0.333,
+      0.333,
+      0.333,
+      0.333
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.7782034183776767,
+     "settle_over_tau": 2.5611115897039647
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2897963713033346,
+     "pitch_max_deg": 5.533114152284961,
+     "max_q_over_bump": 0.9208644160366918,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "derived__stealth_fighter__full__rule__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.334,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.229,
+      0.69,
+      0.666
+     ],
+     "longest_contact_loss_over_tau": 2.511311327653405,
+     "belly_or_tail_contact": true
+    },
+    "F3_settle": {
+     "pass": false,
+     "settle_over_tau": 4.531428309396957
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.334,
+      0.333
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.229,
+      0.69,
+      0.666
+     ],
+     "longest_contact_loss_over_tau": 2.5113113276535506,
+     "belly_or_tail_contact": true
+    },
+    "F3_settle": {
+     "pass": false,
+     "settle_over_tau": 4.530175472616344
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "derived__rover_truck__tabletop__rule__s1": {
+   "dt": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.333,
+      0.333,
+      0.333,
+      0.333,
+      0.333
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.7777440686633672,
+     "settle_over_tau": 2.5620512172890573
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.28978912319644834,
+     "pitch_max_deg": 5.547707574724504,
+     "max_q_over_bump": 0.9240135231925519,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "R1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.333,
+      0.333,
+      0.333,
+      0.333,
+      0.333
+     ]
+    },
+    "R2_drop": {
+     "pass": true,
+     "stop_strike_steps": 0,
+     "max_q_over_bump": 0.777670825851217,
+     "settle_over_tau": 2.562051217283864
+    },
+    "R3_logs": {
+     "pass": false,
+     "stop_strike_steps": 0,
+     "airborne_max": 0.2899913982074974,
+     "pitch_max_deg": 5.549890297994645,
+     "max_q_over_bump": 0.9247648272415544,
+     "reached_end": true
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  },
+  "derived__stealth_fighter__tabletop__rule__s1": {
+   "dt": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.335,
+      0.332
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.258,
+      0.691,
+      0.645
+     ],
+     "longest_contact_loss_over_tau": 2.5056735621384174,
+     "belly_or_tail_contact": true
+    },
+    "F3_settle": {
+     "pass": false,
+     "settle_over_tau": 4.52954905422764
+    },
+    "functional": false
+   },
+   "dt_half": {
+    "F1_rest": {
+     "pass": true,
+     "q_over_travel": [
+      0.333,
+      0.335,
+      0.332
+     ]
+    },
+    "F2_drop": {
+     "pass": false,
+     "max_q_over_bump": [
+      1.256,
+      0.692,
+      0.645
+     ],
+     "longest_contact_loss_over_tau": 2.5056735621383828,
+     "belly_or_tail_contact": true
+    },
+    "F3_settle": {
+     "pass": false,
+     "settle_over_tau": 4.530801891007901
+    },
+    "functional": false
+   },
+   "inconclusive_tests": [],
+   "functional": false
+  }
+ },
+ "invalid": {},
+ "params": {
+  "gpt__rover_truck__full__informed__s1": {
+   "total_mass_kg": 12000.0,
+   "wheel_mass_kg": 220.0,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 380000.0,
+     "damping_N_s_per_m": 33600.0,
+     "springref_m": -0.065845
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 208000.0,
+     "damping_N_s_per_m": 18400.0,
+     "springref_m": -0.065778
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 208000.0,
+     "damping_N_s_per_m": 18400.0,
+     "springref_m": -0.065778
+    }
+   }
+  },
+  "gpt__rover_truck__full__informed__s2": {
+   "total_mass_kg": 11000.0,
+   "wheel_mass_kg": 180.0,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 420900.0,
+     "damping_N_s_per_m": 37800.0,
+     "springref_m": -0.055
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 231900.0,
+     "damping_N_s_per_m": 20800.0,
+     "springref_m": -0.055
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 231900.0,
+     "damping_N_s_per_m": 20800.0,
+     "springref_m": -0.055
+    }
+   }
+  },
+  "gpt__rover_truck__full__informed__s3": {
+   "total_mass_kg": 11000.0,
+   "wheel_mass_kg": 180.0,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 495549.0,
+     "damping_N_s_per_m": 44450.0,
+     "springref_m": -0.0467143
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 273026.0,
+     "damping_N_s_per_m": 24500.0,
+     "springref_m": -0.0467143
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 273026.0,
+     "damping_N_s_per_m": 24500.0,
+     "springref_m": -0.0467143
+    }
+   }
+  },
+  "gpt__rover_truck__full__plain__s1": {
+   "total_mass_kg": 10500.0,
+   "wheel_mass_kg": 200.0,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 155860.0,
+     "damping_N_s_per_m": 13030.0,
+     "springref_m": -0.14
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 183985.0,
+     "damping_N_s_per_m": 15385.0,
+     "springref_m": -0.14
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 183985.0,
+     "damping_N_s_per_m": 15385.0,
+     "springref_m": -0.14
+    }
+   }
+  },
+  "gpt__rover_truck__full__plain__s2": {
+   "total_mass_kg": 12000.0,
+   "wheel_mass_kg": 220.0,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 250220.0,
+     "damping_N_s_per_m": 17680.0,
+     "springref_m": -0.1
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 136820.0,
+     "damping_N_s_per_m": 9670.0,
+     "springref_m": -0.1
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 136820.0,
+     "damping_N_s_per_m": 9670.0,
+     "springref_m": -0.1
+    }
+   }
+  },
+  "gpt__rover_truck__full__plain__s3": {
+   "total_mass_kg": 10500.0,
+   "wheel_mass_kg": 200.0,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 145450.0,
+     "damping_N_s_per_m": 12600.0,
+     "springref_m": -0.15
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 79330.0,
+     "damping_N_s_per_m": 6870.0,
+     "springref_m": -0.15
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 79330.0,
+     "damping_N_s_per_m": 6870.0,
+     "springref_m": -0.15
+    }
+   }
+  },
+  "gpt__rover_truck__tabletop__informed__s1": {
+   "total_mass_kg": 1.4,
+   "wheel_mass_kg": 0.045,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 2064.0,
+     "damping_N_s_per_m": 30.96,
+     "springref_m": -0.0015328125
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 920.0,
+     "damping_N_s_per_m": 13.8,
+     "springref_m": -0.0015328125
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 920.0,
+     "damping_N_s_per_m": 13.8,
+     "springref_m": -0.0015328125
+    }
+   }
+  },
+  "gpt__rover_truck__tabletop__informed__s2": {
+   "total_mass_kg": 1.2,
+   "wheel_mass_kg": 0.035,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 2200.0,
+     "damping_N_s_per_m": 31.0,
+     "springref_m": -0.00107656
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 1200.0,
+     "damping_N_s_per_m": 16.5,
+     "springref_m": -0.00103647
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 1200.0,
+     "damping_N_s_per_m": 16.5,
+     "springref_m": -0.00103647
+    }
+   }
+  },
+  "gpt__rover_truck__tabletop__informed__s3": {
+   "total_mass_kg": 1.5,
+   "wheel_mass_kg": 0.045,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 3600.0,
+     "damping_N_s_per_m": 42.0,
+     "springref_m": -0.00081896
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 1900.0,
+     "damping_N_s_per_m": 22.0,
+     "springref_m": -0.00081182
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 1900.0,
+     "damping_N_s_per_m": 22.0,
+     "springref_m": -0.00081182
+    }
+   }
+  },
+  "gpt__rover_truck__tabletop__plain__s1": {
+   "total_mass_kg": 1.5,
+   "wheel_mass_kg": 0.045,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 760.0,
+     "damping_N_s_per_m": 14.0,
+     "springref_m": -0.003693
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 835.0,
+     "damping_N_s_per_m": 16.0,
+     "springref_m": -0.003695
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 835.0,
+     "damping_N_s_per_m": 16.0,
+     "springref_m": -0.003695
+    }
+   }
+  },
+  "gpt__rover_truck__tabletop__plain__s2": {
+   "total_mass_kg": 1.2,
+   "wheel_mass_kg": 0.04,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 618.2,
+     "damping_N_s_per_m": 11.9,
+     "springref_m": -0.0045
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 265.5,
+     "damping_N_s_per_m": 5.12,
+     "springref_m": -0.0045
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 265.5,
+     "damping_N_s_per_m": 5.12,
+     "springref_m": -0.0045
+    }
+   }
+  },
+  "gpt__rover_truck__tabletop__plain__s3": {
+   "total_mass_kg": 1.2,
+   "wheel_mass_kg": 0.04,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 600.0,
+     "damping_N_s_per_m": 10.7,
+     "springref_m": -0.003866
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 309.0,
+     "damping_N_s_per_m": 5.52,
+     "springref_m": -0.003866
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 309.0,
+     "damping_N_s_per_m": 5.52,
+     "springref_m": -0.003866
+    }
+   }
+  },
+  "gpt__stealth_fighter__full__informed__s1": {
+   "total_mass_kg": 16000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 100.0,
+    "main": 200.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 157112.0,
+    "damping_N_s_per_m": 45000.0,
+    "springref_m": -0.183
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 224188.0,
+    "damping_N_s_per_m": 80000.0,
+    "springref_m": -0.275
+   }
+  },
+  "gpt__stealth_fighter__full__informed__s2": {
+   "total_mass_kg": 16000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 100.0,
+    "main": 200.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 157112.0,
+    "damping_N_s_per_m": 54000.0,
+    "springref_m": -0.183
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 224188.0,
+    "damping_N_s_per_m": 81000.0,
+    "springref_m": -0.275
+   }
+  },
+  "gpt__stealth_fighter__full__informed__s3": {
+   "total_mass_kg": 16000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 90.0,
+    "main": 180.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 157648.0,
+    "damping_N_s_per_m": 43000.0,
+    "springref_m": -0.183
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 224902.0,
+    "damping_N_s_per_m": 75000.0,
+    "springref_m": -0.275
+   }
+  },
+  "gpt__stealth_fighter__full__plain__s1": {
+   "total_mass_kg": 16000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 100.0,
+    "main": 200.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 157100.0,
+    "damping_N_s_per_m": 24000.0,
+    "springref_m": -0.183
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 224200.0,
+    "damping_N_s_per_m": 42000.0,
+    "springref_m": -0.275
+   }
+  },
+  "gpt__stealth_fighter__full__plain__s2": {
+   "total_mass_kg": 15500.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 90.0,
+    "main": 175.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 152570.0,
+    "damping_N_s_per_m": 19000.0,
+    "springref_m": -0.183
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 217850.0,
+    "damping_N_s_per_m": 33000.0,
+    "springref_m": -0.275
+   }
+  },
+  "gpt__stealth_fighter__full__plain__s3": {
+   "total_mass_kg": 16000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 100.0,
+    "main": 200.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 180000.0,
+    "damping_N_s_per_m": 23000.0,
+    "springref_m": -0.15973
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 260000.0,
+    "damping_N_s_per_m": 40500.0,
+    "springref_m": -0.23713
+   }
+  },
+  "gpt__stealth_fighter__tabletop__informed__s1": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.003,
+    "main": 0.006
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 180.0,
+    "damping_N_s_per_m": 5.8,
+    "springref_m": -0.002361
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 300.0,
+    "damping_N_s_per_m": 10.5,
+    "springref_m": -0.002971
+   }
+  },
+  "gpt__stealth_fighter__tabletop__informed__s2": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 142.07,
+    "damping_N_s_per_m": 5.5,
+    "springref_m": -0.00306
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 198.43,
+    "damping_N_s_per_m": 9.0,
+    "springref_m": -0.00459
+   }
+  },
+  "gpt__stealth_fighter__tabletop__informed__s3": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 150.0,
+    "damping_N_s_per_m": 6.0,
+    "springref_m": -0.00289825
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 210.0,
+    "damping_N_s_per_m": 9.0,
+    "springref_m": -0.00433705
+   }
+  },
+  "gpt__stealth_fighter__tabletop__plain__s1": {
+   "total_mass_kg": 0.24,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.003,
+    "main": 0.005
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 180.0,
+    "damping_N_s_per_m": 2.8,
+    "springref_m": -0.002361
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 240.0,
+    "damping_N_s_per_m": 4.7,
+    "springref_m": -0.003754
+   }
+  },
+  "gpt__stealth_fighter__tabletop__plain__s2": {
+   "total_mass_kg": 0.36,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.008
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 260.0,
+    "damping_N_s_per_m": 4.1,
+    "springref_m": -0.002471
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 400.0,
+    "damping_N_s_per_m": 7.4,
+    "springref_m": -0.003366
+   }
+  },
+  "gpt__stealth_fighter__tabletop__plain__s3": {
+   "total_mass_kg": 0.32,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.008
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 240.0,
+    "damping_N_s_per_m": 3.4,
+    "springref_m": -0.002361
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 340.0,
+    "damping_N_s_per_m": 6.4,
+    "springref_m": -0.003495
+   }
+  },
+  "opus__rover_truck__full__informed__s1": {
+   "total_mass_kg": 12000.0,
+   "wheel_mass_kg": 300.0,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 242000.0,
+     "damping_N_s_per_m": 27000.0,
+     "springref_m": -0.1
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 129000.0,
+     "damping_N_s_per_m": 14300.0,
+     "springref_m": -0.1
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 129000.0,
+     "damping_N_s_per_m": 14300.0,
+     "springref_m": -0.1
+    }
+   }
+  },
+  "opus__rover_truck__full__plain__s1": {
+   "total_mass_kg": 12000.0,
+   "wheel_mass_kg": 350.0,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 204000.0,
+     "damping_N_s_per_m": 14000.0,
+     "springref_m": -0.11
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 119000.0,
+     "damping_N_s_per_m": 8200.0,
+     "springref_m": -0.11
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 119000.0,
+     "damping_N_s_per_m": 8200.0,
+     "springref_m": -0.11
+    }
+   }
+  },
+  "opus__rover_truck__tabletop__informed__s1": {
+   "total_mass_kg": 0.55,
+   "wheel_mass_kg": 0.018,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 200.0,
+     "damping_N_s_per_m": 5.9,
+     "springref_m": -0.00499
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 117.0,
+     "damping_N_s_per_m": 3.4,
+     "springref_m": -0.005
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 117.0,
+     "damping_N_s_per_m": 3.4,
+     "springref_m": -0.005
+    }
+   }
+  },
+  "opus__rover_truck__tabletop__plain__s1": {
+   "total_mass_kg": 0.8,
+   "wheel_mass_kg": 0.03,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 330.0,
+     "damping_N_s_per_m": 6.3,
+     "springref_m": -0.0044
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 180.0,
+     "damping_N_s_per_m": 3.4,
+     "springref_m": -0.0044
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 180.0,
+     "damping_N_s_per_m": 3.4,
+     "springref_m": -0.0044
+    }
+   }
+  },
+  "opus__stealth_fighter__full__informed__s1": {
+   "total_mass_kg": 17000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 60.0,
+    "main": 180.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 190000.0,
+    "damping_N_s_per_m": 122000.0,
+    "springref_m": -0.162
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 280000.0,
+    "damping_N_s_per_m": 174000.0,
+    "springref_m": -0.235
+   }
+  },
+  "opus__stealth_fighter__full__plain__s1": {
+   "total_mass_kg": 20000.0,
+   "gear_unsprung_mass_kg": {
+    "nose": 90.0,
+    "main": 250.0
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 198000.0,
+    "damping_N_s_per_m": 24000.0,
+    "springref_m": -0.183
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 280000.0,
+    "damping_N_s_per_m": 42000.0,
+    "springref_m": -0.275
+   }
+  },
+  "opus__stealth_fighter__tabletop__informed__s1": {
+   "total_mass_kg": 0.11,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.0004,
+    "main": 0.0012
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 66.8,
+    "damping_N_s_per_m": 2.5,
+    "springref_m": -0.00306
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 92.3,
+    "damping_N_s_per_m": 4.2,
+    "springref_m": -0.00459
+   }
+  },
+  "opus__stealth_fighter__tabletop__plain__s1": {
+   "total_mass_kg": 0.2,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.0012,
+    "main": 0.003
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 105.0,
+    "damping_N_s_per_m": 2.0,
+    "springref_m": -0.0035
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 147.0,
+    "damping_N_s_per_m": 3.4,
+    "springref_m": -0.0052
+   }
+  },
+  "derived__rover_truck__full__rule__s1": {
+   "total_mass_kg": 6921.210817888893,
+   "wheel_mass_kg": 138.42421635777785,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 144306.50991058137,
+     "damping_N_s_per_m": 8435.725555619438,
+     "springref_m": -0.09311926605504588
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 98233.35232827807,
+     "damping_N_s_per_m": 5742.427012913716,
+     "springref_m": -0.09311926605504588
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 78282.19360375952,
+     "damping_N_s_per_m": 4576.142140381435,
+     "springref_m": -0.09311926605504588
+    }
+   },
+   "_notes": {
+    "front": {
+     "load_N": 13437.716289838541,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    },
+    "middle": {
+     "load_N": 9147.417670935985,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    },
+    "rear": {
+     "load_N": 7289.580413561093,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    }
+   }
+  },
+  "derived__stealth_fighter__full__rule__s1": {
+   "total_mass_kg": 51272.98307605467,
+   "gear_unsprung_mass_kg": {
+    "nose": 1025.4596615210935,
+    "main": 1025.4596615210935
+   },
+   "_notes": {
+    "nose": {
+     "load_N": 89773.8011653539,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    },
+    "main": {
+     "load_N": 191517.44248608832,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    }
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 489267.2163511787,
+    "damping_N_s_per_m": 40148.06440085622,
+    "springref_m": -0.1834862385321101
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 695846.7076994542,
+    "damping_N_s_per_m": 69932.28227021924,
+    "springref_m": -0.27522935779816515
+   }
+  },
+  "derived__rover_truck__tabletop__rule__s1": {
+   "total_mass_kg": 0.5448183442653063,
+   "wheel_mass_kg": 0.010896366885306126,
+   "axles": {
+    "front": {
+     "spring_stiffness_N_per_m": 265.0527733051494,
+     "damping_N_s_per_m": 3.207602024447391,
+     "springref_m": -0.003990825688073394
+    },
+    "middle": {
+     "spring_stiffness_N_per_m": 180.42860631724537,
+     "damping_N_s_per_m": 2.1835016312963584,
+     "springref_m": -0.003990825688073394
+    },
+    "rear": {
+     "spring_stiffness_N_per_m": 143.7836209048644,
+     "damping_N_s_per_m": 1.7400332309137891,
+     "springref_m": -0.003990825688073394
+    }
+   },
+   "_notes": {
+    "front": {
+     "load_N": 1.0577794164012841,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    },
+    "middle": {
+     "load_N": 0.7200591169541443,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    },
+    "rear": {
+     "load_N": 0.5738153678313395,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    }
+   }
+  },
+  "derived__stealth_fighter__tabletop__rule__s1": {
+   "total_mass_kg": 0.2373749216484012,
+   "gear_unsprung_mass_kg": {
+    "nose": 0.0047474984329680244,
+    "main": 0.0047474984329680244
+   },
+   "_notes": {
+    "nose": {
+     "load_N": 0.41561944983960136,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    },
+    "main": {
+     "load_N": 0.886654826324483,
+     "zeta": 0.3,
+     "zeta_feasible": true
+    }
+   },
+   "nose": {
+    "spring_stiffness_N_per_m": 135.90756009754963,
+    "damping_N_s_per_m": 1.439748007472028,
+    "springref_m": -0.0030581039755351682
+   },
+   "main": {
+    "spring_stiffness_N_per_m": 193.29075213873733,
+    "damping_N_s_per_m": 2.5078385610632896,
+    "springref_m": -0.004587155963302752
+   }
+  }
+ }
+}

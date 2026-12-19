@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 16000,
+  "gear_unsprung_mass_kg": {
+    "nose": 100,
+    "main": 200
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 157112,
+    "damping_N_s_per_m": 54000,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 224188,
+    "damping_N_s_per_m": 81000,
+    "springref_m": -0.275
+  },
+  "rationale": "The spring rates and fully extended spring references balance the static sprung loads at the pictured height for a representative 16-tonne fighter. Near-critical to moderately overdamped struts provide substantial landing-stroke margin at 3.05 m/s and suppress rebound while promoting rapid settling; final verification requires the airframe inertia and ground-contact model."
+}
+```

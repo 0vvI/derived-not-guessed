@@ -1,0 +1,15 @@
+seen: white white white white
+```json
+{
+  "body_mass_kg": 0.9,
+  "thigh_mass_kg": 0.08,
+  "shin_mass_kg": 0.045,
+  "hip_range_deg": [-75, 60],
+  "knee_range_deg": [-30, 100],
+  "hip_kp_Nm_per_rad": 3.5,
+  "hip_kd_Nm_s_per_rad": 0.12,
+  "knee_kp_Nm_per_rad": 2.5,
+  "knee_kd_Nm_s_per_rad": 0.06,
+  "rationale": "Scaled to a 0.3 m (1:3) tabletop quadruped (~1.4 kg total with light distal shins), the hip and knee limits cover full stride and crouch from the ~20-degree crouched pose while preventing knee hyperextension and shin-thigh collision. The PD gains provide ~7-10 Hz stance stiffness with near-critical damping in both stance and swing for smooth, jitter-free MuJoCo motion."
+}
+```

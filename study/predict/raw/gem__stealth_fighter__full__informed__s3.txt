@@ -1,0 +1,21 @@
+seen: grey grey grey grey
+```json
+{
+  "total_mass_kg": 18000,
+  "gear_unsprung_mass_kg": {
+    "nose": 70,
+    "main": 180
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 179000,
+    "damping_N_s_per_m": 36700,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 253800,
+    "damping_N_s_per_m": 63700,
+    "springref_m": -0.275
+  },
+  "rationale": "An 18 m single-engine delta-wing stealth fighter with 1.06 m main tires has a realistic landing mass of 18,000 kg (430 kg total unsprung gear mass), placing ~18.9% of sprung weight on the nose strut and ~40.5% on each main strut. Setting springref to each strut's fully extended stop (-0.183 m nose, -0.275 m main) and stiffness to support the static load at q = 0 with a damping ratio of ~0.75 absorbs the 3.05 m/s touchdown without bottoming or rebounding and settles smoothly as lift decays."
+}
+```

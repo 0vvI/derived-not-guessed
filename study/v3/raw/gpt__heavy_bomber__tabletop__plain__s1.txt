@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.24,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 119.9,
+    "damping_N_s_per_m": 2.3,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 944.67,
+    "damping_N_s_per_m": 12.0,
+    "springref_m": -0.00108
+  },
+  "rationale": "A 240 g mass is plausible for a detailed 0.3 m moving miniature. Spring stiffnesses balance the static sprung loads at q = 0, accounting for the 10% nose and 45% per-main weight distribution, with zero spring preload at full extension and substantial damping to suppress visible bouncing."
+}
+```

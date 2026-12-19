@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.24,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 147.15,
+    "damping_N_s_per_m": 2.34,
+    "springref_m": -0.00146667
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1133.6,
+    "damping_N_s_per_m": 14.12,
+    "springref_m": -0.0009
+  },
+  "rationale": "A 240 g mass is plausible for a detailed moving tabletop miniature, with lightweight wheel and strut assemblies. Spring preloads balance the static 10/45/45 percent wheel-load distribution after subtracting unsprung weight, while approximately 65 percent critical damping provides controlled settling with minimal bounce."
+}
+```

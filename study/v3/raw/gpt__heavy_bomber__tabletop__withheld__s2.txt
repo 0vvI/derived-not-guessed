@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 0.32,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.008,
+    "main": 0.016
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 140,
+    "damping_N_s_per_m": 1.96,
+    "springref_m": -0.003924,
+    "bump_m": 0.005,
+    "droop_m": 0.0035
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 280,
+    "damping_N_s_per_m": 3.92,
+    "springref_m": -0.003924,
+    "bump_m": 0.005,
+    "droop_m": 0.0035
+  },
+  "rationale": "A 320 g miniature with 280 g of sprung mass and a 20/40/40 percent sprung-weight distribution gives static equilibrium at q = 0. The 8.5 mm total strut travel and approximately 35% critical damping provide controlled, visibly compliant suspension suitable for filming."
+}
+```

@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 0.24,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.002,
+    "main": 0.004
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 371.8,
+    "damping_N_s_per_m": 5.72,
+    "springref_m": -0.0005804734
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1757.6,
+    "damping_N_s_per_m": 27.04,
+    "springref_m": -0.0005804734
+  },
+  "rationale": "A 240 g mass is plausible for a 0.3 m tabletop miniature, and the spring preloads balance the static sprung loads at the pictured height. Both gear types have a nominal natural frequency of 130 rad/s and critical damping, giving sufficient stroke margin at the specified sink rate while promoting rapid, non-oscillatory settling."
+}
+```

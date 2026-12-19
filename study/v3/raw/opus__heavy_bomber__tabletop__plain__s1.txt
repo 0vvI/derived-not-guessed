@@ -1,0 +1,5 @@
+seen: olive, olive, olive, olive
+
+```json
+{"total_mass_kg": 0.22, "gear_unsprung_mass_kg": {"nose": 0.0015, "main": 0.003}, "nose": {"spring_stiffness_N_per_m": 84, "damping_N_s_per_m": 1.3, "springref_m": -0.0024}, "main": {"spring_stiffness_N_per_m": 735, "damping_N_s_per_m": 8.4, "springref_m": -0.00128}, "rationale": "A 0.3 m resin or plastic model with a similar span weighs about 0.22 kg, and with the CoM 0.0882 m back on a 0.098 m wheelbase, 10% of that sits on the nose gear and 45% on each main gear, so the springs carry about 0.20 N (nose) and 0.94 N (each main) at q=0. The stiffnesses give about 11 Hz (nose) and 14 Hz (main), which is about 1.1 to 1.5 Hz at full scale under Froude scaling by sqrt(93). Each springref lies past full extension, so the struts are preloaded to drop fully in the air and bottom out only at about 2.5 to 2.7 times the static load, with damping near half of critical."}
+```

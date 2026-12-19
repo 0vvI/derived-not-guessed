@@ -1,0 +1,21 @@
+seen: grey grey grey grey
+```json
+{
+  "total_mass_kg": 20000,
+  "gear_unsprung_mass_kg": {
+    "nose": 90,
+    "main": 195
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 198200,
+    "damping_N_s_per_m": 58000,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 282200,
+    "damping_N_s_per_m": 90000,
+    "springref_m": -0.275
+  },
+  "rationale": "A 20,000 kg landing mass matches an 18 m tactical fighter with 1.06 m main wheels, and placing springref_m at full extension (-0.183 m nose, -0.275 m main) with stiffnesses scaled to the 18.9%/81.1% static load split holds the pictured q=0 pose on the ground. Near-critical damping (~0.95 heave ratio on mains, ~0.77 effective pitch-impact ratio on nose) absorbs a 3.05 m/s touchdown well within stroke limits without rebounding and settles within ~1 s."
+}
+```

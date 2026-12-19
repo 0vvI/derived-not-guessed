@@ -1,0 +1,5 @@
+seen: white, white, white, white
+
+```json
+{"body_mass_kg": 24.0, "thigh_mass_kg": 1.6, "shin_mass_kg": 0.45, "hip_range_deg": [-22, 30], "knee_range_deg": [-10, 60], "hip_kp_Nm_per_rad": 300, "hip_kd_Nm_s_per_rad": 8, "knee_kp_Nm_per_rad": 300, "knee_kd_Nm_s_per_rad": 6, "rationale": "The pictured stance has about 47 deg of knee bend; crouching to 0.75 of hip height with the feet fixed needs about +50 deg knee and +23 to +28 deg hip, and walking needs hip -20 to +20, so the ranges cover those with small margins and stay short of the folded knee and of front and rear legs on one side meeting. The robot is about 32 kg (a heavy shell with big hip actuators and aluminium legs), so a standing leg puts about 7 Nm on the knee, and kp 300 keeps the sag to about 1 deg (about 2 mm of body drop) while the kd values stay stable at a 2 ms step."}
+```

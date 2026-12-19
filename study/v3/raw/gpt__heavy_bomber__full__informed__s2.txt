@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 36000,
+  "gear_unsprung_mass_kg": {
+    "nose": 180,
+    "main": 440
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 210895,
+    "damping_N_s_per_m": 65000,
+    "springref_m": -0.16
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1609470,
+    "damping_N_s_per_m": 365000,
+    "springref_m": -0.096
+  },
+  "rationale": "A 36-tonne mass is plausible for a bomber of this size, with the specified centre of mass producing approximately 10.05% nose and 44.97% per-main static loading. Spring preloads balance the sprung weight at q=0, while slightly overdamped struts are selected to absorb a 3.05 m/s touchdown with substantial stroke reserve and minimal rebound; actual ground-contact retention requires simulation verification."
+}
+```

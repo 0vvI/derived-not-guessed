@@ -1,0 +1,20 @@
+```json
+{
+  "total_mass_kg": 16000,
+  "gear_unsprung_mass_kg": {
+    "nose": 100,
+    "main": 200
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 157100,
+    "damping_N_s_per_m": 24000,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 224200,
+    "damping_N_s_per_m": 42000,
+    "springref_m": -0.275
+  },
+  "rationale": "A 16000 kg operating mass is plausible for an 18 m fighter, with the specified centre of mass placing approximately 18.9% of the static weight on the nose gear and 40.5% on each main gear. Springs are unloaded at full extension and sized to maintain the pictured pose under gravity after accounting for unsprung masses, with damping near 55% of critical for controlled landing response."
+}
+```

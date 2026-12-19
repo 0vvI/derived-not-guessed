@@ -1,0 +1,21 @@
+seen: grey, grey, grey, grey
+```json
+{
+  "total_mass_kg": 0.3,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.008
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 169.6,
+    "damping_N_s_per_m": 7.5,
+    "springref_m": -0.00306
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 241.6,
+    "damping_N_s_per_m": 11.0,
+    "springref_m": -0.00459
+  },
+  "rationale": "A 0.3 m moving miniature fighter has a realistic mass of 0.3 kg (with 5 g nose and 8 g main unsprung wheel-strut assemblies), and setting springref to each strut's full extension limit yields exact static equilibrium at q = 0 with zero preload kick at touchdown. Near-critical damping (~1.0 in heave and main-gear impact, ~0.8 in pitch) absorbs the 0.394 m/s landing within ~3–4.5 mm of stroke from full extension—well short of bottoming—without bouncing off the ground and settles in under 0.2 s."
+}
+```

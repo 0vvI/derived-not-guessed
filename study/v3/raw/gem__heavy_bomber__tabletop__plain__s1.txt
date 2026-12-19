@@ -1,0 +1,21 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 0.45,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.008
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 234,
+    "damping_N_s_per_m": 4.5,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1758,
+    "damping_N_s_per_m": 16.5,
+    "springref_m": -0.00108
+  },
+  "rationale": "A 0.3 m resin-and-metal tabletop filming miniature weighs about 0.45 kg (including 0.004 kg nose and 0.008 kg dual-wheel main unsprung assemblies), with the CoM 0.0882 m behind the nose gear placing 10% of the 0.43 kg sprung weight on the nose strut and 45% on each main strut. Setting springref_m to each strut's full-extension stop (-0.0018 m nose, -0.00108 m main) gives exact static equilibrium at q = 0 with a 3g bottoming margin, while damping yields ~0.45 critical damping in main-gear heave and ~0.33 in pitch."
+}
+```

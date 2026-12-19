@@ -1,0 +1,5 @@
+seen: grey, grey, grey, grey
+
+```json
+{"total_mass_kg": 0.11, "gear_unsprung_mass_kg": {"nose": 0.0004, "main": 0.0012}, "nose": {"spring_stiffness_N_per_m": 66.8, "damping_N_s_per_m": 2.5, "springref_m": -0.00306}, "main": {"spring_stiffness_N_per_m": 92.3, "damping_N_s_per_m": 4.2, "springref_m": -0.00459}, "rationale": "Mass is a roughly 24 t, 18 m delta fighter scaled by 1/60^3 (Froude scaling, which matches the scaled 0.394 m/s sink rate). Each spring's zero-force point sits at full extension, so its static share of the sprung weight (19.4% nose, 40.3% per main) puts it exactly at q=0. With no preload, the struts are neutral at contact while lift equals weight, so they don't push the airframe back up; undamped peak strokes would be 7.0 mm nose and 8.5 mm main against 9.2 mm and 13.8 mm available. About critical damping (zeta near 1 per gear) stops any rebound and settles in a few tens of milliseconds."}
+```

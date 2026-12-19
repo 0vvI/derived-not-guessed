@@ -1,0 +1,25 @@
+seen: grey grey grey grey
+```json
+{
+  "total_mass_kg": 0.4,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.004,
+    "main": 0.008
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 190,
+    "damping_N_s_per_m": 2.5,
+    "springref_m": -0.0035,
+    "bump_m": 0.0045,
+    "droop_m": 0.003
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 340,
+    "damping_N_s_per_m": 5.1,
+    "springref_m": -0.0045,
+    "bump_m": 0.006,
+    "droop_m": 0.004
+  },
+  "rationale": "A 0.3 m resin-and-metal filming miniature has ~0.40 kg total mass (0.38 kg sprung) split ~18% on the forward nose gear and ~41% on each main gear, giving static equilibrium at q=0 with negative springref values matching the compressed oleo stance. Bump and droop travels reflect the visible 1:60 oleo piston stroke and wheel-well clearances, with damping tuned to ~0.35 critical damping to prevent bouncing during filming."
+}
+```

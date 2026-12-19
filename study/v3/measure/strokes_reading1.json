@@ -1,0 +1,13 @@
+{
+ "reader": "Claude (main session, Opus 5.5), first reading, written before the second reader returned",
+ "time": "2026-12-18 about 14:15 EST (file time authoritative)",
+ "units": "mesh units (cleaned, levelled mesh); crops measure/<machine>_<gear>_leg{side,front}.png, 2 mm grid",
+ "heavy_bomber": {
+  "nose": {"type": "telescopic", "stroke": 0.015, "read": "piston from the outer-cylinder collar bottom (z 0.056) to the fork crown (z 0.041); the torque links span the same interval (0.040-0.058)"},
+  "main": {"type": "telescopic (twin wheels on one leg)", "stroke": 0.006, "read": "piston from the collar bottom (z 0.054-0.055) to the axle-housing top (z 0.048-0.049); uncertain by about 0.001"}
+ },
+ "helicopter": {
+  "main": {"type": "telescopic", "stroke": 0.007, "read": "piston from the collar bottom (front z 0.058, side z 0.056) to the axle-housing top (0.050-0.049)"},
+  "tail": {"type": "trailing arm (pivot near y 0.357, z 0.034; axle y 0.381, z 0.015)", "stroke": 0.017, "read": "tyre top z 0.031 to the ventral fin's lower edge above the wheel (z about 0.048); swinging the arm to horizontal raises the axle by about 0.018. Low confidence: the arm may meet its pivot housing sooner"}
+ }
+}

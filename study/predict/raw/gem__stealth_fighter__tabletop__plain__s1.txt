@@ -1,0 +1,21 @@
+seen: grey grey grey grey
+```json
+{
+  "total_mass_kg": 0.35,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.005,
+    "main": 0.012
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 200.5,
+    "damping_N_s_per_m": 3.5,
+    "springref_m": -0.00306
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 276.2,
+    "damping_N_s_per_m": 6.0,
+    "springref_m": -0.00459
+  },
+  "rationale": "A 0.3 m filming miniature with working metal-and-rubber gear weighs about 0.35 kg total (0.321 kg sprung airframe, ~8.3% unsprung wheel/strut assemblies). Placing springref_m at full extension (-0.00306 m nose, -0.00459 m main) balances the 19.5% nose / 80.5% main sprung weight distribution right at q=0 with 3g bottoming travel and ~0.5 critical damping."
+}
+```

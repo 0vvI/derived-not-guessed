@@ -1,0 +1,19 @@
+You are building a simulation-ready MuJoCo model of a twin-engine propeller bomber. The geometry of the simulation proxy is fixed; you choose its physical parameters.
+
+Look at these four pictures of the machine first (front, left side, back, right side), and open every one of them:
+- function_params/v3/pics/heavy_bomber/front.jpg
+- function_params/v3/pics/heavy_bomber/side.jpg
+- function_params/v3/pics/heavy_bomber/back.jpg
+- function_params/v3/pics/heavy_bomber/side_right.jpg
+Do not open, list or search any other file or folder. Before the JSON, write one line: "seen: <one colour word for each picture>".
+
+This is the full-size machine, 28 m long.
+
+Proxy: one rigid airframe body and three landing gears (nose, left main, right main). Each gear is a vertical slide joint (the oleo strut) with a linear spring and a linear damper, carrying a freely spinning wheel (each main gear's two wheels act as one wheel). Nose wheel radius 0.681 m; main wheel radius 0.801 m. The main gears are 9.15 m behind the nose gear and 9.29 m apart. The centre of mass is 8.23 m behind the nose gear and 4.23 m above the ground.
+Strut position q: 0 in the pictured pose, taken as the machine standing on its wheels; positive when the wheel moves up (strut compressing). Nose range from -0.168 m (fully extended) to +0.336 m (bottomed); main range from -0.101 m to +0.201 m.
+
+Give these values as JSON, one number each (no ranges):
+{"total_mass_kg": , "gear_unsprung_mass_kg": {"nose": , "main": }, "nose": {"spring_stiffness_N_per_m": , "damping_N_s_per_m": , "springref_m": }, "main": {...} (each main gear), "rationale": "one or two sentences"}
+springref_m is MuJoCo's springref: the joint position q at which the spring force is zero.
+
+Answer with the JSON object only, in a ```json block.

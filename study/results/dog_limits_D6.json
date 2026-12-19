@@ -1,0 +1,105 @@
+{
+ "solid_info": {
+  "nshell": 2170190,
+  "nfilled": 75521947,
+  "FL": {
+   "static_voxels": 5183834,
+   "leg_voxels": 1324773,
+   "static_max_depth": 0.06958448141813278
+  },
+  "RL": {
+   "static_voxels": 5151883,
+   "leg_voxels": 1356724,
+   "static_max_depth": 0.06958448141813278
+  },
+  "FR": {
+   "static_voxels": 5214565,
+   "leg_voxels": 1323829,
+   "static_max_depth": 0.06969217956066132
+  },
+  "RR": {
+   "static_voxels": 5183722,
+   "leg_voxels": 1354672,
+   "static_max_depth": 0.06969217956066132
+  }
+ },
+ "FL": {
+  "free_box_hip": [
+   -120.0,
+   39.0
+  ],
+  "free_box_knee": [
+   -90.0,
+   79.0
+  ],
+  "knee_free_range": [
+   -90.0,
+   79.0
+  ],
+  "rest_depth": 0.0010000000474974513,
+  "blocked_cells": 27055,
+  "secs": 20.5
+ },
+ "FR": {
+  "free_box_hip": [
+   -120.0,
+   39.0
+  ],
+  "free_box_knee": [
+   -90.0,
+   80.0
+  ],
+  "knee_free_range": [
+   -90.0,
+   80.0
+  ],
+  "rest_depth": 0.0010000000474974513,
+  "blocked_cells": 26811,
+  "secs": 20.6
+ },
+ "RL": {
+  "free_box_hip": [
+   -50.0,
+   120.0
+  ],
+  "free_box_knee": [
+   -12.0,
+   94.0
+  ],
+  "knee_free_range": [
+   -12.0,
+   94.0
+  ],
+  "rest_depth": 0.0010000000474974513,
+  "blocked_cells": 40878,
+  "secs": 11.8
+ },
+ "RR": {
+  "free_box_hip": [
+   -50.0,
+   120.0
+  ],
+  "free_box_knee": [
+   -13.0,
+   94.0
+  ],
+  "knee_free_range": [
+   -13.0,
+   94.0
+  ],
+  "rest_depth": 0.0010000000474974513,
+  "blocked_cells": 40684,
+  "secs": 11.9
+ },
+ "derived_limits": {
+  "hip_range_deg": [
+   -48.0,
+   37.0
+  ],
+  "knee_range_deg": [
+   -10.0,
+   77.0
+  ],
+  "rule": "per leg largest-area free box containing (0,0) on the 1 degree grid; common box = intersection; shrunk 2 degrees; filled solids (D-6)"
+ }
+}

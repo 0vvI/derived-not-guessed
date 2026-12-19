@@ -1,0 +1,24 @@
+```json
+{
+  "total_mass_kg": 12000,
+  "wheel_mass_kg": 220,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 380000,
+      "damping_N_s_per_m": 33600,
+      "springref_m": -0.065845
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 208000,
+      "damping_N_s_per_m": 18400,
+      "springref_m": -0.065778
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 208000,
+      "damping_N_s_per_m": 18400,
+      "springref_m": -0.065778
+    }
+  },
+  "rationale": "The spring preloads balance the sprung weight at the pictured ride height, assuming equal load sharing between the tandem axles. A natural frequency of approximately 1.94 Hz and damping ratio of 0.54 provide rapid settling and substantial bump resistance, although clearance over the specified obstacles requires simulation verification."
+}
+```

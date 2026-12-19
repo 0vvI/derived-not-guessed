@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 18.0,
+  "thigh_mass_kg": 1.6,
+  "shin_mass_kg": 0.8,
+  "hip_range_deg": [-60, 70],
+  "knee_range_deg": [-55, 75],
+  "hip_kp_Nm_per_rad": 300,
+  "hip_kd_Nm_s_per_rad": 12,
+  "knee_kp_Nm_per_rad": 220,
+  "knee_kd_Nm_s_per_rad": 7,
+  "rationale": "A total mass of 27.6 kg is plausible for a 0.9 m quadruped with a substantial chassis, motorized joints and lightweight metal legs. The joint limits assume a moderately bent standing pose, while the PD gains provide relatively stiff weight-bearing support and damped joint motion."
+}
+```

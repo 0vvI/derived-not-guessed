@@ -1,0 +1,31 @@
+seen: tan, tan, tan, tan
+```json
+{
+  "total_mass_kg": 9000,
+  "wheel_mass_kg": 140,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 150000,
+      "damping_N_s_per_m": 10500,
+      "springref_m": -0.10,
+      "bump_m": 0.18,
+      "droop_m": 0.20
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 125000,
+      "damping_N_s_per_m": 9000,
+      "springref_m": -0.10,
+      "bump_m": 0.20,
+      "droop_m": 0.22
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 125000,
+      "damping_N_s_per_m": 9000,
+      "springref_m": -0.10,
+      "bump_m": 0.20,
+      "droop_m": 0.22
+    }
+  },
+  "rationale": "At 7 m long with a crew cab, steel exo-cage, empty rear box, and ~1.22 m off-road tires on heavy solid axles, total mass is estimated at 9,000 kg with 140 kg unsprung per wheel and a 37.5/31.25/31.25% sprung weight split across the front, middle, and rear axles. Per-wheel spring stiffnesses and -0.10 m springrefs target a ~1.6 Hz ride frequency balanced at q=0 with ~0.35 critical damping, while bump and droop match the ~0.18–0.20 m tire-to-fender clearance and coilover link travel."
+}
+```

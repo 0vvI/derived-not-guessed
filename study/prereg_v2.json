@@ -1,0 +1,46 @@
+{
+ "id": "P-2026-12-18-DP1 / v2",
+ "written": "2026-12-18 about 07:10 EST (file mtime is authoritative), after the v1 scores were read and before any v2 prediction was requested",
+ "why_v2": [
+  "v1 R3 (airborne < 10% over the logs) failed for every parameter set, the derived one included: the shared droop travel (0.5 x visible bump) is smaller than the log height, so no spring or damper can keep the wheels down. Infeasible by construction.",
+  "v1 F2 (no contact loss > 0.05 tau after first contact) failed for every parameter set, heavily overdamped ones included: with lift = weight, a strut that returns to free length carries zero load and contact is ill-defined. Ill-posed.",
+  "v1 gave the agents the measured travel, wheel positions and centre of mass, so the rover and fighter became an arithmetic exercise. owl's question is whether appearance tells stiffness; v2 withholds the measurements.",
+  "v1's derived fighter damping rule (zeta = 0.3 from the stroke limit alone) ignored rebound under lift and failed F3; agents that read the requirement chose near-critical damping."
+ ],
+ "condition_W": {
+  "name": "withheld",
+  "prompt": "pictures (Gemini, Opus) or the v1 text description (GPT), the overall length, the proxy's joints and sign conventions; no wheel radius, axle or gear positions, centre of mass, link lengths or travel. The agent also declares the travel (rover, fighter) or the limits (dog). Plain variant only (no requirements).",
+  "samples": "Gemini 3, GPT 3, Opus 1 per machine x size (2 sizes)",
+  "simulation": "the agent's declared travel replaces the measured one in its own proxy; all other geometry is the shared measured geometry"
+ },
+ "tests_v2": {
+  "R0_contact": "declared bump travel of each wheel <= the measured tyre-top-to-body clearance of that wheel (measure/geom.json: front 0.0355, middle 0.0318, rear 0.0300/0.0303 mesh units, scaled); else the tyre passes into the body. Shared measured travel (b = 0.0261) passes by construction",
+  "R1_rest": "unchanged",
+  "R2_drop": "unchanged (with the D-3 window fix)",
+  "R3_logs": "no bump-stop strike (2% rule) and pitch below 10 degrees over the log window; airborne share reported, not tested",
+  "F0_contact": "declared bump travel of each gear <= the measured stroke of that gear (the first contact between the parts that move with the wheel and the parts fixed to the airframe: visible piston length, deviation D-1, nose 0.020, main 0.030 mesh units, scaled). The tyre-to-airframe gap is no smaller for any gear (per-cell gap histogram over the tyre footprint: nose about 0.044, main 0.030-0.035). Sensitivity: also reported with the limits of R0 and F0 raised by 25%",
+  "F1_rest": "unchanged",
+  "F2_drop": "no strut within 2% of stroke of its bump stop; after the first tyre contact, the airframe's centre of mass never rises more than 0.002 L above its height at that first contact (no rebound)",
+  "F3_settle": "unchanged",
+  "D1_limits": "unchanged",
+  "D2_function": "unchanged",
+  "D3_stand": "unchanged",
+  "pass_rule": "unchanged: functional = every test passes at dt and dt/2"
+ },
+ "derived_v2": {
+  "change": "fighter damping: zeta = max(zeta from the stroke limit, 1.0); critical damping is the smallest linear damping with no rebound under lift = weight",
+  "everything_else": "as v1"
+ },
+ "analyses": {
+  "primary": "functional share under tests_v2: derived_v2 vs condition W, per machine and size",
+  "secondary": "v1 predictions (geometry given, plain and informed) rescored under tests_v2; labelled exploratory because tests_v2 was written after their v1 scores were seen",
+  "v1_report": "the frozen v1 analysis is reported first and unchanged in RESULTS.md"
+ },
+ "correction": "07:13 EST, before any v2 prediction was requested: the first F0 text quoted clearances (nose 0.045, main 0.027) that no script had measured; replaced by the D-1 stroke, and R0 made per wheel. proxy_geom.py gained a per-wheel clearance field for R0 (v1 numbers unchanged, checked by rerun)",
+ "amendment_A2": {
+  "when": "2026-12-18 07:16 EST, after the derived v2 fighter and before any condition-W answer was scored (W answers were still being generated; their prompts state no tests)",
+  "what": "F2_drop (v2) = no strut within 2% of stroke of its bump stop, every tyre touches; the centre-of-mass rise after first contact is reported, not tested. Rebound is judged by F3_settle (unchanged).",
+  "why": "the as-written rebound rule cannot be met by any linear strut while lift = weight: with no net gravity, a return from compression without overshoot must be decelerated by strut tension, which a ground contact cannot give, so the airframe always leaves the ground with upward speed (x = v0 t e^-wt gives strut force m w v0 e^-wt (2 - wt), negative after wt = 2). Derived v2 at zeta = 1: rise 0.044 L. The as-written pass share is still reported.",
+  "derived_v2_reason_corrected": "zeta = max(stroke zeta, 1.0) because zeta = 1 is the smallest linear damping whose free response after the lift is gone does not overshoot (F3); the first text's reason (no rebound under lift = weight) was wrong"
+ }
+}

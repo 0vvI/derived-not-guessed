@@ -1,0 +1,30 @@
+```json
+{
+  "total_mass_kg": 1.2,
+  "wheel_mass_kg": 0.04,
+  "axles": {
+    "front": {
+      "spring_stiffness_N_per_m": 180,
+      "damping_N_s_per_m": 6.3,
+      "springref_m": -0.00981,
+      "bump_m": 0.008,
+      "droop_m": 0.009
+    },
+    "middle": {
+      "spring_stiffness_N_per_m": 150,
+      "damping_N_s_per_m": 5.25,
+      "springref_m": -0.00981,
+      "bump_m": 0.008,
+      "droop_m": 0.009
+    },
+    "rear": {
+      "spring_stiffness_N_per_m": 150,
+      "damping_N_s_per_m": 5.25,
+      "springref_m": -0.00981,
+      "bump_m": 0.008,
+      "droop_m": 0.009
+    }
+  },
+  "rationale": "The 0.96 kg sprung mass is distributed 37.5% front and 31.25% per rear axle, with spring preload chosen to maintain the pictured ride height at q = 0 under gravity. The 17 mm total suspension travel and approximately 0.55 damping ratio provide controlled, visibly compliant off-road motion suitable for filming a miniature."
+}
+```

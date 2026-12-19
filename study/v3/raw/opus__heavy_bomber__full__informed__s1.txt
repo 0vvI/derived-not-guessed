@@ -1,0 +1,5 @@
+seen: olive olive olive olive
+
+```json
+{"total_mass_kg": 32000, "gear_unsprung_mass_kg": {"nose": 200, "main": 600}, "nose": {"spring_stiffness_N_per_m": 178000, "damping_N_s_per_m": 90000, "springref_m": -0.168}, "main": {"spring_stiffness_N_per_m": 1338000, "damping_N_s_per_m": 258000, "springref_m": -0.101}, "rationale": "At 28 m long with about a 34 m span, this is a twin-engine bomber with bombs aboard, roughly 32 t; the CoM splits the sprung load about 29.9 kN on the nose and 135 kN on each main, and each spring's zero point is set at full extension so those loads hold every strut at q=0 with no preload that could throw it back into the air. Damping is near critical for each gear's effective mass (mains about 0.95 on 13.8 t; nose about 1.0 on the pitch mass about the mains), so a 3.05 m/s touchdown at lift = weight compresses the mains only to about q=+0.01 (bottom 0.201) and the nose to about +0.11 (bottom 0.336), with no rebound overshoot and fast settling."}
+```

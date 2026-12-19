@@ -1,0 +1,21 @@
+seen: olive olive olive olive
+```json
+{
+  "total_mass_kg": 0.3,
+  "gear_unsprung_mass_kg": {
+    "nose": 0.0015,
+    "main": 0.0045
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 155.3,
+    "damping_N_s_per_m": 6.0,
+    "springref_m": -0.0018
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 1185.4,
+    "damping_N_s_per_m": 22.0,
+    "springref_m": -0.00108
+  },
+  "rationale": "A 0.3 kg tabletop miniature with light unsprung wheel-fork masses distributes 10% of weight to the nose gear and 45% to each main gear, with springref placed at each strut's full-extension stop so the springs balance static sprung weight at q = 0 without entering tension. Main damping (~0.89 critical) and slightly higher nose damping (~1.4 heave, ~0.6 pitch) absorb the 0.316 m/s touchdown well within the 2.16 mm and 3.6 mm compression limits and settle within ~0.1 s without bouncing."
+}
+```

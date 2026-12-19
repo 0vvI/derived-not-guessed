@@ -1,0 +1,14 @@
+```json
+{
+  "body_mass_kg": 0.78,
+  "thigh_mass_kg": 0.058,
+  "shin_mass_kg": 0.025,
+  "hip_range_deg": [-20, 27],
+  "knee_range_deg": [-5, 51],
+  "hip_kp_Nm_per_rad": 12.0,
+  "hip_kd_Nm_s_per_rad": 0.16,
+  "knee_kp_Nm_per_rad": 10.0,
+  "knee_kd_Nm_s_per_rad": 0.065,
+  "rationale": "The mass distribution represents a lightweight motorized miniature, with PD gains chosen to limit static sag and damp joint motion. The joint ranges accommodate the specified crouch and walking swing while limiting interference, although collision-free operation throughout the ranges requires verification against the exact proxy geometry."
+}
+```

@@ -1,0 +1,5 @@
+seen: grey, blue, grey, blue
+
+```json
+{"total_mass_kg": 0.15, "gear_unsprung_mass_kg": {"nose": 0.0015, "main": 0.003}, "nose": {"spring_stiffness_N_per_m": 60, "damping_N_s_per_m": 0.85, "springref_m": -0.0029, "bump_m": 0.004, "droop_m": 0.003}, "main": {"spring_stiffness_N_per_m": 200, "damping_N_s_per_m": 2.8, "springref_m": -0.0031, "bump_m": 0.004, "droop_m": 0.003}, "rationale": "The model is a 0.3 m hollow plastic or resin fighter of about 0.15 kg. From the side views the wheelbase is about 119 mm with the centre of gravity just ahead of the mains, so the nose carries about 13% of the weight. Springs are tuned to about 9 Hz, which is Froude-scaled from a full-size oleo at about 1.3 Hz, giving about 3 mm of static sag. Damping is about 0.4 of critical. Travel is a scaled real oleo stroke of about 7 mm, and the tyre-to-airframe gaps in the pictures (13 to 19 mm) do not limit it. springref = -(sprung load)/k, so the spring holds the pictured pose."}
+```

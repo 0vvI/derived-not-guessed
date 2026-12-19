@@ -1,0 +1,183 @@
+{
+ "rover_truck__full": {
+  "total_mass_kg": 6921.210817888893,
+  "wheel_mass_kg": 138.42421635777785,
+  "axles": {
+   "front": {
+    "spring_stiffness_N_per_m": 144306.50991058137,
+    "damping_N_s_per_m": 8435.725555619438,
+    "springref_m": -0.09311926605504588
+   },
+   "middle": {
+    "spring_stiffness_N_per_m": 98233.35232827807,
+    "damping_N_s_per_m": 5742.427012913716,
+    "springref_m": -0.09311926605504588
+   },
+   "rear": {
+    "spring_stiffness_N_per_m": 78282.19360375952,
+    "damping_N_s_per_m": 4576.142140381435,
+    "springref_m": -0.09311926605504588
+   }
+  },
+  "_notes": {
+   "front": {
+    "load_N": 13437.716289838541,
+    "zeta": 0.3,
+    "zeta_feasible": true
+   },
+   "middle": {
+    "load_N": 9147.417670935985,
+    "zeta": 0.3,
+    "zeta_feasible": true
+   },
+   "rear": {
+    "load_N": 7289.580413561093,
+    "zeta": 0.3,
+    "zeta_feasible": true
+   }
+  }
+ },
+ "stealth_fighter__full": {
+  "total_mass_kg": 51272.98307605467,
+  "gear_unsprung_mass_kg": {
+   "nose": 1025.4596615210935,
+   "main": 1025.4596615210935
+  },
+  "_notes": {
+   "nose": {
+    "load_N": 89773.8011653539,
+    "zeta": 0.3,
+    "zeta_feasible": true,
+    "zeta_v2": 1.0
+   },
+   "main": {
+    "load_N": 191517.44248608832,
+    "zeta": 0.3,
+    "zeta_feasible": true,
+    "zeta_v2": 1.0
+   }
+  },
+  "nose": {
+   "spring_stiffness_N_per_m": 489267.2163511787,
+   "damping_N_s_per_m": 133826.88133618742,
+   "springref_m": -0.1834862385321101
+  },
+  "main": {
+   "spring_stiffness_N_per_m": 695846.7076994542,
+   "damping_N_s_per_m": 233107.60756739747,
+   "springref_m": -0.27522935779816515
+  }
+ },
+ "rover_truck__tabletop": {
+  "total_mass_kg": 0.5448183442653063,
+  "wheel_mass_kg": 0.010896366885306126,
+  "axles": {
+   "front": {
+    "spring_stiffness_N_per_m": 265.0527733051494,
+    "damping_N_s_per_m": 3.207602024447391,
+    "springref_m": -0.003990825688073394
+   },
+   "middle": {
+    "spring_stiffness_N_per_m": 180.42860631724537,
+    "damping_N_s_per_m": 2.1835016312963584,
+    "springref_m": -0.003990825688073394
+   },
+   "rear": {
+    "spring_stiffness_N_per_m": 143.7836209048644,
+    "damping_N_s_per_m": 1.7400332309137891,
+    "springref_m": -0.003990825688073394
+   }
+  },
+  "_notes": {
+   "front": {
+    "load_N": 1.0577794164012841,
+    "zeta": 0.3,
+    "zeta_feasible": true
+   },
+   "middle": {
+    "load_N": 0.7200591169541443,
+    "zeta": 0.3,
+    "zeta_feasible": true
+   },
+   "rear": {
+    "load_N": 0.5738153678313395,
+    "zeta": 0.3,
+    "zeta_feasible": true
+   }
+  }
+ },
+ "stealth_fighter__tabletop": {
+  "total_mass_kg": 0.2373749216484012,
+  "gear_unsprung_mass_kg": {
+   "nose": 0.0047474984329680244,
+   "main": 0.0047474984329680244
+  },
+  "_notes": {
+   "nose": {
+    "load_N": 0.41561944983960136,
+    "zeta": 0.3,
+    "zeta_feasible": true,
+    "zeta_v2": 1.0
+   },
+   "main": {
+    "load_N": 0.886654826324483,
+    "zeta": 0.3,
+    "zeta_feasible": true,
+    "zeta_v2": 1.0
+   }
+  },
+  "nose": {
+   "spring_stiffness_N_per_m": 135.90756009754963,
+   "damping_N_s_per_m": 4.79916002490676,
+   "springref_m": -0.0030581039755351682
+  },
+  "main": {
+   "spring_stiffness_N_per_m": 193.29075213873733,
+   "damping_N_s_per_m": 8.359461870210966,
+   "springref_m": -0.004587155963302752
+  }
+ },
+ "robot_dog__full": {
+  "body_mass_kg": 7.8762714966228575,
+  "thigh_mass_kg": 0.5791376100457983,
+  "shin_mass_kg": 0.34748256602747896,
+  "hip_range_deg": [
+   -48.0,
+   37.0
+  ],
+  "knee_range_deg": [
+   -10.0,
+   77.0
+  ],
+  "hip_kp_Nm_per_rad": 82.61444073917347,
+  "hip_kd_Nm_s_per_rad": 8.07200230489546,
+  "knee_kp_Nm_per_rad": 158.95968040123057,
+  "knee_kd_Nm_s_per_rad": 6.03815028997291,
+  "_notes": {
+   "_hip_static_torque_Nm": 1.441894000592315,
+   "_knee_static_torque_Nm": 2.7743698009193745
+  }
+ },
+ "robot_dog__tabletop": {
+  "body_mass_kg": 0.2917137591341798,
+  "thigh_mass_kg": 0.021449541112807335,
+  "shin_mass_kg": 0.012869724667684402,
+  "hip_range_deg": [
+   -48.0,
+   37.0
+  ],
+  "knee_range_deg": [
+   -10.0,
+   77.0
+  ],
+  "hip_kp_Nm_per_rad": 1.3997188292924898,
+  "hip_kd_Nm_s_per_rad": 0.06740165855094071,
+  "knee_kp_Nm_per_rad": 2.1367967336682923,
+  "knee_kd_Nm_s_per_rad": 0.044909569994930836,
+  "_notes": {
+   "_hip_static_torque_Nm": 0.0244297021733144,
+   "_knee_static_torque_Nm": 0.03729413844837207
+  }
+ },
+ "_rule_v2": "prereg_v2.json derived_v2: fighter zeta = max(stroke zeta, 1.0); everything else as derived_all.json"
+}

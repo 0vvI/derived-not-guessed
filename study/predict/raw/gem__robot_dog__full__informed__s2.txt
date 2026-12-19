@@ -1,0 +1,15 @@
+seen: white white white white
+```json
+{
+  "body_mass_kg": 18.0,
+  "thigh_mass_kg": 1.5,
+  "shin_mass_kg": 0.6,
+  "hip_range_deg": [-21, 27],
+  "knee_range_deg": [-5, 52],
+  "hip_kp_Nm_per_rad": 180,
+  "hip_kd_Nm_s_per_rad": 10,
+  "knee_kp_Nm_per_rad": 180,
+  "knee_kd_Nm_s_per_rad": 6,
+  "rationale": "Masses reflect a 0.9 m, 26.4 kg aluminum-and-composite quadruped with large hip/knee actuators; kp=180 Nm/rad limits standing knee sag to ~1.8 deg (~2.8 mm drop) while kd=10 and 6 Nm*s/rad keep swing and stance well damped. The [-21, 27] deg hip and [-5, 52] deg knee ranges cover +/-20 deg walking swing and the ~+26 deg hip / +50 deg knee crouch to 3/4 height while preserving >8 mm foot-to-foot clearance between front and rear legs across all joint combinations."
+}
+```

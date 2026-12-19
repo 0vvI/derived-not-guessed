@@ -1,0 +1,21 @@
+seen: grey grey grey grey
+```json
+{
+  "total_mass_kg": 16000,
+  "gear_unsprung_mass_kg": {
+    "nose": 80,
+    "main": 200
+  },
+  "nose": {
+    "spring_stiffness_N_per_m": 158184,
+    "damping_N_s_per_m": 34568,
+    "springref_m": -0.183
+  },
+  "main": {
+    "spring_stiffness_N_per_m": 224188,
+    "damping_N_s_per_m": 60057,
+    "springref_m": -0.275
+  },
+  "rationale": "An 18 m single-exhaust tactical jet fighter has a realistic landing mass around 16,000 kg (with 80 kg nose and 200 kg per-main unsprung wheel/strut masses), putting 18.9% of static load on the nose gear and 40.5% on each main gear. Setting springref_m at full strut extension and sizing stiffness to carry the static sprung weight at q = 0 ensures the aircraft rests at the pictured height while retaining two-thirds of stroke for impact, and near-critical damping (zeta = 0.80) absorbs the 3.05 m/s touchdown without bottoming, bouncing, or slow oscillation."
+}
+```
