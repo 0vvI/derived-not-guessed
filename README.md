@@ -3,9 +3,9 @@
 **Physical numbers for generated 3D machines: derive them from what each part must do, or let an AI agent guess
 them from pictures?**
 
-![Rover, 7 m, in a test hall. Left: suspension derived from the hero mesh. Right: GPT's guess from a text description; it bottoms out on the bump bars.](media/rover.gif)
+![Rover, 7 m, outdoors over half-round bars. Top: suspension derived from the hero mesh. Bottom: GPT's guess from a text description; it strikes its bump stops on the bars.](media/rover.gif)
 
-*Rover, 7 m. Left: numbers derived from the hero mesh. Right: GPT's guess from a text description only; its front
+*Rover, 7 m. Top: numbers derived from the hero mesh. Bottom: GPT's guess from a text description only; its front
 suspension bottoms out on the bars. Repaired tests (v2, written after the first answers were scored). MuJoCo proxy,
 motion baked onto the hero model.*
 
@@ -82,7 +82,7 @@ predicts from the machine's appearance? And do they keep passing when the asset 
 
 ### 1. A failure that came from the test
 
-![Same fighter answer under two drop tests.](media/fighter_artefact.gif)
+![Same fighter answer under two drop tests: v2 above, where it fails; v3b below, where it passes.](media/fighter_artefact.gif)
 
 In v2, 12 of 14 guessed fighter answers failed, all of them in the drop test. Lift equal to weight was held for
 1.5 τ, so after the first bounce the airframe floated up and fell back hard when the lift was ramped off. The v3b
@@ -114,7 +114,7 @@ collide.
 - The derived limits are the free region itself, so they pass by construction.
 - This check was rebuilt after the dog answers were scored (D-6): the first version read hollow solids.
 
-![Robot dog, 0.9 m, sweeping its declared joint limits.](media/dog.gif)
+![Robot dog, 0.9 m, sweeping its declared joint limits. Left: limits derived from the model; right: Gemini's guess from four pictures.](media/dog.gif)
 
 ### 4. Scale
 
@@ -146,10 +146,13 @@ Pass rates did not get worse at 30 cm, but the blind bomber shows a scale effect
 
 ## Clips
 
-- [`media/demo.mp4`](media/demo.mp4): a 72-second walkthrough.
+- [`media/demo.mp4`](media/demo.mp4): a 94-second walkthrough.
 - [`media/fighter_lift_artefact.mp4`](media/fighter_lift_artefact.mp4): one fighter answer under the two drop tests.
 - The clips are MuJoCo proxy runs baked onto the hero models in Blender 5.0 (EEVEE). The rover and dog clips show
   the derived machine beside the median failing answer, not the worst.
+- The surroundings are photographed HDRIs, textures and props from Poly Haven (CC0), placed for the camera; they are
+  set dressing only and play no part in the simulation. In a blind comparison with real photographs they still read
+  as renders.
 
 ## Reproduce
 
