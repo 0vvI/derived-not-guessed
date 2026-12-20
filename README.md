@@ -146,7 +146,7 @@ Pass rates did not get worse at 30 cm, but the blind bomber shows a scale effect
 
 ## Clips
 
-- [`media/demo.mp4`](media/demo.mp4): a 94-second walkthrough.
+- [`media/demo.mp4`](media/demo.mp4): a 103-second walkthrough.
 - [`media/fighter_lift_artefact.mp4`](media/fighter_lift_artefact.mp4): one fighter answer under the two drop tests.
 - The clips are MuJoCo proxy runs baked onto the hero models in Blender 5.0 (EEVEE). The rover and dog clips show
   the derived machine beside the median failing answer, not the worst.
