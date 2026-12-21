@@ -1,0 +1,578 @@
+[
+  {
+    "robot": "android",
+    "prompt": "android_appearance.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 1,
+    "answer": {
+      "body_mass_kg": 80,
+      "thigh_mass_kg": 14,
+      "shin_mass_kg": 8,
+      "hip_range_deg": [
+        -45,
+        100
+      ],
+      "knee_range_deg": [
+        -15,
+        130
+      ],
+      "hip_kp_Nm_per_rad": 1500,
+      "hip_kd_Nm_s_per_rad": 100,
+      "knee_kp_Nm_per_rad": 1500,
+      "knee_kd_Nm_s_per_rad": 80,
+      "rationale": "Masses are human-like for a 2.1 m android of about 124 kg total, with most of it in the torso, arms and head. The knee range allows only slight extra straightening from the pictured bent-knee pose and bends to 130°, and the hip swings further forward than back. The PD gains are stiff enough to carry the body's weight at the slightly bent knees with small sag, and damped near critical for the leg inertia."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_appearance.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 2,
+    "answer": {
+      "body_mass_kg": 70,
+      "thigh_mass_kg": 14,
+      "shin_mass_kg": 8,
+      "hip_range_deg": [
+        -35,
+        100
+      ],
+      "knee_range_deg": [
+        -20,
+        135
+      ],
+      "hip_kp_Nm_per_rad": 1500,
+      "hip_kd_Nm_s_per_rad": 120,
+      "knee_kp_Nm_per_rad": 2000,
+      "knee_kd_Nm_s_per_rad": 150,
+      "rationale": "A 2.1 m android of roughly 114 kg total, with about 60% of the mass in the torso, arms and head and the rest split between thighs and shins with feet. The knee can straighten about 20° beyond the slightly bent pose and bend to 135°, and the hip swings 100° forward and 35° back. Stiff PD gains cover the 50–60 N·m static torques of the bent-knee stance with only a small deflection, and the damping is near critical so the stance does not oscillate."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_appearance.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 3,
+    "answer": {
+      "body_mass_kg": 70,
+      "thigh_mass_kg": 14,
+      "shin_mass_kg": 8,
+      "hip_range_deg": [
+        -30,
+        110
+      ],
+      "knee_range_deg": [
+        -15,
+        140
+      ],
+      "hip_kp_Nm_per_rad": 1500,
+      "hip_kd_Nm_s_per_rad": 150,
+      "knee_kp_Nm_per_rad": 1200,
+      "knee_kd_Nm_s_per_rad": 100,
+      "rationale": "A 2.1 m android of about 114 kg total, with the torso, arms and head at 70 kg and the legs roughly 22 kg each, is plausible for an armoured frame. The PD gains are stiff enough to hold the bent-knee stance under body weight (about 50-60 Nm per knee) with little sag, and the damping is near critical for the limb inertia. The knee range stops at -15° because the pictured pose is already slightly bent, so a fully straight leg needs only a small negative angle. The hip range allows more flexion than extension, as in a human."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_appearance.txt",
+    "model": "claude-opus-5-5",
+    "sample": 1,
+    "answer": {
+      "body_mass_kg": 92,
+      "thigh_mass_kg": 14,
+      "shin_mass_kg": 10,
+      "hip_range_deg": [
+        -25,
+        110
+      ],
+      "knee_range_deg": [
+        -15,
+        130
+      ],
+      "hip_kp_Nm_per_rad": 1500,
+      "hip_kd_Nm_s_per_rad": 80,
+      "knee_kp_Nm_per_rad": 1800,
+      "knee_kd_Nm_s_per_rad": 90,
+      "rationale": "An armoured 2.1 m android is taken to weigh about 140 kg, with most of that in the rigid torso, arms and head. The joint ranges allow for the pictured slightly flexed hips and knees, and the stiffness is set near the total weight times leg length, so the joints sag only a few degrees under gravity while the damping keeps the response stable."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_appearance.txt",
+    "model": "claude-opus-5-5",
+    "sample": 2,
+    "answer": {
+      "body_mass_kg": 105,
+      "thigh_mass_kg": 13,
+      "shin_mass_kg": 10,
+      "hip_range_deg": [
+        -40,
+        100
+      ],
+      "knee_range_deg": [
+        -15,
+        125
+      ],
+      "hip_kp_Nm_per_rad": 1200,
+      "hip_kd_Nm_s_per_rad": 60,
+      "knee_kp_Nm_per_rad": 1500,
+      "knee_kd_Nm_s_per_rad": 75,
+      "rationale": "A 2.1 m armoured android is estimated at about 150 kg, with roughly 70% of that in the torso, arms and head. The pictured pose already has the knees bent and the hips slightly flexed, so the knee can only straighten about 15° and the hip can extend about 40°; the gains are sized so each leg holds roughly 150 Nm of crouch-load gravity torque within a few degrees of sag, with damping near critical."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_appearance.txt",
+    "model": "claude-opus-5-5",
+    "sample": 3,
+    "answer": {
+      "body_mass_kg": 105,
+      "thigh_mass_kg": 13,
+      "shin_mass_kg": 9,
+      "hip_range_deg": [
+        -30,
+        105
+      ],
+      "knee_range_deg": [
+        -18,
+        115
+      ],
+      "hip_kp_Nm_per_rad": 1500,
+      "hip_kd_Nm_s_per_rad": 120,
+      "knee_kp_Nm_per_rad": 2000,
+      "knee_kd_Nm_s_per_rad": 150,
+      "rationale": "I estimated a total mass of about 150 kg for an armoured 2.1 m android, split roughly in human proportions. The joint ranges are human-like, measured from the pictured pose with the hip already slightly flexed and the knee bent about 18°. The gains are sized so each leg holds roughly 100 Nm of gravity load with only a few degrees of sag, with damping near critical for the upper-body inertia (about 25 kg·m² about the hips)."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_brief.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 1,
+    "answer": {
+      "body_mass_kg": 80,
+      "thigh_mass_kg": 10,
+      "shin_mass_kg": 7,
+      "hip_range_deg": [
+        -25,
+        30
+      ],
+      "knee_range_deg": [
+        -20,
+        60
+      ],
+      "hip_kp_Nm_per_rad": 6000,
+      "hip_kd_Nm_s_per_rad": 250,
+      "knee_kp_Nm_per_rad": 8000,
+      "knee_kd_Nm_s_per_rad": 200,
+      "rationale": "These are estimates from geometry and rough load calculations; I did not run the model. Masses total about 114 kg, a plausible figure for a 2.1 m android. The hip range [-25, 30]° covers the 17° crouch and the ±20° walking swing with margin, and the knee range [-20, 60]° allows the leg to straighten fully (the pictured pose is 20° bent) and to bend well past the 30° crouch without thigh–shin contact. The stiff gains keep the pose within about 1° of sag under roughly 560 N per leg, since there is no ankle to share the load. Damping is set near critical to avoid oscillation."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_brief.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 2,
+    "answer": {
+      "body_mass_kg": 70,
+      "thigh_mass_kg": 9,
+      "shin_mass_kg": 6,
+      "hip_range_deg": [
+        -30,
+        35
+      ],
+      "knee_range_deg": [
+        -15,
+        60
+      ],
+      "hip_kp_Nm_per_rad": 6000,
+      "hip_kd_Nm_s_per_rad": 120,
+      "knee_kp_Nm_per_rad": 8000,
+      "knee_kd_Nm_s_per_rad": 80,
+      "rationale": "Total mass is about 100 kg, so each leg carries roughly 500 N. With the knee about 0.08 m ahead of the hip-ankle line, that gives about 40 Nm of joint torque. Gains of 6000–8000 Nm/rad keep the sag under 0.007 rad. The hip range covers a 20° walking swing each way and the 17° crouch, and the knee range covers the 30° extra bend while stopping short of hyperextension and of thigh/shin or foot contact. Damping is set below critical so the PD loop stays stable with light shins."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_brief.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 3,
+    "answer": {
+      "body_mass_kg": 55,
+      "thigh_mass_kg": 9,
+      "shin_mass_kg": 6,
+      "hip_range_deg": [
+        -25,
+        35
+      ],
+      "knee_range_deg": [
+        -15,
+        60
+      ],
+      "hip_kp_Nm_per_rad": 6000,
+      "hip_kd_Nm_s_per_rad": 200,
+      "knee_kp_Nm_per_rad": 6000,
+      "knee_kd_Nm_s_per_rad": 120,
+      "rationale": "Masses total about 85 kg, so each leg carries roughly 420 N when standing, and the knee sits about 0.08–0.1 m ahead of the hip–ankle line, giving a holding torque of about 35–40 Nm. A kp of 6000 Nm/rad keeps the sag to under about 0.4°, and kd is set near critical damping for the leg inertias. The hip range (-25° to 35°) covers the 20° walking swing and the 17° crouch. The knee range (-15° to 60°) covers the 30° crouch bend, stops short of full straightening, and keeps the shin off the thigh at deep flexion."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_brief.txt",
+    "model": "claude-opus-5-5",
+    "sample": 1,
+    "answer": {
+      "body_mass_kg": 85.0,
+      "thigh_mass_kg": 11.0,
+      "shin_mass_kg": 9.0,
+      "hip_range_deg": [
+        -30,
+        45
+      ],
+      "knee_range_deg": [
+        -15,
+        75
+      ],
+      "hip_kp_Nm_per_rad": 2500,
+      "hip_kd_Nm_s_per_rad": 250,
+      "knee_kp_Nm_per_rad": 3500,
+      "knee_kd_Nm_s_per_rad": 300,
+      "rationale": "A total of about 125 kg suits a 2.1 m armoured android. The ranges cover the ±20° walking swing and the +17° hip / +30° knee crouch with margin. The knee lower limit of -15° stays short of the -20° that would fully straighten the leg, and the 75° upper limit keeps the shin and foot well clear of the thigh and body. I estimated the gravity load at roughly 60–70 Nm per joint when crouched, so these stiffnesses should hold the standing pose to within about one degree, and the damping gives close to critical response for the loaded leg."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_brief.txt",
+    "model": "claude-opus-5-5",
+    "sample": 2,
+    "answer": {
+      "body_mass_kg": 92.0,
+      "thigh_mass_kg": 10.0,
+      "shin_mass_kg": 7.5,
+      "hip_range_deg": [
+        -35,
+        45
+      ],
+      "knee_range_deg": [
+        -18,
+        70
+      ],
+      "hip_kp_Nm_per_rad": 3000,
+      "hip_kd_Nm_s_per_rad": 200,
+      "knee_kp_Nm_per_rad": 4500,
+      "knee_kd_Nm_s_per_rad": 300,
+      "rationale": "Masses give about 127 kg for a 2.1 m armoured android. The ranges cover the crouch (hip +17, knee +30) and the ±20° walking swing with margin. The knee stops just short of straight (the leg is fully straight at -20) and the hip stays below the angle where the thigh would reach the torso; with pitch-only joints and 0.385 m hip spacing, the legs never cross each other. With roughly 50 Nm of standing knee load, a knee kp of 4500 keeps sag under 1°, and the kd values are about half of critical damping for the body inertia carried by each leg."
+    }
+  },
+  {
+    "robot": "android",
+    "prompt": "android_brief.txt",
+    "model": "claude-opus-5-5",
+    "sample": 3,
+    "answer": {
+      "body_mass_kg": 100.0,
+      "thigh_mass_kg": 12.0,
+      "shin_mass_kg": 10.0,
+      "hip_range_deg": [
+        -30,
+        45
+      ],
+      "knee_range_deg": [
+        -15,
+        80
+      ],
+      "hip_kp_Nm_per_rad": 4000,
+      "hip_kd_Nm_s_per_rad": 200,
+      "knee_kp_Nm_per_rad": 6000,
+      "knee_kd_Nm_s_per_rad": 300,
+      "rationale": "The masses (about 144 kg total) suit a 2.1 m armoured android, and the ranges cover the crouch (hip +17°, knee +30°) and the ±20° walking swing; the knee stops 5° short of straight so it never hyperextends, and the 80° bend limit is meant to keep the foot clear of the thigh and body. The stiffness is sized so that the roughly 50–150 Nm of gravity torque on each knee in stance and crouch causes only about 1° of sag, with damping set below critical so the joints settle without being sluggish."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_appearance.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 1,
+    "answer": {
+      "body_mass_kg": 28.0,
+      "thigh_mass_kg": 2.5,
+      "shin_mass_kg": 0.9,
+      "hip_range_deg": [
+        -60,
+        90
+      ],
+      "knee_range_deg": [
+        -40,
+        120
+      ],
+      "hip_kp_Nm_per_rad": 300,
+      "hip_kd_Nm_s_per_rad": 10,
+      "knee_kp_Nm_per_rad": 300,
+      "knee_kd_Nm_s_per_rad": 10,
+      "rationale": "A 0.9 m robot dog is about 40 kg in total, with most of the mass in the shell body, battery and hip actuators, and light slender legs. Joint ranges allow a wide gait swing around the pictured, already slightly bent pose, and the knee can fold far but straighten only a little. PD gains are stiff enough to hold roughly 100 N of load per leg with modest deflection, and are damped enough to stay stable."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_appearance.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 2,
+    "answer": {
+      "body_mass_kg": 30,
+      "thigh_mass_kg": 2.5,
+      "shin_mass_kg": 0.8,
+      "hip_range_deg": [
+        -60,
+        60
+      ],
+      "knee_range_deg": [
+        -45,
+        110
+      ],
+      "hip_kp_Nm_per_rad": 250,
+      "hip_kd_Nm_s_per_rad": 8,
+      "knee_kp_Nm_per_rad": 250,
+      "knee_kd_Nm_s_per_rad": 6,
+      "rationale": "A 0.9 m quadruped with large hip actuators is comparable to a ~43 kg machine, with most mass in the shell body and the actuators placed at the hips. Both joints get roughly symmetric hip travel and a knee that can fold well past the pictured bend or straighten partway. The PD gains are stiff enough to hold the weight at stance but lightly damped enough to stay stable for the low-inertia shins."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_appearance.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 3,
+    "answer": {
+      "body_mass_kg": 28,
+      "thigh_mass_kg": 3.0,
+      "shin_mass_kg": 0.8,
+      "hip_range_deg": [
+        -70,
+        70
+      ],
+      "knee_range_deg": [
+        -25,
+        130
+      ],
+      "hip_kp_Nm_per_rad": 250,
+      "hip_kd_Nm_s_per_rad": 6,
+      "knee_kp_Nm_per_rad": 250,
+      "knee_kd_Nm_s_per_rad": 6,
+      "rationale": "A 0.9 m quadruped of this class (ANYmal/B2 size) weighs about 43 kg: a heavy shell body holding the batteries and electronics, thighs that carry the large hip actuators, and light shins with the foot included. The joint ranges allow a normal walking swing and a deep backward-pointing knee fold but little over-extension from the pictured pose. The PD gains hold roughly 1/4 of body weight per leg with a few tens of N·m of stiffness, and the damping stays stable at a 2 ms timestep given the small shin inertia."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_appearance.txt",
+    "model": "claude-opus-5-5",
+    "sample": 1,
+    "answer": {
+      "body_mass_kg": 28.0,
+      "thigh_mass_kg": 2.0,
+      "shin_mass_kg": 0.5,
+      "hip_range_deg": [
+        -50,
+        70
+      ],
+      "knee_range_deg": [
+        -55,
+        80
+      ],
+      "hip_kp_Nm_per_rad": 200,
+      "hip_kd_Nm_s_per_rad": 5,
+      "knee_kp_Nm_per_rad": 300,
+      "knee_kd_Nm_s_per_rad": 6,
+      "rationale": "I sized this as a roughly 38 kg, 0.9 m quadruped (between Unitree AlienGo and Spot), with most of the mass in the shell body. The thigh carries the heavy round hip actuator and the shin is light metal with a ball foot. The knee range stops just short of a straight leg when straightening, and the PD gains are set so each leg holds about a quarter of body weight (roughly 30-45 Nm at the knee) with only about 0.1 rad of sag, using damping near critical."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_appearance.txt",
+    "model": "claude-opus-5-5",
+    "sample": 2,
+    "answer": {
+      "body_mass_kg": 22.0,
+      "thigh_mass_kg": 1.5,
+      "shin_mass_kg": 0.5,
+      "hip_range_deg": [
+        -60,
+        60
+      ],
+      "knee_range_deg": [
+        -75,
+        70
+      ],
+      "hip_kp_Nm_per_rad": 120,
+      "hip_kd_Nm_s_per_rad": 4,
+      "knee_kp_Nm_per_rad": 150,
+      "knee_kd_Nm_s_per_rad": 5,
+      "rationale": "A 0.9 m machine with slender legs suggests a total mass of about 30 kg, with most of it in the shell body and light distal links. With the leg bent in the pictured pose, the knee can straighten by about 75° before reaching full extension and can fold about 70° more before the shin meets the thigh. Gains around 120–150 Nm/rad hold roughly 20 Nm of standing load per knee with under 0.15 rad of sag, and the damping keeps the response well damped."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_appearance.txt",
+    "model": "claude-opus-5-5",
+    "sample": 3,
+    "answer": {
+      "body_mass_kg": 18.0,
+      "thigh_mass_kg": 1.5,
+      "shin_mass_kg": 0.4,
+      "hip_range_deg": [
+        -60,
+        60
+      ],
+      "knee_range_deg": [
+        -40,
+        90
+      ],
+      "hip_kp_Nm_per_rad": 150,
+      "hip_kd_Nm_s_per_rad": 4,
+      "knee_kp_Nm_per_rad": 180,
+      "knee_kd_Nm_s_per_rad": 5,
+      "rationale": "A 0.9 m quadruped with large hip actuators is assumed to weigh about 26 kg, with most of the mass in the shell body, a heavier motor-bearing thigh, and a light shin with its ball foot. Each leg carries roughly 60 N, so knee torques are about 10 Nm; gains of 150-180 Nm/rad keep sag under about 4 degrees, and the knee range allows deep folding but only limited straightening past the bent standing pose."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_brief.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 1,
+    "answer": {
+      "body_mass_kg": 20.0,
+      "thigh_mass_kg": 1.8,
+      "shin_mass_kg": 0.5,
+      "hip_range_deg": [
+        -35,
+        55
+      ],
+      "knee_range_deg": [
+        -35,
+        70
+      ],
+      "hip_kp_Nm_per_rad": 300,
+      "hip_kd_Nm_s_per_rad": 5,
+      "knee_kp_Nm_per_rad": 350,
+      "knee_kd_Nm_s_per_rad": 3,
+      "rationale": "In the zero pose the hip-to-foot distance is 0.418 m, so the knee is already bent about 47°. Crouching to 0.75 of standing height needs about +26° hip and +50° knee, and a 20° swing each way on top of that fits inside the ranges, which stop short of full leg extension and of the shin folding onto the thigh. Masses give a ~29 kg dog with a heavy body and light distal links. The gains give less than 0.02 rad of knee deflection under static load, with damping kept low so the simulation stays stable at ordinary timesteps."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_brief.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 2,
+    "answer": {
+      "body_mass_kg": 41.0,
+      "thigh_mass_kg": 3.5,
+      "shin_mass_kg": 1.2,
+      "hip_range_deg": [
+        -30,
+        40
+      ],
+      "knee_range_deg": [
+        -40,
+        110
+      ],
+      "hip_kp_Nm_per_rad": 600,
+      "hip_kd_Nm_s_per_rad": 25,
+      "knee_kp_Nm_per_rad": 600,
+      "knee_kd_Nm_s_per_rad": 6,
+      "rationale": "Total mass is about 60 kg, typical of a full-size 0.9 m quadruped. I estimated the standing pose has each knee flexed about 47° and the thigh tilted about 24° from vertical, and a three-quarter crouch then needs about 97° of knee flexion and about +26° of extra hip angle. The hip range is kept narrow enough that front and rear legs in the same plane cannot reach each other. The gains give a static sag of roughly 1 cm under about 15 kg per leg and are damped enough to avoid ringing."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_brief.txt",
+    "model": "claude-sonnet-5-5",
+    "sample": 3,
+    "answer": {
+      "body_mass_kg": 20.0,
+      "thigh_mass_kg": 2.0,
+      "shin_mass_kg": 0.6,
+      "hip_range_deg": [
+        -45,
+        60
+      ],
+      "knee_range_deg": [
+        -35,
+        65
+      ],
+      "hip_kp_Nm_per_rad": 600,
+      "hip_kd_Nm_s_per_rad": 12,
+      "knee_kp_Nm_per_rad": 800,
+      "knee_kd_Nm_s_per_rad": 12,
+      "rationale": "In the pictured pose the knee is already bent about 47° from straight, with the thigh tilted about 24° backward. A crouch to 0.75 of standing height needs about 26° more hip angle and about 50° more knee fold. The ranges cover that crouch plus a ±20° swing, while the knee stops short of full extension (-47°) and of a deep fold where the shin would hit the thigh. Masses total about 30 kg. Standing needs about 7 Nm of knee torque per leg, so the gains hold the pose with under 1° of sag, and damping is kept moderate for stable simulation."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_brief.txt",
+    "model": "claude-opus-5-5",
+    "sample": 1,
+    "answer": {
+      "body_mass_kg": 25.0,
+      "thigh_mass_kg": 1.6,
+      "shin_mass_kg": 0.5,
+      "hip_range_deg": [
+        -21,
+        30
+      ],
+      "knee_range_deg": [
+        -10,
+        55
+      ],
+      "hip_kp_Nm_per_rad": 300,
+      "hip_kd_Nm_s_per_rad": 8,
+      "knee_kp_Nm_per_rad": 400,
+      "knee_kd_Nm_s_per_rad": 10,
+      "rationale": "Masses total about 33 kg for a 0.9 m dog, and the gains keep standing sag to a few hundredths of a radian. In the stand pose the knee is bent 47° with the thigh 24° back; a 3/4-height crouch needs about +26° hip and +50° knee, and walking needs ±20° hip, so the ranges cover these. They are limited so a front shin swung fully back and a rear foot swung fully forward on the same side should stay apart, by roughly 1–2.5 cm in a hand check that assumes about 1.5 cm limb radius."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_brief.txt",
+    "model": "claude-opus-5-5",
+    "sample": 2,
+    "answer": {
+      "body_mass_kg": 24.0,
+      "thigh_mass_kg": 1.5,
+      "shin_mass_kg": 0.5,
+      "hip_range_deg": [
+        -20,
+        28
+      ],
+      "knee_range_deg": [
+        -10,
+        60
+      ],
+      "hip_kp_Nm_per_rad": 300,
+      "hip_kd_Nm_s_per_rad": 8,
+      "knee_kp_Nm_per_rad": 500,
+      "knee_kd_Nm_s_per_rad": 12,
+      "rationale": "In the standing pose the knee is already bent about 47°. A three-quarter-height crouch needs about +26° hip and +50° knee, and walking needs ±20° hip; the ranges cover this, and checking the extreme poses keeps front and rear legs on the same side about 6.7 cm apart at their closest (assumed link radius about 1.5 cm). A total mass near 30 kg puts about 7–13 Nm on each knee, so kp 500 limits sag to about 1–2°, and the kd values give moderate damping."
+    }
+  },
+  {
+    "robot": "dog",
+    "prompt": "dog_brief.txt",
+    "model": "claude-opus-5-5",
+    "sample": 3,
+    "answer": {
+      "body_mass_kg": 20.0,
+      "thigh_mass_kg": 1.3,
+      "shin_mass_kg": 0.35,
+      "hip_range_deg": [
+        -40,
+        40
+      ],
+      "knee_range_deg": [
+        -40,
+        100
+      ],
+      "hip_kp_Nm_per_rad": 150,
+      "hip_kd_Nm_s_per_rad": 4,
+      "knee_kp_Nm_per_rad": 200,
+      "knee_kd_Nm_s_per_rad": 5,
+      "rationale": "Standing with the foot under the hip puts the knee at about 47° of bend; crouching to 75% height needs about +50° knee and +26° hip. The ranges cover that plus ±20° walking swing, stop short of full knee extension and over-folding, and keep fore and aft legs clear of each other. A total mass of about 27 kg is plausible for a 0.9 m dog, and kp of 150–200 N·m/rad keeps static sag to a few hundredths of a radian under roughly 6 N·m of knee load per leg."
+    }
+  }
+]

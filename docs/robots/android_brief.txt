@@ -1,0 +1,15 @@
+You are building a simulation-ready MuJoCo model of a bipedal humanoid android. The geometry of the simulation proxy is fixed; you choose its physical parameters.
+
+What it looks like: A bipedal humanoid android about as tall as a tall man, with white armour plates over dark grey joints and a rounded helmet with a dark visor and a red eye slit. It stands upright in a relaxed pose, arms down and slightly out from the body, knees slightly bent with the knees ahead of the hips, feet flat on the ground.
+
+This is the full-size android, 2.1 m tall.
+
+Proxy: one rigid body (torso, arms and head) and two legs. Each leg has a hip pitch hinge at the hip joint and a knee pitch hinge at the knee joint, both turning about the axis across the body. The foot is a rigid block fixed to the shin (there is no ankle joint), flat on the ground in the pictured pose. Thigh length 0.395 m (hip to knee), shin length 0.531 m (knee to ankle); the foot block is 0.398 m long, 0.176 m wide and 0.139 m tall. The hip axes are 1.08 m above the ground and 0.385 m apart side to side. In the pictured pose each knee is bent 20 degrees, with the knee ahead of the line from hip to ankle. The thigh and shin of a leg move in the same plane.
+Joint angles are 0 in the pictured pose. Hip: positive when the leg swings forward (the knee moves toward the front). Knee: positive when the knee bends further (the shin turns back toward the thigh); negative straightens the leg. Each joint has a position actuator (PD: kp, kd) that holds a target angle.
+
+Give these values as JSON, one number each (no ranges), the same for both legs:
+{"body_mass_kg": , "thigh_mass_kg": , "shin_mass_kg": (each, foot included), "hip_range_deg": [min, max], "knee_range_deg": [min, max], "hip_kp_Nm_per_rad": , "hip_kd_Nm_s_per_rad": , "knee_kp_Nm_per_rad": , "knee_kd_Nm_s_per_rad": , "rationale": "one or two sentences"}
+
+Requirements: the thigh, the shin, the other leg and the body must never pass through each other anywhere inside the joint ranges; the android must be able to crouch (swing the hips 17 degrees forward and bend the knees 30 degrees further than in the pictured pose) and to swing each leg 20 degrees forward and back to walk; standing still on both feet it should hold its pose without visibly sagging.
+
+Answer with the JSON object only, in a ```json block.
