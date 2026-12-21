@@ -1,8 +1,8 @@
-# Joint limits on two legged robots
+# Robot dog and humanoid joint limits
 
 [Overview](../README.md) · [Rover comparison](COMPARISON.md) · [Validation checks](FOLLOWUP.md) · [Scored table](robots/checks.csv) · [API provenance](robots/provenance.json)
 
-This document records two post-hoc joint-limit case studies—the 0.9 m robot dog and the 2.1 m Enforcer humanoid—together with an exploratory 24-prediction check using fresh text-only Claude 5.5 API calls. **This check is separate from the archived v1–v3b study (`study/`, tag `v0.1-frozen`) and is not pooled with the Rover matched-swap experiment.** In CSV and JSON files, `android` identifies the 2.1 m Enforcer humanoid.
+The dog test asks whether two feet can collide when each leg passes on its own. The humanoid test asks how far a knee can bend before the shin overlaps the thigh. Both are post-hoc pose studies. We also scored 24 text-only Claude 5.5 predictions. **This check is separate from the archived v1–v3b study (`study/`, tag `v0.1-frozen`) and is not pooled with the Rover matched-swap experiment.** In CSV and JSON files, `android` identifies the 2.1 m Enforcer humanoid.
 
 ---
 
@@ -52,7 +52,7 @@ All 24 parsed answers live in [docs/robots/predictions.json](robots/predictions.
 | Robot dog (`dog`) | Appearance (text only) | **0 / 6** | 0–46% | 0/3 · 0/3 | −80.7 mm paired foot gap (all 6 fail both clearance checks) |
 | Robot dog (`dog`) | Full brief (dims + targets)* | **2 / 6** | 4–78% | 0/3 · 2/3 | Passing Opus #1: +15.8 mm, #2: +34.6 mm; 4 fails at −80.7 mm |
 
-*\*Token-cap retry disclosure (30 total API calls).*
+\* The dog full-brief group required six retries, bringing the total to 30 calls.
 
 ### Token-cap retry accounting
 

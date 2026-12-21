@@ -260,7 +260,7 @@ const cases = {
     body:[
       'Can the front and rear feet collide even when each leg passes its own clearance test?',
       '<span>01 &nbsp; Robot dog <span class="tag">Fixed replay</span></span><span>0.9 m body · hip sweep</span>',
-      '<strong>Paired limits turn an 80.6 mm overlap into a 14.1 mm gap.</strong> Solid and dashed rings track the front and rear left feet at the closest sampled pose. Both setups still reach the required crouch and swing poses; this is a pose sweep, not a gait.',
+      '<strong>Checking both legs together turns an 80.6 mm overlap into a 14.1 mm sampled gap.</strong> Solid and dashed rings track the front and rear left feet at the closest sampled pose. Both setups reach the required crouch and swing poses. Walking remains untested.',
       '<span>02 &nbsp; Claude predictions</span><span>Passes / 6</span>',
       'Which hip limits avoid collisions?',
       '<p><strong>Geometry.</strong> A single-leg mesh sweep allowed hip angles from −48° to +37°. A paired search narrowed the hip range to −28° to +27° with knees unchanged at −10° to +77°.</p>'+common+
@@ -272,9 +272,9 @@ const cases = {
     peakTime:0.0, peakLabel:'Max flexion',
     alt:'The derived limit stops at 78.6 degrees of knee flexion (2.45 mm proxy overlap). The first appearance-only Sonnet answer bends to 130.0 degrees (100.75 mm overlap).',
     body:[
-      'How far can the knee flex within the collision-proxy clearance tolerance?',
+      'How far can the humanoid bend its knee before the shin overlaps the thigh by more than 4.2 mm?',
       '<span>01 &nbsp; Humanoid <span class="tag">Fixed replay</span></span><span>2.1 m tall · knee sweep</span>',
-      '<strong>78.6° stays within the 4.2 mm limit; 130.0° does not.</strong> At 17.2° of hip flexion, proxy overlap is 2.45 mm (derived) vs. 100.75 mm (Sonnet appearance #1; 145.57 mm worst case across its full angle box). Illustrative knee sweep, not a gait.',
+      '<strong>Watch the shin and thigh in the side view.</strong> With the hip fixed at 17.2°, the derived bend of 78.6° gives 2.45 mm of overlap. At 130° (first Sonnet appearance estimate), overlap reaches 100.75 mm. This sweep tests poses only.',
       '<span>02 &nbsp; Claude predictions</span><span>Passes / 6</span>',
       'Which knee limits pass both checks?',
       '<p><strong>Geometry.</strong> The 2D sagittal proxy expands hip range then knee range, leaving a 2° margin at extended knee limits. Angles are relative to the pictured stance.</p>'+common+
