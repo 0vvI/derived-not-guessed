@@ -1,5 +1,7 @@
 # Derived, not guessed: results (18 Dec 2026, draft 3)
 
+> **Historical results.** See the [later checks](FOLLOWUP.md) for the paired-leg counterexample, timestep sensitivity and biped comparison.
+
 Status: draft 3. The v2 part is a labelled deviation.
 
 Reviewed by a fresh-context Opus 5.5 agent (08:00–08:20 EST); its confirmed findings are folded in below. A second

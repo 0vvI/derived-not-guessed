@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Rerun the shipped scorers in a scratch copy and compare every verdict with the shipped score files.
 
-usage: python tools/rescore.py      (run with the aphys python; about a minute; uses process pools)
+usage: python tools/rescore.py      (about a minute with six workers)
 
-Copies study/ to scratch/rescore/study (that folder is deleted first) and runs, inside the copy:
+Copies study/ to a temporary directory without the expected outputs, then runs in the copy:
   DERIVED=derived_all_v2.json TAG=_v2 python score.py rover_truck stealth_fighter robot_dog
   python v3/score_v3b.py
 It then removes the empty v3/results/scores_v3.json that score_v3b.py leaves behind, and compares each reproduced
@@ -16,30 +16,31 @@ import os
 import shutil
 import subprocess
 import sys
+import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 STUDY = os.path.join(REPO, "study")
-SCRATCH = os.path.join(REPO, "scratch", "rescore")
-COPY = os.path.join(SCRATCH, "study")
 ROUNDS = [
     ("v2", "results/scores_v2_rover_truck_stealth_fighter_robot_dog.json"),
     ("v3b", "v3/results/scores_v3b.json"),
 ]
 
 
-def copy_study():
-    if os.path.isdir(COPY):
-        shutil.rmtree(COPY)
-    os.makedirs(SCRATCH, exist_ok=True)
-    shutil.copytree(STUDY, COPY, ignore=shutil.ignore_patterns("__pycache__", ".DS_Store"))
+def copy_study(dst):
+    excluded = [os.path.basename(rel) for _, rel in ROUNDS]
+    shutil.copytree(STUDY, dst, ignore=shutil.ignore_patterns("__pycache__", ".DS_Store", *excluded))
 
 
-def run(args, log, extra_env=None):
+def run(dst, args, extra_env=None):
     env = dict(os.environ)
+    for key in ("DERIVED", "TAG"):
+        env.pop(key, None)
     env.update(extra_env or {})
-    with open(log, "w") as f:
-        r = subprocess.run([sys.executable, *args], cwd=COPY, env=env, stdout=f, stderr=subprocess.STDOUT)
+    r = subprocess.run([sys.executable, *args], cwd=dst, env=env, text=True,
+                       stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    if r.returncode:
+        print(r.stdout, file=sys.stderr)
     return r.returncode
 
 
@@ -66,9 +67,9 @@ def fmt(x):
     return "0.0" if x == 0 else f"{x:.3e}"
 
 
-def compare(tag, rel):
+def compare(dst, tag, rel):
     shipped = json.load(open(os.path.join(STUDY, rel)))
-    new = json.load(open(os.path.join(COPY, rel)))
+    new = json.load(open(os.path.join(dst, rel)))
     s, n = shipped["results"], new["results"]
     labels = sorted(set(s) | set(n))
     bad, identical, max_abs = [], 0, 0.0
@@ -108,19 +109,19 @@ def compare(tag, rel):
     return not bad and params_ok and invalid_ok
 
 
-def main():
-    copy_study()
+def rescore(dst):
+    copy_study(dst)
     failed = False
-    rc = run(["score.py", "rover_truck", "stealth_fighter", "robot_dog"], os.path.join(SCRATCH, "score_v2.log"),
+    rc = run(dst, ["score.py", "rover_truck", "stealth_fighter", "robot_dog"],
              {"DERIVED": "derived_all_v2.json", "TAG": "_v2"})
     if rc != 0:
-        print(f"v2 scoring exited {rc}; see {os.path.join(SCRATCH, 'score_v2.log')}")
+        print(f"v2 scoring exited {rc}")
         failed = True
-    rc = run(["v3/score_v3b.py"], os.path.join(SCRATCH, "score_v3b.log"))
+    rc = run(dst, ["v3/score_v3b.py"])
     if rc != 0:
-        print(f"v3b scoring exited {rc}; see {os.path.join(SCRATCH, 'score_v3b.log')}")
+        print(f"v3b scoring exited {rc}")
         failed = True
-    side = os.path.join(COPY, "v3", "results", "scores_v3.json")
+    side = os.path.join(dst, "v3", "results", "scores_v3.json")
     if os.path.exists(side):
         if os.path.getsize(side) == 0:
             os.remove(side)
@@ -129,14 +130,15 @@ def main():
             print("non-empty v3/results/scores_v3.json in the copy: not a known side effect")
             failed = True
     for tag, rel in ROUNDS:
-        if not os.path.exists(os.path.join(COPY, rel)):
+        if not os.path.exists(os.path.join(dst, rel)):
             print(f"{tag}: reproduced file missing: {rel}")
             failed = True
             continue
-        if not compare(tag, rel):
+        if not compare(dst, tag, rel):
             failed = True
     return 1 if failed else 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    with tempfile.TemporaryDirectory(prefix="rescore-") as tmp:
+        sys.exit(rescore(os.path.join(tmp, "study")))
