@@ -2,7 +2,7 @@
 
 [Overview](../README.md)
 
-This page keeps every study in the project, including null results and corrections. It was the README until 21 December 2026. Counts such as 14/14 are repeated answers or load cases on a few designs. They are not independent machines, and they do not show a general advantage for either approach.
+This page keeps the earlier studies, including null results and corrections. The later [six-model quadruped audit](QUADRUPEDS.md) is separate. This page was the README until 21 December 2026. "Pre-registered" here means that the tests were fixed in a local file before the run. Nothing was filed with an outside registry. Counts such as 14/14 are repeated answers or load cases on a few designs. They are not independent machines, and they do not show a general advantage for either approach.
 
 **Physical parameters for generated 3D machines: when does deriving them from geometry and load constraints beat letting an AI model guess—and when does the simulator test itself hide the failure?**
 
@@ -34,7 +34,7 @@ Each study track uses its own protocol and denominator; counts are kept strictly
 
 <img src="../media/dog-clearance.gif" width="840" alt="Two views of the 0.9 m robot dog. The highlighted foot circles nearly coincide on the left and stay apart on the right.">
 
-Checking both legs together narrowed the hip range from −48°…+37° to −28°…+27°. The dog keeps the required crouch and swing while giving up 30° of hip motion. Even between half-degree samples, the same-side foot spheres stay **more than 8 mm apart** at full size via an arc-length bound (covering those spheres only). In the separate W1 voxel-mesh sweep (`116,964` poses/side), **2.7%** of poses inside the archived derived box collided (up to `30.5 mm` depth), dropping derived contact passes from `2/2` to `0/2` while informed answers stayed at `11/14`.
+Checking both legs together narrowed the hip range from −48°…+37° to −28°…+27°. The dog keeps the required crouch and swing while giving up 30° of hip motion. Even between half-degree samples, the same-side foot spheres stay **more than 8 mm apart** at full size via an arc-length bound, since tightened to [more than 13 mm](QUADRUPEDS.md#the-generated-dog-checked-again) (covering those spheres only). In the separate W1 voxel-mesh sweep (`116,964` poses/side), **2.7%** of poses inside the archived derived box collided (up to `30.5 mm` depth), dropping derived contact passes from `2/2` to `0/2` while informed answers stayed at `11/14`.
 
 [Dog clip](../media/dog-clearance.mp4) · [Paired-foot diagram](figures/foot_clearance.png) · [Single-leg contact map](figures/dog_contact.png) · [Paired mesh map](figures/dog_coupled_mesh.png) · [Correction & details](ROBOTS.md#1-robot-dog-09-m-erratum-and-paired-leg-clearance) · [How the bound works](FOLLOWUP.md#two-legs-moving-together)
 
@@ -122,7 +122,7 @@ Following `v0.1-frozen`, nine waves expanded testing to **articulated arms**, **
 1. **Better-informed predictions passed more often.** Across the rover (`3 → 14/14`), helicopter (`0 → 14/14`), humanoid (`0 → 6/6`), and 9 rigged bipeds (`W5/W6`: `76 → 118/118`), answers given measured geometry and task constraints passed far more often than answers given appearance or a nominal brief. These comparisons changed several things at once, so they do not isolate one cause. Matched-input derivation has not demonstrated a general advantage over equally informed predictors (`W7` unresolved at `p = 0.25`).
 2. **The geometry checks were incomplete.** Single-leg clearance missed an `80.6 mm` paired-leg dog collision; 2D contact checks produced a `−108°` knee hyperextension artifact without mechanical stops; static `D1` gains collapsed under trunk gravity stiffness; and capsule proxies gave biped legs `1.39–1.70×` the mass of a mesh-fill estimate.
 3. **The evaluator itself can manufacture verdicts.** Lift-release timing flipped `17/44` fighter outcomes (`27/44` passed before, `44/44` after), the coarse timestep pair left `18/20` helicopter settings inconclusive and passed none, while the finest passed `15/20`, rounding a crouch target in the brief (`38.1°` to `38°`) failed answers that copied it, and course shifts exposed poor rover transfer (`2/16`).
-4. **Scope & next steps.** These are exploratory simulation studies without physical hardware validation. See [`docs/EARLY_EXIT_PLAN.md`](EARLY_EXIT_PLAN.md) for the pre-registered multi-design roadmap (`E1`–`E4`) for a larger study.
+4. **Scope.** These are exploratory simulation studies without physical hardware validation.
 
 ---
 
@@ -136,7 +136,6 @@ Following `v0.1-frozen`, nine waves expanded testing to **articulated arms**, **
 | [`docs/STUDY_V4.md`](STUDY_V4.md) | Complete W1–W9 campaign: R1–R4 audit, W2A rover transfer, W2B fixtures, W2H blind helicopter, W2C/W3 pilots, W4–W9 |
 | [`docs/EXPERIMENTS.md`](EXPERIMENTS.md) | Original `v1`–`v3b` study record, archived replay layout, figures, clips and limits |
 | [`docs/RESULTS.md`](RESULTS.md) · [`PREREGISTRATION.md`](PREREGISTRATION.md) · [`DEVIATIONS.md`](DEVIATIONS.md) | Frozen protocol records, full `v1`–`v3b` tables, attribution swaps, and deviations (`D-1`–`D-13`, `V3-D1`) |
-| [`docs/EARLY_EXIT_PLAN.md`](EARLY_EXIT_PLAN.md) | Resource-tiered publication roadmap (`E0`–`E4`), starting-line audit, ripcords and red lines |
 
 ---
 

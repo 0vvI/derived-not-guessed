@@ -1,6 +1,6 @@
 # Multi-family follow-up campaign (W1–W9)
 
-[Overview](../README.md) · [Matched comparisons](COMPARISON.md) · [Validation checks](FOLLOWUP.md) · [Robot joint limits](ROBOTS.md) · [Original study](EXPERIMENTS.md) · [Early-exit roadmap](EARLY_EXIT_PLAN.md)
+[Overview](../README.md) · [Matched comparisons](COMPARISON.md) · [Validation checks](FOLLOWUP.md) · [Robot joint limits](ROBOTS.md) · [Original study](EXPERIMENTS.md)
 
 After freezing the initial four-machine archive (`study/`, tag `v0.1-frozen`), a nine-wave follow-up campaign (**W1–W9**) tested whether the original findings hold under stricter evaluators, altered operating courses, new mechanism families, and fresh rigged characters. Every wave kept its protocol hashes and development/test splits separate from `study/`. Compact CSV exports in `docs/` allow offline recounting of the helicopter blind test, rover transfer runs, three-family pilot, two-biped replication, and all W4–W9 rigged-humanoid comparisons without external assets or API calls.
 

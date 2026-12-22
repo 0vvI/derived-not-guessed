@@ -5,7 +5,7 @@ failure in robot simulation models, measures it, and checks repairs over whole r
 
 <img src="media/paired-legs.gif" width="840" alt="Spot simulation model in three panels. Front leg alone: pass, 9 mm gap. Rear leg alone: pass, 3 mm gap. Both together: fail, 89 mm overlap.">
 
-[**Watch the 78-second method video**](media/method.mp4) · [Results](docs/QUADRUPEDS.md) · [Protocol, committed before the run](https://github.com/0vvI/derived-not-guessed/blob/748b7e318426ddc2db9b70bf50107898bcae00bf/docs/QUADRUPED_PROTOCOL.md) · [Raw data](docs/quadrupeds.json) · [Checker](tools/quadruped_audit.py) · [Tests](tests/test_quadruped_audit.py)
+[**Watch the 78-second method video**](media/method.mp4) · [Results](docs/QUADRUPEDS.md) · [Protocol, committed before the run](https://github.com/0vvI/derived-not-guessed/blob/748b7e318426ddc2db9b70bf50107898bcae00bf/docs/QUADRUPED_PROTOCOL.md) · [Results file](docs/quadrupeds.json) · [Checker](tools/quadruped_audit.py) · [Tests](tests/test_quadruped_audit.py)
 
 ## The finding
 
@@ -41,7 +41,7 @@ poses are safe together because each one passed separately.
 
 On the generated dog, narrowing the hips from 85° to 55° keeps the required crouch and swing and leaves more than 13 mm
 between the same-side foot spheres at every pose in the range. On the public models, shrinking all four joints evenly
-keeps under 1% of the combinations. That suggests checking the legs together rather than relying on tighter fixed
+keeps under 1% of the original four-joint volume. That suggests checking the legs together rather than relying on tighter fixed
 limits, though a smarter choice of limits may lose less.
 
 ## Try it
@@ -69,7 +69,8 @@ computed from its geometry? The answers depended heavily on the test.
 
 - **The load model.** Changing when lift was released in a landing test raised aircraft passes from 27 to 44 out of 44,
   with no change to the settings.
-- **The timestep.** A coarse timestep passed 0 of 20 helicopter settings. The finest passed 15.
+- **The timestep.** The coarsest timestep passed 0 of 20 helicopter settings and left 18 undecided. The finest passed
+  15.
 - **The information given.** Guesses from appearance passed 3 of 14 rover tests. Guesses given the measurements and the
   requirements passed 14 of 14, the same as computed settings. On these tests we found no advantage for computing them.
 

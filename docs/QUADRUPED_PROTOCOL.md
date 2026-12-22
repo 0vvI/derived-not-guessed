@@ -4,7 +4,7 @@ Written 21 December 2026, before any clearance was computed on these robots. Ver
 version 2, revised after an outside review of version 1 (GPT-6.3 Astra) and still before any run. Until then we had read
 joint ranges, shape types and keyframes, and rendered the standing poses. Later changes are listed in the results.
 
-> This is the pre-run text. The results page lists [what changed afterwards](QUADRUPEDS.md#changes-after-the-protocol).
+> This is the pre-run text. The "outside review" below was by an AI model. The results page lists [what changed afterwards](QUADRUPEDS.md#changes-after-the-protocol).
 
 ## Question
 

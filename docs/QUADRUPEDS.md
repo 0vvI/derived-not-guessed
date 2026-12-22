@@ -76,13 +76,16 @@ earlier, simpler bound gave 8 mm. This covers the foot spheres only.
    deeply. After the first full run we added the depth from the Minkowski difference of the two shapes for that case.
    No other number changed.
 3. **A 200-pair timing run** came before the 20,000-pair run. Nothing was changed between them.
-4. **Code review after the results.** A second outside review (GPT-6.3 Astra) found defects in the checker. A verified
+4. **Code review after the results.** A second AI review (GPT-6.3 Astra) found defects in the checker. A verified
    end point could be rounded upwards, shapes with contact disabled were treated as still, the random check after repair
    skipped fixed parts, and a verified shrink factor of zero was dropped. All are fixed, and tests cover the first, second and
    fourth in the search. The rerun gave the same numbers. A third pass found that a box given in low precision could be
    wrongly verified. That is fixed and tested, and the audit never used such a box.
 5. **Skipped pairs.** The code skips any moving-to-fixed pair that touches while standing, not only pairs with the trunk
    as the protocol says. No model had such a pair.
+6. **Pair logging.** The protocol says the results file records every tested shape pair. It lists the front-to-rear pairs
+   and any skipped pairs. Pairs between a leg and fixed parts were tested but are not listed. `Pair.alone` rebuilds them
+   from the pinned models.
 
 ## Limits
 
