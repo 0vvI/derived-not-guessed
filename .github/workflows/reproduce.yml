@@ -32,3 +32,4 @@ jobs:
       - run: python tools/study_v4_recount.py
       - run: python tools/robot_checks.py
       - run: python tools/make_viewer.py
+      - run: python tools/quadruped_audit.py

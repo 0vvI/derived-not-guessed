@@ -2,6 +2,7 @@
 
     python tools/make_method_video.py --menagerie scratch/menagerie --out media/method.mp4
     python tools/make_method_video.py --menagerie scratch/menagerie --still 21.0 --out frame.png
+    python tools/make_method_video.py --menagerie scratch/menagerie --triptych --out triptych.mp4
 """
 import argparse
 from functools import lru_cache
@@ -78,6 +79,12 @@ class Stage:
         self.pair.pose(self.stand)
         hips = self.data.xanchor[[self.pair.joints[0], self.pair.joints[2]]]
         self.centre, self.length = hips.mean(0), np.linalg.norm(hips[0] - hips[1])
+
+    def see_through(self, alpha):
+        """Fade the rear leg so that a front foot inside it stays visible."""
+        for g in range(self.model.ngeom):
+            if self.pair._below(g, self.model.jnt_bodyid[self.pair.joints[2]]):
+                self.model.geom_rgba[g, 3] = alpha
 
     def contact(self, q):
         self.pair.pose(q)
@@ -186,10 +193,10 @@ class Film:
         gap = 1000 * s.pair.clearance(q, s.pair.alone[leg])
         im = s.shot(q, 1.0)
         d = ImageDraw.Draw(im)
-        caption(d, f"Check {leg + 1}: move the {name} leg alone", "Everything else stands still.")
+        caption(d, f"Check {leg + 1}: the {name} leg alone", "Everything else stands still.")
         d.ellipse((110, 236, 136, 262), fill=colour)
         text(d, (152, 249), f"{name} leg", 32, colour, anchor="lm")
-        text(d, (110, H - 210), f"closest gap  {gap:.0f} mm", 40)
+        text(d, (110, H - 210), f"gap at this pose  {gap:.0f} mm", 40)
         if t > 3.3:
             badge(d, 110, H - 140, "PASS", GOOD)
         return im
@@ -206,9 +213,11 @@ class Film:
         gap, _ = s.contact(q)
         _, where = s.contact(s.worst)
         k = ease((t - 4) / 2)
+        s.see_through(1 - 0.6 * k)
         im = s.shot(q, 1.0 + 1.1 * k, where, 0.75 * k)
+        s.see_through(1)
         d = ImageDraw.Draw(im)
-        caption(d, "Now move both, to the same two poses", "Each pose passed by itself.")
+        caption(d, "Now both legs, in the same two poses", "Each pose passed by itself.")
         if gap < 0:
             ring(d, *s.project(where), 60 + 45 * k, BAD)
             text(d, (110, H - 210), f"overlap  {-1000 * gap:.0f} mm", 40, BAD, True)
@@ -220,7 +229,7 @@ class Film:
         im = Image.new("RGB", (W, H), BG)
         d = ImageDraw.Draw(im)
         caption(d, "The same failure in all six models we tested",
-                "Share of random pose pairs that pass alone but collide together")
+                "Left side: of 20,000 pose pairs that pass alone, the share that collide together")
         for i, (tile, mark, row) in enumerate(zip(self.tiles, self.tile_marks, ROWS)):
             if t < 0.5 + 0.45 * i:
                 continue
@@ -229,7 +238,7 @@ class Film:
             ring(d, x + mark[0], y + mark[1] - 20, 30, BAD)
             text(d, (x + 50, y + 325), row["robot"], 28, DIM)
             text(d, (x + 50, y + 360), f"{100 * row['full_range']['share']:.1f}%", 40, bold=True)
-            text(d, (x + 185, y + 367), f"up to {row['full_range']['deepest_mm']:.0f} mm overlap", 30, BAD)
+            text(d, (x + 185, y + 367), f"deepest found {row['full_range']['deepest_mm']:.0f} mm", 30, BAD)
         return im
 
     def question(self, t, n):
@@ -271,8 +280,8 @@ class Film:
             x = x0 - 60 + 290 * i
             d.rectangle((x, 995, x + 26, 1021), fill=fill[key])
             text(d, (x + 38, 1008), name, 27, DIM, anchor="lm")
-        lines = (("1  Measure the gap at the box centre.", 0.4), ("2  Subtract the farthest that both legs", 1.6),
-                 ("    can move anywhere in the box.", 1.6), ("3  Still positive? The whole box is clear.", 2.9),
+        lines = (("1  Measure the gap at the box centre.", 0.4), ("2  Subtract the most that both legs", 1.6),
+                 ("    could close it inside the box.", 1.6), ("3  Still positive? The whole box is clear.", 2.9),
                  ("    If not, split it and repeat.", 4.0))
         for i, (line, start) in enumerate(lines):
             if t > start:
@@ -289,16 +298,17 @@ class Film:
         centre, half = box.mean(1), np.ptp(box, axis=1) / 2
         w = 2 * math.pi * t / 6
         q = centre + half * np.array([math.sin(w), math.cos(1.7 * w), -math.sin(1.3 * w), math.sin(2.1 * w)])
-        im = s.shot(q, 0.92, drop=0.42)
+        im = s.shot(q, 0.92, drop=0.48)
         d = ImageDraw.Draw(im)
-        caption(d, "Shrink the limits until every box is clear", "Safe, but expensive: fixed limits give up most of the motion.")
+        caption(d, "Shrink the limits until every box is clear", "Spot, left side, hips and knees shrunk together. This repair gives up most of the motion.")
         full = float(np.ptp(row["range_deg"][0]))
         bars = (("Original hip range", full, DIM, 0.6),
                 ("Verified, one leg at a time", row["shrink_all"]["alone"]["hip_span_deg"][0], REAR, 2.0),
-                ("Verified, both legs together", row["shrink_all"]["paired"]["hip_span_deg"][0], GOOD, 3.4))
+                ("Verified, both legs together", row["shrink_all"]["paired"]["hip_span_deg"][0], GOOD, 3.4),
+                ("Same, shrinking only the hips", row["shrink_hips"]["paired"]["hip_span_deg"][0], BAD, 5.6))
         for i, (name, value, colour, start) in enumerate(bars):
             if t > start:
-                y = 830 + 72 * i
+                y = 800 + 66 * i
                 text(d, (110, y), name, 34, anchor="lm")
                 d.rectangle((640, y - 16, 640 + 900 * value / full * ease((t - start) / 0.8), y + 16), fill=colour)
                 text(d, (660 + 900 * value / full, y), f"{value:.0f}°", 36, INK, True, "lm")
@@ -311,9 +321,51 @@ class Film:
         text(d, (110, 460), "Six public models, front and rear leg on one side, hips and knees moving.", 38, DIM)
         text(d, (110, 516), "Geometry only: no walking, no controllers, no hardware.", 38, DIM)
         text(d, (110, 640), "derived-not-guessed", 44, GOOD, True)
-        text(d, (110, 704), "python tools/quadruped_audit.py", 36)
+        text(d, (110, 704), "Code, protocol and results are in the repository.", 36)
         text(d, (110, H - 80), "Robot models: MuJoCo Menagerie (BSD-3-Clause, Apache-2.0)", 28, DIM)
         return im
+
+
+def write(path, frames, size):
+    writer = imageio_ffmpeg.write_frames(str(path), size, fps=FPS, codec="libx264", macro_block_size=4,
+                                         output_params=["-crf", "20", "-preset", "slow", "-movflags", "+faststart"])
+    writer.send(None)
+    for frame in frames:
+        writer.send(np.asarray(frame).tobytes())
+    writer.close()
+
+
+def triptych(root, t):
+    """Front alone, rear alone, both: the whole finding in one picture."""
+    global _panel
+    try:
+        s = _panel
+    except NameError:
+        s = _panel = Stage(root, HERO, 640, 480)
+    im = Image.new("RGB", (W, 700), BG)
+    d = ImageDraw.Draw(im)
+    k = ease((t - 0.4) / 2.2)
+    for i, (name, legs) in enumerate((("Front leg alone", (0,)), ("Rear leg alone", (1,)), ("Both together", (0, 1)))):
+        q = s.stand.copy()
+        for leg in legs:
+            q[2 * leg:2 * leg + 2] += k * (s.worst - s.stand)[2 * leg:2 * leg + 2]
+        both = i == 2
+        gap = 1000 * (s.contact(q)[0] if both else s.pair.clearance(q, s.pair.alone[legs[0]]))
+        if both:
+            s.see_through(1 - 0.55 * k)
+        im.paste(s.shot(q, 1.25), (640 * i, 95))
+        s.see_through(1)
+        text(d, (640 * i + 50, 40), name, 44, bold=True)
+        if both and gap < 0:
+            x, y = s.project(s.contact(q)[1])
+            ring(d, 640 * i + x, 95 + y, 42, BAD)
+        if k == 1:
+            badge(d, 640 * i + 50, 590, "FAIL" if gap < 0 else "PASS", BAD if gap < 0 else GOOD)
+        text(d, (640 * i + 240, 625), f"{abs(gap):.0f} mm {'overlap' if gap < 0 else 'gap'}", 38,
+             BAD if gap < 0 else INK, anchor="lm")
+        if i:
+            d.line((640 * i, 40, 640 * i, 660), fill=(45, 62, 77), width=2)
+    return im
 
 
 def main():
@@ -321,7 +373,10 @@ def main():
     parser.add_argument("--menagerie", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--still", type=float, nargs="+", help="save frames at these times instead, stacked")
+    parser.add_argument("--triptych", action="store_true", help="render the three-panel loop used in the README")
     args = parser.parse_args()
+    if args.triptych:
+        return write(args.out, (triptych(args.menagerie, i / FPS) for i in range(5 * FPS)), (W, 700))
     film = Film(args.menagerie)
     if args.still:
         frames = [film.frame(t).resize((W // 2, H // 2)) for t in args.still]
@@ -330,12 +385,7 @@ def main():
             sheet.paste(f, (W // 2 * (i % 2), H // 2 * (i // 2)))
         sheet.save(args.out)
         return
-    writer = imageio_ffmpeg.write_frames(str(args.out), (W, H), fps=FPS, codec="libx264", macro_block_size=8,
-                                         output_params=["-crf", "20", "-preset", "slow", "-movflags", "+faststart"])
-    writer.send(None)
-    for i in range(film.seconds * FPS):
-        writer.send(np.asarray(film.frame(i / FPS)).tobytes())
-    writer.close()
+    write(args.out, (film.frame(i / FPS) for i in range(film.seconds * FPS)), (W, H))
     print(f"{args.out}: {film.seconds} s")
 
 

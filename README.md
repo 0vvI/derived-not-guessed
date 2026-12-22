@@ -1,19 +1,19 @@
 # Derived, not guessed
 
-**Joint limits can pass a collision test and still let a robot's legs hit each other.** This project finds that failure
-in simulation models, measures it, and checks repairs over whole ranges of motion instead of sampled poses.
+**Two leg poses can each pass a collision test on their own and still collide when combined.** This project finds that
+failure in robot simulation models, measures it, and checks repairs over whole ranges of motion instead of sampled poses.
 
-<img src="media/paired-legs.gif" width="840" alt="Spot simulation model. The front and rear legs move to two poses that each pass alone. Together, the front foot ends up 89 mm inside the rear thigh.">
+<img src="media/paired-legs.gif" width="840" alt="Spot simulation model in three panels. Front leg alone: pass, 9 mm gap. Rear leg alone: pass, 3 mm gap. Both together: fail, 89 mm overlap.">
 
-[**Watch the 78-second method video**](media/method.mp4) · [Results](docs/QUADRUPEDS.md) · [Protocol, written before the run](docs/QUADRUPED_PROTOCOL.md)
+[**Watch the 78-second method video**](media/method.mp4) · [Results](docs/QUADRUPEDS.md) · [Protocol, committed before the run](https://github.com/0vvI/derived-not-guessed/blob/748b7e318426ddc2db9b70bf50107898bcae00bf/docs/QUADRUPED_PROTOCOL.md) · [Raw data](docs/quadrupeds.json) · [Checker](tools/quadruped_audit.py) · [Tests](tests/test_quadruped_audit.py)
 
 ## The finding
 
 We first saw this on a generated 3D robot dog: every leg passed its own check, yet two feet could overlap by 81 mm. To
 see whether that was a quirk of one mesh, we ran the same test on six public models of commercial and research robots.
-All six fail the same way.
+All six contain the same failure.
 
-| Public model (MuJoCo Menagerie) | Pose pairs that pass alone but collide together | Deepest overlap seen |
+| Public model (MuJoCo Menagerie) | Pairs that pass alone but collide together | Deepest overlap found |
 |---|---:|---:|
 | Unitree A1 | 3.5% | 35 mm |
 | Unitree Go1 | 3.8% | 43 mm |
@@ -22,24 +22,27 @@ All six fail the same way.
 | Google Barkour v0 | 2.0% | 38 mm |
 | Google Barkour vB | 3.5% | 36 mm |
 
-Each row uses 20,000 random pose pairs for the front and rear leg on the left side. A second method, which does not use
-MuJoCo's collision code, reproduced the deepest overlap for every model.
+Each row takes 20,000 random pairs of front and rear poses on the left side. Every pose had already passed alone. A
+collision means more than 1 mm of overlap. A separate calculation, without MuJoCo's collision code, gave the same depth
+at each model's deepest pose.
 
-These are not faults in the robots. Their controllers are expected to avoid such poses. The fault is in a test that
-moves one leg at a time and reports a pass.
+This is not a defect in the robots or their models, and we tested no controllers. The mistake is to conclude that two
+poses are safe together because each one passed separately.
 
 ## The method
 
 <img src="docs/figures/box_check.png" width="840" alt="A map of front and rear hip angles split into boxes. Large boxes are verified clear. Small boxes gather around the collision region.">
 
 1. **Find it.** Pick poses that pass alone, then test them together.
-2. **Check whole ranges.** Measure the gap at the centre of a box of poses and subtract the farthest both legs can move
-   inside that box. If the result is still positive, the whole box is clear. If not, split it and repeat.
+2. **Check whole ranges.** Measure each gap at the centre of a box of poses. Subtract the most that both legs could close it
+   inside that box. If every gap stays positive, the whole box is clear. If not, split it and repeat. The answer is
+   verified, a counterexample, or undecided.
 3. **Price the repair.** Shrink the joint limits until the whole range is verified, then report what was lost.
 
 On the generated dog, narrowing the hips from 85° to 55° keeps the required crouch and swing and leaves more than 13 mm
-between the feet at every pose in the range. On the public models the same idea is expensive: uniformly tightened limits
-keep under 1% of the four-joint volume. There, testing legs in pairs matters more than tighter fixed limits.
+between the same-side foot spheres at every pose in the range. On the public models, shrinking all four joints evenly
+keeps under 1% of the combinations. That suggests checking the legs together rather than relying on tighter fixed
+limits, though a smarter choice of limits may lose less.
 
 ## Try it
 
@@ -68,7 +71,7 @@ computed from its geometry? The answers depended heavily on the test.
   with no change to the settings.
 - **The timestep.** A coarse timestep passed 0 of 20 helicopter settings. The finest passed 15.
 - **The information given.** Guesses from appearance passed 3 of 14 rover tests. Guesses given the measurements and the
-  requirements passed 14 of 14, the same as computed settings. We found no general advantage for computing them.
+  requirements passed 14 of 14, the same as computed settings. On these tests we found no advantage for computing them.
 
 [Rover study](docs/COMPARISON.md) · [Full research record, including null results](docs/PROGRAM.md)
 

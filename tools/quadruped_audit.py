@@ -84,12 +84,13 @@ class Pair:
         self.data.qpos[:] = stand
         self.joints = [model.joint(j).id for j in (*front, *rear)]
         self.adr = model.jnt_qposadr[self.joints]
-        self.stand = np.array(stand)[self.adr]
+        self.stand = np.asarray(stand, dtype=float)[self.adr]
         self.range = model.jnt_range[self.joints].copy()
         mujoco.mj_kinematics(model, self.data)
         self.solid = [g for g in range(model.ngeom) if model.geom_contype[g] or model.geom_conaffinity[g]]
         hips, knees = self.joints[::2], self.joints[1::2]
-        self.legs = [[g for g in self.solid if self._below(g, model.jnt_bodyid[h])] for h in hips]
+        self.moving = [[g for g in range(model.ngeom) if self._below(g, model.jnt_bodyid[h])] for h in hips]
+        self.legs = [[g for g in leg if g in self.solid] for leg in self.moving]
         moving = set(self.legs[0]) | set(self.legs[1])
         fixed = [g for g in self.solid if g not in moving]
         excluded = {tuple(sorted((s >> 16, s & 0xFFFF))) for s in map(int, model.exclude_signature)}
@@ -97,7 +98,8 @@ class Pair:
         self.cross = self._pairs(self.legs[0], self.legs[1], excluded, keep_touching=True)
         # "Alone": one leg against the fixed shapes and the other leg at its standing pose.
         self.alone = [self._pairs(leg, fixed, excluded) + self.cross for leg in self.legs]
-        self.reach = {g: self._reach(g, h, k) for leg, h, k in zip(self.legs, hips, knees) for g in leg}
+        self.joint_of = {g: (h, k) for leg, h, k in zip(self.moving, hips, knees) for g in leg}
+        self.reach = {g: self._reach(g, *self.joint_of[g]) for leg in self.legs for g in leg}
 
     def _below(self, geom, body):
         b = self.model.geom_bodyid[geom]
@@ -163,15 +165,23 @@ class Pair:
         Returns (verdict, pose, cells used). The verdict is verified, counterexample or undecided.
         """
         pairs = self.cross if pairs is None else pairs
+        if not (np.all(np.isfinite(box)) and np.isfinite(margin)):
+            raise ValueError("Box and margin must be finite")
+        for g in {g for p in pairs for g in p if g in self.joint_of and g not in self.reach}:
+            self.reach[g] = self._reach(g, *self.joint_of[g])      # caller named a shape the contact filter leaves out
+        if any(sum(g in leg for g in p) > 1 for p in pairs for leg in self.moving):
+            raise ValueError("Pairs within one leg are not supported")
         still = (0.0, 0.0)
         # Upper bound on relative movement of each shape pair, per radian of each joint. Both legs count.
-        rate = np.array([[r for leg in self.legs for r in
+        rate = np.array([[r for leg in self.moving for r in
                           (self.reach[a] if a in leg else self.reach[b] if b in leg else still)] for a, b in pairs])
         serial = itertools.count()
 
         def look(centre, half):
             self.pose(centre)
             gaps = np.array([self.gap(a, b) for a, b in pairs]) - margin
+            if not np.all(np.isfinite(gaps)):
+                raise ValueError("The distance routine returned a non-finite value")
             return gaps.min(), (gaps - rate @ half - TOL).min()
 
         centre, half = box.mean(1), np.ptp(box, axis=1) / 2
@@ -180,7 +190,7 @@ class Pair:
             return "counterexample", centre, 1
         heap, used = [(bound, next(serial), centre, half)], 1
         while heap and heap[0][0] <= 0:
-            if used >= budget:
+            if used + 2 > budget:
                 return "undecided", None, used
             _, _, centre, half = heapq.heappop(heap)
             axis = int(np.argmax(rate.max(0) * half))
@@ -232,7 +242,7 @@ class Pair:
             if verdict == "undecided":
                 break
             low, high = (mid, high) if verdict == "verified" else (low, mid)
-        return [round(low, 5), round(high, 5)]
+        return [float(low), float(high)]
 
     def safe_alone(self, rng, count, s=1.0):
         """Uniform front and rear poses that each pass with the rest of the robot standing."""
@@ -286,12 +296,14 @@ def convex_overlap(pair, a, b, sides=64):
     apart = np.linalg.norm(u @ A - v @ B)
     if apart > 1e-6:
         return float(sum(radii) - apart)
+    outside = float(sum(radii) - apart)      # still valid if the cores only nearly touch
     try:
         A, B = (p[ConvexHull(p).vertices] if len(p) > 8 else p for p in (A, B))
         difference = ConvexHull((A[:, None] - B[None]).reshape(-1, 3))
-    except QhullError:       # flat difference, such as two crossing capsule axes: the radii alone are a lower bound
-        return float(sum(radii))
-    return float(sum(radii) + max(0.0, -difference.equations[:, 3].max()))
+    except QhullError:       # flat difference, such as two crossing capsule axes
+        return outside
+    inside = -difference.equations[:, 3].max()
+    return float(sum(radii) + inside) if inside > 0 else outside
 
 
 def load(root, robot):
@@ -343,16 +355,20 @@ def audit(job):
         for key, coupled in (("alone", False), ("paired", True)):
             low, high = pair.largest_scale(coupled, hips_only)
             out[key] = {"s": [low, high]}
-            if low:
+            if low is not None:
                 box = pair.box(low, hips_only)
                 out[key].update(
                     hip_span_deg=[round(float(np.degrees(np.ptp(box[i]))), 1) for i in (0, 2)],
-                    volume_share=round(low ** (2 if hips_only else 4), 4),
+                    volume_share=round(low ** (2 if hips_only else 4), 6),
                     fits_20deg_swing=bool(all(box[i, 0] <= pair.stand[i] - swing and pair.stand[i] + swing <= box[i, 1]
                                               for i in (0, 2))))
                 if coupled:
                     q = np.random.default_rng(1).uniform(*box.T, size=(count, 4))
-                    out[key]["overlaps_in_random_poses"] = int(sum(pair.clearance(x) <= 0 for x in q))
+                    every = [*pair.alone[0], *pair.alone[1]]      # fixed parts and the other leg
+                    hits = int(sum(pair.clearance(x, every) <= 0 for x in q))
+                    if hits:
+                        raise AssertionError(f"{robot.name}: a verified box contains an overlap")
+                    out[key]["overlaps_in_random_poses"] = hits
         row[name] = out
     return row
 
@@ -362,7 +378,7 @@ def report(rows):
     for r in rows:
         f = r["full_range"]
         s = [r["shrink_all"][k]["s"][0] for k in ("alone", "paired")]
-        print(f"{r['robot']:22s} {r['side']:5s}  {100 * f['share']:5.1f}% of pairs   {f['deepest_mm']:6.1f} mm   {s[0]} -> {s[1]}")
+        print(f"{r['robot']:22s} {r['side']:5s}  {100 * f['share']:5.1f}% of pairs   {f['deepest_mm']:6.1f} mm   {s[0]:.3f} -> {s[1]:.3f}")
 
 
 def main():

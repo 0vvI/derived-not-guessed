@@ -110,6 +110,45 @@ def test_our_dog_fails_before_the_repair_and_verifies_after():
             assert pair.certify(box, feet, margin)[0] == expected
 
 
+def test_shapes_with_contact_disabled_still_move():
+    pair = legs(0.30)
+    a, b = pair.cross[-1]
+    pair.model.geom_contype[[a, b]] = pair.model.geom_conaffinity[[a, b]] = 0
+    pair = Pair(pair.model, np.zeros(4), ("fh", "fk"), ("rh", "rk"))
+    assert pair.certify(pair.box(1.0), [(a, b)])[0] == "counterexample"
+
+
+def test_reported_endpoint_is_the_one_that_was_verified():
+    pair, passed = legs(0.30), []
+
+    def oracle(s, *_):
+        if s in (0.1, 0.2, 0.3, 0.4):
+            return "undecided", None, 1
+        if s <= 0.023438:
+            passed.append(s)
+            return "verified", None, 1
+        return "counterexample", None, 1
+
+    pair.verify_scale = oracle
+    assert pair.largest_scale(True)[0] in passed
+
+
+def test_zero_is_a_verified_endpoint():
+    low, high = legs(0.30).largest_scale(True, hips_only=True)      # knees alone leave 2.9 mm
+    assert low == 0.0 and 0 < high <= 0.01
+
+
+def test_integer_pose_budget_and_nan():
+    pair = Pair(legs(0.25).model, [0, 0, 0, 0], ("fh", "fk"), ("rh", "rk"))
+    assert pair.stand.dtype == float
+    pair = legs(0.91)
+    box = np.array([[-math.pi / 3, math.pi / 3], [0, 0]] * 2)
+    assert pair.certify(box, budget=2) == ("undecided", None, 1)
+    assert pair.certify(box, budget=3)[0] == "verified"
+    with pytest.raises(ValueError):
+        pair.certify(box, margin=math.nan)
+
+
 def test_wilson():
     assert wilson(0, 20)[0] == 0.0
     assert wilson(5, 10) == pytest.approx([0.2366, 0.7634], abs=1e-4)
