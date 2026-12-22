@@ -18,6 +18,7 @@ from pathlib import Path
 import mujoco
 import numpy as np
 from scipy.optimize import nnls
+from scipy.spatial import ConvexHull, QhullError
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "docs" / "quadrupeds.json"
@@ -216,7 +217,7 @@ class Pair:
         if verdict == "verified":
             return [1.0, 1.0]
         low, high = None, 1.0 if verdict == "counterexample" else None
-        for s in np.arange(0.9, -0.01, -0.1):      # coarse scan down to the first verified box
+        for s in np.round(np.arange(0.9, -0.01, -0.1), 1):      # coarse scan down to the first verified box
             verdict, _, _ = self.verify_scale(max(s, 0.0), coupled, hips_only)
             if verdict == "verified":
                 low = max(float(s), 0.0)
@@ -231,7 +232,7 @@ class Pair:
             if verdict == "undecided":
                 break
             low, high = (mid, high) if verdict == "verified" else (low, mid)
-        return [low, high]
+        return [round(low, 5), round(high, 5)]
 
     def safe_alone(self, rng, count, s=1.0):
         """Uniform front and rear poses that each pass with the rest of the robot standing."""
@@ -259,10 +260,10 @@ def wilson(k, n, z=1.959964):
 
 
 def convex_overlap(pair, a, b, sides=64):
-    """Overlap depth lower bound without MuJoCo's collision code. Positive means the shapes intersect.
+    """Overlap depth without MuJoCo's collision code. Positive means the shapes intersect.
 
     Shapes are hull(points) + ball(radius). If the hulls are d apart, the overlap is radius_a + radius_b - d.
-    If the hulls themselves intersect, any point in both gives d = 0.
+    If the hulls cross, the depth is the distance from the origin to the surface of their Minkowski difference.
     """
     m, d, sets, radii = pair.model, pair.data, [], []
     for g in (a, b):
@@ -282,7 +283,15 @@ def convex_overlap(pair, a, b, sides=64):
                    weight * np.r_[np.ones(len(A)), np.zeros(len(B))], weight * np.r_[np.zeros(len(A)), np.ones(len(B))]])
     x, _ = nnls(M, np.r_[0, 0, 0, weight, weight])
     u, v = x[:len(A)] / x[:len(A)].sum(), x[len(A):] / x[len(A):].sum()   # exact convex weights: a true upper bound on d
-    return float(sum(radii) - np.linalg.norm(u @ A - v @ B))
+    apart = np.linalg.norm(u @ A - v @ B)
+    if apart > 1e-6:
+        return float(sum(radii) - apart)
+    try:
+        A, B = (p[ConvexHull(p).vertices] if len(p) > 8 else p for p in (A, B))
+        difference = ConvexHull((A[:, None] - B[None]).reshape(-1, 3))
+    except QhullError:       # flat difference, such as two crossing capsule axes: the radii alone are a lower bound
+        return float(sum(radii))
+    return float(sum(radii) + max(0.0, -difference.equations[:, 3].max()))
 
 
 def load(root, robot):

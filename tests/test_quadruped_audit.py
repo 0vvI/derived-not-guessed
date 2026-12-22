@@ -92,6 +92,9 @@ def test_points_bound_flat_shapes(shape):
     mujoco.mj_kinematics(model, data)
     fake = type("P", (), dict(model=model, data=data))
     assert convex_overlap(fake, 0, 1) == pytest.approx(0.01, abs=1e-6)
+    model.geom_pos[1, 2] = 0.27                         # centre now inside: 30 mm to the top face plus the radius
+    mujoco.mj_kinematics(model, data)
+    assert convex_overlap(fake, 0, 1) == pytest.approx(0.08, abs=1e-6)
 
 
 def test_our_dog_fails_before_the_repair_and_verifies_after():

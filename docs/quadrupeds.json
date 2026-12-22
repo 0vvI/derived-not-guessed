@@ -1,0 +1,2774 @@
+[
+ {
+  "robot": "Unitree A1",
+  "model": "unitree_a1/a1.xml",
+  "side": "left",
+  "joints": [
+   "FL_thigh_joint",
+   "FL_calf_joint",
+   "RL_thigh_joint",
+   "RL_calf_joint"
+  ],
+  "stand_deg": [
+   51.57,
+   -103.13,
+   51.57,
+   -103.13
+  ],
+  "range_deg": [
+   [
+    -60.0,
+    240.0
+   ],
+   [
+    -154.5,
+    -52.5
+   ],
+   [
+    -60.0,
+    240.0
+   ],
+   [
+    -154.5,
+    -52.5
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "FL_thigh/23",
+    "RL_thigh/43"
+   ],
+   [
+    "FL_thigh/23",
+    "RL_thigh/44"
+   ],
+   [
+    "FL_thigh/23",
+    "RL_thigh/45"
+   ],
+   [
+    "FL_thigh/23",
+    "RL_calf/47"
+   ],
+   [
+    "FL_thigh/23",
+    "RL_calf/48"
+   ],
+   [
+    "FL_thigh/23",
+    "RL_calf/49"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_thigh/43"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_thigh/44"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_thigh/45"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_calf/47"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_calf/48"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_calf/49"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_thigh/43"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_thigh/44"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_thigh/45"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_calf/47"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_calf/48"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_calf/49"
+   ],
+   [
+    "FL_calf/27",
+    "RL_thigh/43"
+   ],
+   [
+    "FL_calf/27",
+    "RL_thigh/44"
+   ],
+   [
+    "FL_calf/27",
+    "RL_thigh/45"
+   ],
+   [
+    "FL_calf/27",
+    "RL_calf/47"
+   ],
+   [
+    "FL_calf/27",
+    "RL_calf/48"
+   ],
+   [
+    "FL_calf/27",
+    "RL_calf/49"
+   ],
+   [
+    "FL_calf/28",
+    "RL_thigh/43"
+   ],
+   [
+    "FL_calf/28",
+    "RL_thigh/44"
+   ],
+   [
+    "FL_calf/28",
+    "RL_thigh/45"
+   ],
+   [
+    "FL_calf/28",
+    "RL_calf/47"
+   ],
+   [
+    "FL_calf/28",
+    "RL_calf/48"
+   ],
+   [
+    "FL_calf/28",
+    "RL_calf/49"
+   ],
+   [
+    "FL_calf/29",
+    "RL_thigh/43"
+   ],
+   [
+    "FL_calf/29",
+    "RL_thigh/44"
+   ],
+   [
+    "FL_calf/29",
+    "RL_thigh/45"
+   ],
+   [
+    "FL_calf/29",
+    "RL_calf/47"
+   ],
+   [
+    "FL_calf/29",
+    "RL_calf/48"
+   ],
+   [
+    "FL_calf/29",
+    "RL_calf/49"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 691,
+   "share": 0.03455,
+   "wilson95": [
+    0.032106874294752334,
+    0.03717189207269509
+   ],
+   "touch_or_overlap": 702,
+   "deepest_mm": 34.94,
+   "pass_alone_share": [
+    0.9871,
+    0.9236
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 318,
+   "share": 0.0159,
+   "wilson95": [
+    0.014257030575847552,
+    0.01772889873660556
+   ],
+   "touch_or_overlap": 331,
+   "deepest_mm": 34.08,
+   "pass_alone_share": [
+    0.9989,
+    0.9853
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    1.66749117012208,
+    -1.0193122262706757,
+    -0.5648077199858416,
+    -2.254067344497542
+   ],
+   "shapes": [
+    "FL_thigh/25",
+    "RL_calf/49"
+   ],
+   "each_alone_mm": [
+    20.66,
+    16.36
+   ],
+   "independent_overlap_mm": 34.94
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.425,
+     0.43125
+    ],
+    "hip_span_deg": [
+     127.5,
+     127.5
+    ],
+    "volume_share": 0.0326,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.23125,
+     0.2375
+    ],
+    "hip_span_deg": [
+     69.4,
+     69.4
+    ],
+    "volume_share": 0.0029,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.2875,
+     0.29375
+    ],
+    "hip_span_deg": [
+     86.3,
+     86.3
+    ],
+    "volume_share": 0.0827,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.1125,
+     0.125
+    ],
+    "hip_span_deg": [
+     33.8,
+     33.8
+    ],
+    "volume_share": 0.0127,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Unitree Go1",
+  "model": "unitree_go1/go1.xml",
+  "side": "left",
+  "joints": [
+   "FL_thigh_joint",
+   "FL_calf_joint",
+   "RL_thigh_joint",
+   "RL_calf_joint"
+  ],
+  "stand_deg": [
+   51.57,
+   -103.13,
+   51.57,
+   -103.13
+  ],
+  "range_deg": [
+   [
+    -39.3,
+    257.89
+   ],
+   [
+    -161.46,
+    -50.88
+   ],
+   [
+    -39.3,
+    257.89
+   ],
+   [
+    -161.46,
+    -50.88
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "FL_thigh/24",
+    "RL_thigh/48"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_thigh/49"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_thigh/50"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_calf/52"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_calf/53"
+   ],
+   [
+    "FL_thigh/24",
+    "RL_calf/RL"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_thigh/48"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_thigh/49"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_thigh/50"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_calf/52"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_calf/53"
+   ],
+   [
+    "FL_thigh/25",
+    "RL_calf/RL"
+   ],
+   [
+    "FL_thigh/26",
+    "RL_thigh/48"
+   ],
+   [
+    "FL_thigh/26",
+    "RL_thigh/49"
+   ],
+   [
+    "FL_thigh/26",
+    "RL_thigh/50"
+   ],
+   [
+    "FL_thigh/26",
+    "RL_calf/52"
+   ],
+   [
+    "FL_thigh/26",
+    "RL_calf/53"
+   ],
+   [
+    "FL_thigh/26",
+    "RL_calf/RL"
+   ],
+   [
+    "FL_calf/28",
+    "RL_thigh/48"
+   ],
+   [
+    "FL_calf/28",
+    "RL_thigh/49"
+   ],
+   [
+    "FL_calf/28",
+    "RL_thigh/50"
+   ],
+   [
+    "FL_calf/28",
+    "RL_calf/52"
+   ],
+   [
+    "FL_calf/28",
+    "RL_calf/53"
+   ],
+   [
+    "FL_calf/28",
+    "RL_calf/RL"
+   ],
+   [
+    "FL_calf/29",
+    "RL_thigh/48"
+   ],
+   [
+    "FL_calf/29",
+    "RL_thigh/49"
+   ],
+   [
+    "FL_calf/29",
+    "RL_thigh/50"
+   ],
+   [
+    "FL_calf/29",
+    "RL_calf/52"
+   ],
+   [
+    "FL_calf/29",
+    "RL_calf/53"
+   ],
+   [
+    "FL_calf/29",
+    "RL_calf/RL"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_thigh/48"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_thigh/49"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_thigh/50"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_calf/52"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_calf/53"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_calf/RL"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 766,
+   "share": 0.0383,
+   "wilson95": [
+    0.0357276206914166,
+    0.041049705405587326
+   ],
+   "touch_or_overlap": 783,
+   "deepest_mm": 43.14,
+   "pass_alone_share": [
+    0.9823,
+    0.9423
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 198,
+   "share": 0.0099,
+   "wilson95": [
+    0.008618910154676366,
+    0.011369323590486348
+   ],
+   "touch_or_overlap": 209,
+   "deepest_mm": 43.72,
+   "pass_alone_share": [
+    0.9894,
+    1.0
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    1.1860184801786895,
+    -1.0639467916105467,
+    0.1925879043974678,
+    -1.3561163997440482
+   ],
+   "shapes": [
+    "FL_calf/FL",
+    "RL_calf/RL"
+   ],
+   "each_alone_mm": [
+    13.84,
+    54.34
+   ],
+   "independent_overlap_mm": 43.14
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.36875,
+     0.375
+    ],
+    "hip_span_deg": [
+     109.6,
+     109.6
+    ],
+    "volume_share": 0.0185,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.21875,
+     0.225
+    ],
+    "hip_span_deg": [
+     65.0,
+     65.0
+    ],
+    "volume_share": 0.0023,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.2625,
+     0.26875
+    ],
+    "hip_span_deg": [
+     78.0,
+     78.0
+    ],
+    "volume_share": 0.0689,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.1,
+     0.10625
+    ],
+    "hip_span_deg": [
+     29.7,
+     29.7
+    ],
+    "volume_share": 0.01,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Unitree Go2",
+  "model": "unitree_go2/go2.xml",
+  "side": "left",
+  "joints": [
+   "FL_thigh_joint",
+   "FL_calf_joint",
+   "RL_thigh_joint",
+   "RL_calf_joint"
+  ],
+  "stand_deg": [
+   51.57,
+   -103.13,
+   51.57,
+   -103.13
+  ],
+  "range_deg": [
+   [
+    -90.0,
+    200.0
+   ],
+   [
+    -156.0,
+    -48.0
+   ],
+   [
+    -30.0,
+    260.0
+   ],
+   [
+    -156.0,
+    -48.0
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "FL_thigh/13",
+    "RL_thigh/37"
+   ],
+   [
+    "FL_thigh/13",
+    "RL_calf/40"
+   ],
+   [
+    "FL_thigh/13",
+    "RL_calf/41"
+   ],
+   [
+    "FL_thigh/13",
+    "RL_calf/RL"
+   ],
+   [
+    "FL_calf/16",
+    "RL_thigh/37"
+   ],
+   [
+    "FL_calf/16",
+    "RL_calf/40"
+   ],
+   [
+    "FL_calf/16",
+    "RL_calf/41"
+   ],
+   [
+    "FL_calf/16",
+    "RL_calf/RL"
+   ],
+   [
+    "FL_calf/17",
+    "RL_thigh/37"
+   ],
+   [
+    "FL_calf/17",
+    "RL_calf/40"
+   ],
+   [
+    "FL_calf/17",
+    "RL_calf/41"
+   ],
+   [
+    "FL_calf/17",
+    "RL_calf/RL"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_thigh/37"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_calf/40"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_calf/41"
+   ],
+   [
+    "FL_calf/FL",
+    "RL_calf/RL"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 683,
+   "share": 0.03415,
+   "wilson95": [
+    0.03172111178201312,
+    0.03675780821428162
+   ],
+   "touch_or_overlap": 699,
+   "deepest_mm": 40.55,
+   "pass_alone_share": [
+    0.9802,
+    0.9648
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 104,
+   "share": 0.0052,
+   "wilson95": [
+    0.004293808401955961,
+    0.006296230482162605
+   ],
+   "touch_or_overlap": 108,
+   "deepest_mm": 39.0,
+   "pass_alone_share": [
+    0.9979,
+    1.0
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    2.263207826219044,
+    -1.6563148879177172,
+    0.11647517271247279,
+    -2.661480613661308
+   ],
+   "shapes": [
+    "FL_calf/FL",
+    "RL_calf/RL"
+   ],
+   "each_alone_mm": [
+    38.67,
+    23.47
+   ],
+   "independent_overlap_mm": 40.55
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.46875,
+     0.475
+    ],
+    "hip_span_deg": [
+     135.9,
+     135.9
+    ],
+    "volume_share": 0.0483,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.275,
+     0.28125
+    ],
+    "hip_span_deg": [
+     79.8,
+     79.8
+    ],
+    "volume_share": 0.0057,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.35,
+     0.35625
+    ],
+    "hip_span_deg": [
+     101.5,
+     101.5
+    ],
+    "volume_share": 0.1225,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.13125,
+     0.1375
+    ],
+    "hip_span_deg": [
+     38.1,
+     38.1
+    ],
+    "volume_share": 0.0172,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Boston Dynamics Spot",
+  "model": "boston_dynamics_spot/spot.xml",
+  "side": "left",
+  "joints": [
+   "fl_hy",
+   "fl_kn",
+   "hl_hy",
+   "hl_kn"
+  ],
+  "stand_deg": [
+   59.59,
+   -103.13,
+   59.59,
+   -103.13
+  ],
+  "range_deg": [
+   [
+    -51.5,
+    131.5
+   ],
+   [
+    -160.02,
+    -14.58
+   ],
+   [
+    -51.5,
+    131.5
+   ],
+   [
+    -160.02,
+    -14.16
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "fl_uleg/6",
+    "hl_uleg/20"
+   ],
+   [
+    "fl_uleg/6",
+    "hl_lleg/22"
+   ],
+   [
+    "fl_uleg/6",
+    "hl_lleg/HL"
+   ],
+   [
+    "fl_lleg/8",
+    "hl_uleg/20"
+   ],
+   [
+    "fl_lleg/8",
+    "hl_lleg/22"
+   ],
+   [
+    "fl_lleg/8",
+    "hl_lleg/HL"
+   ],
+   [
+    "fl_lleg/FL",
+    "hl_uleg/20"
+   ],
+   [
+    "fl_lleg/FL",
+    "hl_lleg/22"
+   ],
+   [
+    "fl_lleg/FL",
+    "hl_lleg/HL"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 1181,
+   "share": 0.05905,
+   "wilson95": [
+    0.055867066222366826,
+    0.06240229037818305
+   ],
+   "touch_or_overlap": 1205,
+   "deepest_mm": 89.15,
+   "pass_alone_share": [
+    0.9535,
+    0.8301
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 615,
+   "share": 0.03075,
+   "wilson95": [
+    0.028446027070015794,
+    0.03323419877148105
+   ],
+   "touch_or_overlap": 623,
+   "deepest_mm": 66.62,
+   "pass_alone_share": [
+    1.0,
+    0.9696
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    1.6253066216021734,
+    -0.4650769488528682,
+    0.2315494546700532,
+    -2.0661386153387644
+   ],
+   "shapes": [
+    "fl_lleg/FL",
+    "hl_uleg/20"
+   ],
+   "each_alone_mm": [
+    9.47,
+    3.12
+   ],
+   "independent_overlap_mm": 89.15
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.40625,
+     0.4125
+    ],
+    "hip_span_deg": [
+     74.3,
+     74.3
+    ],
+    "volume_share": 0.0272,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.28125,
+     0.2875
+    ],
+    "hip_span_deg": [
+     51.5,
+     51.5
+    ],
+    "volume_share": 0.0063,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.3875,
+     0.39375
+    ],
+    "hip_span_deg": [
+     70.9,
+     70.9
+    ],
+    "volume_share": 0.1502,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.0125,
+     0.01875
+    ],
+    "hip_span_deg": [
+     2.3,
+     2.3
+    ],
+    "volume_share": 0.0002,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Google Barkour v0",
+  "model": "google_barkour_v0/barkour_v0.xml",
+  "side": "left",
+  "joints": [
+   "hip_front_left",
+   "knee_front_left",
+   "hip_hind_left",
+   "knee_hind_left"
+  ],
+  "stand_deg": [
+   28.65,
+   57.3,
+   28.65,
+   57.3
+  ],
+  "range_deg": [
+   [
+    -70.0,
+    186.0
+   ],
+   [
+    0.0,
+    144.0
+   ],
+   [
+    -114.0,
+    141.0
+   ],
+   [
+    0.0,
+    144.0
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "upper_left_asm_1/12",
+    "upper_left_asm_2/24"
+   ],
+   [
+    "upper_left_asm_1/12",
+    "upper_left_asm_2/25"
+   ],
+   [
+    "upper_left_asm_1/12",
+    "upper_left_asm_2/26"
+   ],
+   [
+    "upper_left_asm_1/12",
+    "lower_leg_1to1_hind_left/27"
+   ],
+   [
+    "upper_left_asm_1/12",
+    "lower_leg_1to1_hind_left/28"
+   ],
+   [
+    "upper_left_asm_1/13",
+    "upper_left_asm_2/24"
+   ],
+   [
+    "upper_left_asm_1/13",
+    "upper_left_asm_2/25"
+   ],
+   [
+    "upper_left_asm_1/13",
+    "upper_left_asm_2/26"
+   ],
+   [
+    "upper_left_asm_1/13",
+    "lower_leg_1to1_hind_left/27"
+   ],
+   [
+    "upper_left_asm_1/13",
+    "lower_leg_1to1_hind_left/28"
+   ],
+   [
+    "upper_left_asm_1/14",
+    "upper_left_asm_2/24"
+   ],
+   [
+    "upper_left_asm_1/14",
+    "upper_left_asm_2/25"
+   ],
+   [
+    "upper_left_asm_1/14",
+    "upper_left_asm_2/26"
+   ],
+   [
+    "upper_left_asm_1/14",
+    "lower_leg_1to1_hind_left/27"
+   ],
+   [
+    "upper_left_asm_1/14",
+    "lower_leg_1to1_hind_left/28"
+   ],
+   [
+    "lower_leg_1to1_front_left/15",
+    "upper_left_asm_2/24"
+   ],
+   [
+    "lower_leg_1to1_front_left/15",
+    "upper_left_asm_2/25"
+   ],
+   [
+    "lower_leg_1to1_front_left/15",
+    "upper_left_asm_2/26"
+   ],
+   [
+    "lower_leg_1to1_front_left/15",
+    "lower_leg_1to1_hind_left/27"
+   ],
+   [
+    "lower_leg_1to1_front_left/15",
+    "lower_leg_1to1_hind_left/28"
+   ],
+   [
+    "lower_leg_1to1_front_left/16",
+    "upper_left_asm_2/24"
+   ],
+   [
+    "lower_leg_1to1_front_left/16",
+    "upper_left_asm_2/25"
+   ],
+   [
+    "lower_leg_1to1_front_left/16",
+    "upper_left_asm_2/26"
+   ],
+   [
+    "lower_leg_1to1_front_left/16",
+    "lower_leg_1to1_hind_left/27"
+   ],
+   [
+    "lower_leg_1to1_front_left/16",
+    "lower_leg_1to1_hind_left/28"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 393,
+   "share": 0.01965,
+   "wilson95": [
+    0.017816661967493534,
+    0.021667827074516074
+   ],
+   "touch_or_overlap": 413,
+   "deepest_mm": 38.16,
+   "pass_alone_share": [
+    0.9753,
+    0.8654
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 106,
+   "share": 0.0053,
+   "wilson95": [
+    0.0043843460612923695,
+    0.006405654415614371
+   ],
+   "touch_or_overlap": 111,
+   "deepest_mm": 27.54,
+   "pass_alone_share": [
+    1.0,
+    0.9951
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    0.37957071669538367,
+    2.43906462018778,
+    2.1099969844915107,
+    0.12551545993466012
+   ],
+   "shapes": [
+    "lower_leg_1to1_front_left/16",
+    "lower_leg_1to1_hind_left/28"
+   ],
+   "each_alone_mm": [
+    0.98,
+    0.98
+   ],
+   "independent_overlap_mm": 38.16
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.45625,
+     0.4625
+    ],
+    "hip_span_deg": [
+     116.8,
+     116.3
+    ],
+    "volume_share": 0.0433,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.3125,
+     0.31875
+    ],
+    "hip_span_deg": [
+     80.0,
+     79.7
+    ],
+    "volume_share": 0.0095,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.29375,
+     0.3
+    ],
+    "hip_span_deg": [
+     75.2,
+     74.9
+    ],
+    "volume_share": 0.0863,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.08125,
+     0.0875
+    ],
+    "hip_span_deg": [
+     20.8,
+     20.7
+    ],
+    "volume_share": 0.0066,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Google Barkour vB",
+  "model": "google_barkour_vb/barkour_vb.xml",
+  "side": "left",
+  "joints": [
+   "hip_front_left",
+   "knee_front_left",
+   "hip_hind_left",
+   "knee_hind_left"
+  ],
+  "stand_deg": [
+   28.65,
+   57.3,
+   28.65,
+   57.3
+  ],
+  "range_deg": [
+   [
+    -88.64,
+    173.55
+   ],
+   [
+    0.0,
+    140.0
+   ],
+   [
+    -88.64,
+    173.55
+   ],
+   [
+    0.0,
+    140.0
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "upper_leg_front_left/6",
+    "upper_leg_hind_left/11"
+   ],
+   [
+    "upper_leg_front_left/6",
+    "upper_leg_hind_left/12"
+   ],
+   [
+    "upper_leg_front_left/6",
+    "lower_leg_2/13"
+   ],
+   [
+    "upper_leg_front_left/6",
+    "lower_leg_2/14"
+   ],
+   [
+    "upper_leg_front_left/7",
+    "upper_leg_hind_left/11"
+   ],
+   [
+    "upper_leg_front_left/7",
+    "upper_leg_hind_left/12"
+   ],
+   [
+    "upper_leg_front_left/7",
+    "lower_leg_2/13"
+   ],
+   [
+    "upper_leg_front_left/7",
+    "lower_leg_2/14"
+   ],
+   [
+    "lower_leg_front_left/8",
+    "upper_leg_hind_left/11"
+   ],
+   [
+    "lower_leg_front_left/8",
+    "upper_leg_hind_left/12"
+   ],
+   [
+    "lower_leg_front_left/8",
+    "lower_leg_2/13"
+   ],
+   [
+    "lower_leg_front_left/8",
+    "lower_leg_2/14"
+   ],
+   [
+    "lower_leg_front_left/9",
+    "upper_leg_hind_left/11"
+   ],
+   [
+    "lower_leg_front_left/9",
+    "upper_leg_hind_left/12"
+   ],
+   [
+    "lower_leg_front_left/9",
+    "lower_leg_2/13"
+   ],
+   [
+    "lower_leg_front_left/9",
+    "lower_leg_2/14"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 709,
+   "share": 0.03545,
+   "wilson95": [
+    0.032975169675412364,
+    0.03810325102712864
+   ],
+   "touch_or_overlap": 728,
+   "deepest_mm": 36.38,
+   "pass_alone_share": [
+    0.9998,
+    0.9401
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 230,
+   "share": 0.0115,
+   "wilson95": [
+    0.010113330585970534,
+    0.01307428864380295
+   ],
+   "touch_or_overlap": 238,
+   "deepest_mm": 32.19,
+   "pass_alone_share": [
+    1.0,
+    0.9983
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    -0.18716674627183583,
+    2.2783639262346638,
+    2.835284560970668,
+    0.42835052179520605
+   ],
+   "shapes": [
+    "lower_leg_front_left/8",
+    "upper_leg_hind_left/12"
+   ],
+   "each_alone_mm": [
+    4.69,
+    6.76
+   ],
+   "independent_overlap_mm": 36.38
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.48125,
+     0.4875
+    ],
+    "hip_span_deg": [
+     126.2,
+     126.2
+    ],
+    "volume_share": 0.0536,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.3,
+     0.3125
+    ],
+    "hip_span_deg": [
+     78.7,
+     78.7
+    ],
+    "volume_share": 0.0081,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.31875,
+     0.325
+    ],
+    "hip_span_deg": [
+     83.6,
+     83.6
+    ],
+    "volume_share": 0.1016,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.0875,
+     0.09375
+    ],
+    "hip_span_deg": [
+     22.9,
+     22.9
+    ],
+    "volume_share": 0.0077,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Unitree A1",
+  "model": "unitree_a1/a1.xml",
+  "side": "right",
+  "joints": [
+   "FR_thigh_joint",
+   "FR_calf_joint",
+   "RR_thigh_joint",
+   "RR_calf_joint"
+  ],
+  "stand_deg": [
+   51.57,
+   -103.13,
+   51.57,
+   -103.13
+  ],
+  "range_deg": [
+   [
+    -60.0,
+    240.0
+   ],
+   [
+    -154.5,
+    -52.5
+   ],
+   [
+    -60.0,
+    240.0
+   ],
+   [
+    -154.5,
+    -52.5
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "FR_thigh/12",
+    "RR_thigh/33"
+   ],
+   [
+    "FR_thigh/12",
+    "RR_thigh/34"
+   ],
+   [
+    "FR_thigh/12",
+    "RR_thigh/35"
+   ],
+   [
+    "FR_thigh/12",
+    "RR_calf/37"
+   ],
+   [
+    "FR_thigh/12",
+    "RR_calf/38"
+   ],
+   [
+    "FR_thigh/12",
+    "RR_calf/39"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_thigh/33"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_thigh/34"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_thigh/35"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_calf/37"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_calf/38"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_calf/39"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_thigh/33"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_thigh/34"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_thigh/35"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_calf/37"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_calf/38"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_calf/39"
+   ],
+   [
+    "FR_calf/16",
+    "RR_thigh/33"
+   ],
+   [
+    "FR_calf/16",
+    "RR_thigh/34"
+   ],
+   [
+    "FR_calf/16",
+    "RR_thigh/35"
+   ],
+   [
+    "FR_calf/16",
+    "RR_calf/37"
+   ],
+   [
+    "FR_calf/16",
+    "RR_calf/38"
+   ],
+   [
+    "FR_calf/16",
+    "RR_calf/39"
+   ],
+   [
+    "FR_calf/17",
+    "RR_thigh/33"
+   ],
+   [
+    "FR_calf/17",
+    "RR_thigh/34"
+   ],
+   [
+    "FR_calf/17",
+    "RR_thigh/35"
+   ],
+   [
+    "FR_calf/17",
+    "RR_calf/37"
+   ],
+   [
+    "FR_calf/17",
+    "RR_calf/38"
+   ],
+   [
+    "FR_calf/17",
+    "RR_calf/39"
+   ],
+   [
+    "FR_calf/18",
+    "RR_thigh/33"
+   ],
+   [
+    "FR_calf/18",
+    "RR_thigh/34"
+   ],
+   [
+    "FR_calf/18",
+    "RR_thigh/35"
+   ],
+   [
+    "FR_calf/18",
+    "RR_calf/37"
+   ],
+   [
+    "FR_calf/18",
+    "RR_calf/38"
+   ],
+   [
+    "FR_calf/18",
+    "RR_calf/39"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 691,
+   "share": 0.03455,
+   "wilson95": [
+    0.032106874294752334,
+    0.03717189207269509
+   ],
+   "touch_or_overlap": 702,
+   "deepest_mm": 34.94,
+   "pass_alone_share": [
+    0.9871,
+    0.9236
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 318,
+   "share": 0.0159,
+   "wilson95": [
+    0.014257030575847552,
+    0.01772889873660556
+   ],
+   "touch_or_overlap": 331,
+   "deepest_mm": 34.08,
+   "pass_alone_share": [
+    0.9989,
+    0.9853
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    1.66749117012208,
+    -1.0193122262706757,
+    -0.5648077199858416,
+    -2.254067344497542
+   ],
+   "shapes": [
+    "FR_thigh/14",
+    "RR_calf/39"
+   ],
+   "each_alone_mm": [
+    20.66,
+    16.36
+   ],
+   "independent_overlap_mm": 34.94
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.425,
+     0.43125
+    ],
+    "hip_span_deg": [
+     127.5,
+     127.5
+    ],
+    "volume_share": 0.0326,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.23125,
+     0.2375
+    ],
+    "hip_span_deg": [
+     69.4,
+     69.4
+    ],
+    "volume_share": 0.0029,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.2875,
+     0.29375
+    ],
+    "hip_span_deg": [
+     86.3,
+     86.3
+    ],
+    "volume_share": 0.0827,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.1125,
+     0.125
+    ],
+    "hip_span_deg": [
+     33.8,
+     33.8
+    ],
+    "volume_share": 0.0127,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Unitree Go1",
+  "model": "unitree_go1/go1.xml",
+  "side": "right",
+  "joints": [
+   "FR_thigh_joint",
+   "FR_calf_joint",
+   "RR_thigh_joint",
+   "RR_calf_joint"
+  ],
+  "stand_deg": [
+   51.57,
+   -103.13,
+   51.57,
+   -103.13
+  ],
+  "range_deg": [
+   [
+    -39.3,
+    257.89
+   ],
+   [
+    -161.46,
+    -50.88
+   ],
+   [
+    -39.3,
+    257.89
+   ],
+   [
+    -161.46,
+    -50.88
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "FR_thigh/13",
+    "RR_thigh/36"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_thigh/37"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_thigh/38"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_calf/40"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_calf/41"
+   ],
+   [
+    "FR_thigh/13",
+    "RR_calf/RR"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_thigh/36"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_thigh/37"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_thigh/38"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_calf/40"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_calf/41"
+   ],
+   [
+    "FR_thigh/14",
+    "RR_calf/RR"
+   ],
+   [
+    "FR_thigh/15",
+    "RR_thigh/36"
+   ],
+   [
+    "FR_thigh/15",
+    "RR_thigh/37"
+   ],
+   [
+    "FR_thigh/15",
+    "RR_thigh/38"
+   ],
+   [
+    "FR_thigh/15",
+    "RR_calf/40"
+   ],
+   [
+    "FR_thigh/15",
+    "RR_calf/41"
+   ],
+   [
+    "FR_thigh/15",
+    "RR_calf/RR"
+   ],
+   [
+    "FR_calf/17",
+    "RR_thigh/36"
+   ],
+   [
+    "FR_calf/17",
+    "RR_thigh/37"
+   ],
+   [
+    "FR_calf/17",
+    "RR_thigh/38"
+   ],
+   [
+    "FR_calf/17",
+    "RR_calf/40"
+   ],
+   [
+    "FR_calf/17",
+    "RR_calf/41"
+   ],
+   [
+    "FR_calf/17",
+    "RR_calf/RR"
+   ],
+   [
+    "FR_calf/18",
+    "RR_thigh/36"
+   ],
+   [
+    "FR_calf/18",
+    "RR_thigh/37"
+   ],
+   [
+    "FR_calf/18",
+    "RR_thigh/38"
+   ],
+   [
+    "FR_calf/18",
+    "RR_calf/40"
+   ],
+   [
+    "FR_calf/18",
+    "RR_calf/41"
+   ],
+   [
+    "FR_calf/18",
+    "RR_calf/RR"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_thigh/36"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_thigh/37"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_thigh/38"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_calf/40"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_calf/41"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_calf/RR"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 766,
+   "share": 0.0383,
+   "wilson95": [
+    0.0357276206914166,
+    0.041049705405587326
+   ],
+   "touch_or_overlap": 783,
+   "deepest_mm": 43.14,
+   "pass_alone_share": [
+    0.9823,
+    0.9423
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 198,
+   "share": 0.0099,
+   "wilson95": [
+    0.008618910154676366,
+    0.011369323590486348
+   ],
+   "touch_or_overlap": 209,
+   "deepest_mm": 43.72,
+   "pass_alone_share": [
+    0.9894,
+    1.0
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    1.1860184801786895,
+    -1.0639467916105467,
+    0.1925879043974678,
+    -1.3561163997440482
+   ],
+   "shapes": [
+    "FR_calf/FR",
+    "RR_calf/RR"
+   ],
+   "each_alone_mm": [
+    13.84,
+    54.34
+   ],
+   "independent_overlap_mm": 43.14
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.36875,
+     0.375
+    ],
+    "hip_span_deg": [
+     109.6,
+     109.6
+    ],
+    "volume_share": 0.0185,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.21875,
+     0.225
+    ],
+    "hip_span_deg": [
+     65.0,
+     65.0
+    ],
+    "volume_share": 0.0023,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.2625,
+     0.26875
+    ],
+    "hip_span_deg": [
+     78.0,
+     78.0
+    ],
+    "volume_share": 0.0689,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.1,
+     0.10625
+    ],
+    "hip_span_deg": [
+     29.7,
+     29.7
+    ],
+    "volume_share": 0.01,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Unitree Go2",
+  "model": "unitree_go2/go2.xml",
+  "side": "right",
+  "joints": [
+   "FR_thigh_joint",
+   "FR_calf_joint",
+   "RR_thigh_joint",
+   "RR_calf_joint"
+  ],
+  "stand_deg": [
+   51.57,
+   -103.13,
+   51.57,
+   -103.13
+  ],
+  "range_deg": [
+   [
+    -90.0,
+    200.0
+   ],
+   [
+    -156.0,
+    -48.0
+   ],
+   [
+    -30.0,
+    260.0
+   ],
+   [
+    -156.0,
+    -48.0
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "FR_thigh/25",
+    "RR_thigh/49"
+   ],
+   [
+    "FR_thigh/25",
+    "RR_calf/52"
+   ],
+   [
+    "FR_thigh/25",
+    "RR_calf/53"
+   ],
+   [
+    "FR_thigh/25",
+    "RR_calf/RR"
+   ],
+   [
+    "FR_calf/28",
+    "RR_thigh/49"
+   ],
+   [
+    "FR_calf/28",
+    "RR_calf/52"
+   ],
+   [
+    "FR_calf/28",
+    "RR_calf/53"
+   ],
+   [
+    "FR_calf/28",
+    "RR_calf/RR"
+   ],
+   [
+    "FR_calf/29",
+    "RR_thigh/49"
+   ],
+   [
+    "FR_calf/29",
+    "RR_calf/52"
+   ],
+   [
+    "FR_calf/29",
+    "RR_calf/53"
+   ],
+   [
+    "FR_calf/29",
+    "RR_calf/RR"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_thigh/49"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_calf/52"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_calf/53"
+   ],
+   [
+    "FR_calf/FR",
+    "RR_calf/RR"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 665,
+   "share": 0.03325,
+   "wilson95": [
+    0.03085348618470732,
+    0.03582577947649386
+   ],
+   "touch_or_overlap": 681,
+   "deepest_mm": 39.19,
+   "pass_alone_share": [
+    0.9802,
+    0.9652
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 104,
+   "share": 0.0052,
+   "wilson95": [
+    0.004293808401955961,
+    0.006296230482162605
+   ],
+   "touch_or_overlap": 108,
+   "deepest_mm": 39.0,
+   "pass_alone_share": [
+    0.9979,
+    1.0
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    1.9444782056564336,
+    -1.285857186002319,
+    0.7113427127163727,
+    -2.6371862782312645
+   ],
+   "shapes": [
+    "FR_calf/FR",
+    "RR_calf/RR"
+   ],
+   "each_alone_mm": [
+    37.85,
+    27.78
+   ],
+   "independent_overlap_mm": 39.19
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.46875,
+     0.475
+    ],
+    "hip_span_deg": [
+     135.9,
+     135.9
+    ],
+    "volume_share": 0.0483,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.275,
+     0.28125
+    ],
+    "hip_span_deg": [
+     79.8,
+     79.8
+    ],
+    "volume_share": 0.0057,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.35,
+     0.35625
+    ],
+    "hip_span_deg": [
+     101.5,
+     101.5
+    ],
+    "volume_share": 0.1225,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.13125,
+     0.1375
+    ],
+    "hip_span_deg": [
+     38.1,
+     38.1
+    ],
+    "volume_share": 0.0172,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Boston Dynamics Spot",
+  "model": "boston_dynamics_spot/spot.xml",
+  "side": "right",
+  "joints": [
+   "fr_hy",
+   "fr_kn",
+   "hr_hy",
+   "hr_kn"
+  ],
+  "stand_deg": [
+   59.59,
+   -103.13,
+   59.59,
+   -103.13
+  ],
+  "range_deg": [
+   [
+    -51.5,
+    128.55
+   ],
+   [
+    -160.02,
+    -14.65
+   ],
+   [
+    -51.5,
+    131.5
+   ],
+   [
+    -160.02,
+    -14.23
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "fr_uleg/13",
+    "hr_uleg/27"
+   ],
+   [
+    "fr_uleg/13",
+    "hr_lleg/29"
+   ],
+   [
+    "fr_uleg/13",
+    "hr_lleg/HR"
+   ],
+   [
+    "fr_lleg/15",
+    "hr_uleg/27"
+   ],
+   [
+    "fr_lleg/15",
+    "hr_lleg/29"
+   ],
+   [
+    "fr_lleg/15",
+    "hr_lleg/HR"
+   ],
+   [
+    "fr_lleg/FR",
+    "hr_uleg/27"
+   ],
+   [
+    "fr_lleg/FR",
+    "hr_lleg/29"
+   ],
+   [
+    "fr_lleg/FR",
+    "hr_lleg/HR"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 1147,
+   "share": 0.05735,
+   "wilson95": [
+    0.05421182575917763,
+    0.060658183763973306
+   ],
+   "touch_or_overlap": 1163,
+   "deepest_mm": 91.64,
+   "pass_alone_share": [
+    0.956,
+    0.8299
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 583,
+   "share": 0.02915,
+   "wilson95": [
+    0.02690742862848926,
+    0.031573411728396804
+   ],
+   "touch_or_overlap": 595,
+   "deepest_mm": 68.61,
+   "pass_alone_share": [
+    1.0,
+    0.9697
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    1.764511069486982,
+    -0.7231457074979059,
+    0.11221974429521898,
+    -0.8788268696057644
+   ],
+   "shapes": [
+    "fr_lleg/FR",
+    "hr_uleg/27"
+   ],
+   "each_alone_mm": [
+    11.93,
+    164.27
+   ],
+   "independent_overlap_mm": 91.64
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.40625,
+     0.4125
+    ],
+    "hip_span_deg": [
+     73.1,
+     74.3
+    ],
+    "volume_share": 0.0272,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.2875,
+     0.29375
+    ],
+    "hip_span_deg": [
+     51.8,
+     52.6
+    ],
+    "volume_share": 0.0068,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.4,
+     0.40625
+    ],
+    "hip_span_deg": [
+     72.0,
+     73.2
+    ],
+    "volume_share": 0.16,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.0125,
+     0.01875
+    ],
+    "hip_span_deg": [
+     2.3,
+     2.3
+    ],
+    "volume_share": 0.0002,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Google Barkour v0",
+  "model": "google_barkour_v0/barkour_v0.xml",
+  "side": "right",
+  "joints": [
+   "hip_front_right",
+   "knee_front_right",
+   "hip_hind_right",
+   "knee_hind_right"
+  ],
+  "stand_deg": [
+   28.65,
+   57.3,
+   28.65,
+   57.3
+  ],
+  "range_deg": [
+   [
+    -70.0,
+    186.0
+   ],
+   [
+    0.0,
+    144.0
+   ],
+   [
+    -114.0,
+    141.0
+   ],
+   [
+    0.0,
+    144.0
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "upper_right_asm_1/6",
+    "upper_right_asm_2/18"
+   ],
+   [
+    "upper_right_asm_1/6",
+    "upper_right_asm_2/19"
+   ],
+   [
+    "upper_right_asm_1/6",
+    "upper_right_asm_2/20"
+   ],
+   [
+    "upper_right_asm_1/6",
+    "lower_leg_1to1_hind_right/21"
+   ],
+   [
+    "upper_right_asm_1/6",
+    "lower_leg_1to1_hind_right/22"
+   ],
+   [
+    "upper_right_asm_1/7",
+    "upper_right_asm_2/18"
+   ],
+   [
+    "upper_right_asm_1/7",
+    "upper_right_asm_2/19"
+   ],
+   [
+    "upper_right_asm_1/7",
+    "upper_right_asm_2/20"
+   ],
+   [
+    "upper_right_asm_1/7",
+    "lower_leg_1to1_hind_right/21"
+   ],
+   [
+    "upper_right_asm_1/7",
+    "lower_leg_1to1_hind_right/22"
+   ],
+   [
+    "upper_right_asm_1/8",
+    "upper_right_asm_2/18"
+   ],
+   [
+    "upper_right_asm_1/8",
+    "upper_right_asm_2/19"
+   ],
+   [
+    "upper_right_asm_1/8",
+    "upper_right_asm_2/20"
+   ],
+   [
+    "upper_right_asm_1/8",
+    "lower_leg_1to1_hind_right/21"
+   ],
+   [
+    "upper_right_asm_1/8",
+    "lower_leg_1to1_hind_right/22"
+   ],
+   [
+    "lower_leg_1to1_front_right/9",
+    "upper_right_asm_2/18"
+   ],
+   [
+    "lower_leg_1to1_front_right/9",
+    "upper_right_asm_2/19"
+   ],
+   [
+    "lower_leg_1to1_front_right/9",
+    "upper_right_asm_2/20"
+   ],
+   [
+    "lower_leg_1to1_front_right/9",
+    "lower_leg_1to1_hind_right/21"
+   ],
+   [
+    "lower_leg_1to1_front_right/9",
+    "lower_leg_1to1_hind_right/22"
+   ],
+   [
+    "lower_leg_1to1_front_right/10",
+    "upper_right_asm_2/18"
+   ],
+   [
+    "lower_leg_1to1_front_right/10",
+    "upper_right_asm_2/19"
+   ],
+   [
+    "lower_leg_1to1_front_right/10",
+    "upper_right_asm_2/20"
+   ],
+   [
+    "lower_leg_1to1_front_right/10",
+    "lower_leg_1to1_hind_right/21"
+   ],
+   [
+    "lower_leg_1to1_front_right/10",
+    "lower_leg_1to1_hind_right/22"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 393,
+   "share": 0.01965,
+   "wilson95": [
+    0.017816661967493534,
+    0.021667827074516074
+   ],
+   "touch_or_overlap": 413,
+   "deepest_mm": 38.16,
+   "pass_alone_share": [
+    0.9753,
+    0.8654
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 106,
+   "share": 0.0053,
+   "wilson95": [
+    0.0043843460612923695,
+    0.006405654415614371
+   ],
+   "touch_or_overlap": 111,
+   "deepest_mm": 27.53,
+   "pass_alone_share": [
+    1.0,
+    0.9951
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    0.37957071669538367,
+    2.43906462018778,
+    2.1099969844915107,
+    0.12551545993466012
+   ],
+   "shapes": [
+    "lower_leg_1to1_front_right/9",
+    "lower_leg_1to1_hind_right/21"
+   ],
+   "each_alone_mm": [
+    0.97,
+    0.98
+   ],
+   "independent_overlap_mm": 38.16
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.45625,
+     0.4625
+    ],
+    "hip_span_deg": [
+     116.8,
+     116.3
+    ],
+    "volume_share": 0.0433,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.3125,
+     0.31875
+    ],
+    "hip_span_deg": [
+     80.0,
+     79.7
+    ],
+    "volume_share": 0.0095,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.29375,
+     0.3
+    ],
+    "hip_span_deg": [
+     75.2,
+     74.9
+    ],
+    "volume_share": 0.0863,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.08125,
+     0.0875
+    ],
+    "hip_span_deg": [
+     20.8,
+     20.7
+    ],
+    "volume_share": 0.0066,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ },
+ {
+  "robot": "Google Barkour vB",
+  "model": "google_barkour_vb/barkour_vb.xml",
+  "side": "right",
+  "joints": [
+   "hip_front_right",
+   "knee_front_right",
+   "hip_hind_right",
+   "knee_hind_right"
+  ],
+  "stand_deg": [
+   28.65,
+   57.3,
+   28.65,
+   57.3
+  ],
+  "range_deg": [
+   [
+    -88.64,
+    173.55
+   ],
+   [
+    0.0,
+    140.0
+   ],
+   [
+    -88.64,
+    173.55
+   ],
+   [
+    0.0,
+    140.0
+   ]
+  ],
+  "cross_pairs": [
+   [
+    "upper_leg_front_right/16",
+    "upper_leg_hind_right/21"
+   ],
+   [
+    "upper_leg_front_right/16",
+    "upper_leg_hind_right/22"
+   ],
+   [
+    "upper_leg_front_right/16",
+    "lower_leg_4/23"
+   ],
+   [
+    "upper_leg_front_right/16",
+    "lower_leg_4/24"
+   ],
+   [
+    "upper_leg_front_right/17",
+    "upper_leg_hind_right/21"
+   ],
+   [
+    "upper_leg_front_right/17",
+    "upper_leg_hind_right/22"
+   ],
+   [
+    "upper_leg_front_right/17",
+    "lower_leg_4/23"
+   ],
+   [
+    "upper_leg_front_right/17",
+    "lower_leg_4/24"
+   ],
+   [
+    "lower_leg_3/18",
+    "upper_leg_hind_right/21"
+   ],
+   [
+    "lower_leg_3/18",
+    "upper_leg_hind_right/22"
+   ],
+   [
+    "lower_leg_3/18",
+    "lower_leg_4/23"
+   ],
+   [
+    "lower_leg_3/18",
+    "lower_leg_4/24"
+   ],
+   [
+    "lower_leg_3/19",
+    "upper_leg_hind_right/21"
+   ],
+   [
+    "lower_leg_3/19",
+    "upper_leg_hind_right/22"
+   ],
+   [
+    "lower_leg_3/19",
+    "lower_leg_4/23"
+   ],
+   [
+    "lower_leg_3/19",
+    "lower_leg_4/24"
+   ]
+  ],
+  "skipped_touching_at_stand": [],
+  "full_range": {
+   "pairs": 20000,
+   "collide": 706,
+   "share": 0.0353,
+   "wilson95": [
+    0.03283042257443404,
+    0.03794805573892468
+   ],
+   "touch_or_overlap": 719,
+   "deepest_mm": 36.38,
+   "pass_alone_share": [
+    0.9998,
+    0.9398
+   ]
+  },
+  "half_range": {
+   "pairs": 20000,
+   "collide": 230,
+   "share": 0.0115,
+   "wilson95": [
+    0.010113330585970534,
+    0.01307428864380295
+   ],
+   "touch_or_overlap": 239,
+   "deepest_mm": 32.49,
+   "pass_alone_share": [
+    1.0,
+    0.9983
+   ]
+  },
+  "worst": {
+   "pose_rad": [
+    -0.10509055458592254,
+    2.403183101908554,
+    2.8694396937518385,
+    1.0550320375219613
+   ],
+   "shapes": [
+    "lower_leg_3/18",
+    "upper_leg_hind_right/22"
+   ],
+   "each_alone_mm": [
+    3.12,
+    2.97
+   ],
+   "independent_overlap_mm": 36.38
+  },
+  "shrink_all": {
+   "alone": {
+    "s": [
+     0.48125,
+     0.4875
+    ],
+    "hip_span_deg": [
+     126.2,
+     126.2
+    ],
+    "volume_share": 0.0536,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.3,
+     0.30625
+    ],
+    "hip_span_deg": [
+     78.7,
+     78.7
+    ],
+    "volume_share": 0.0081,
+    "fits_20deg_swing": true,
+    "overlaps_in_random_poses": 0
+   }
+  },
+  "shrink_hips": {
+   "alone": {
+    "s": [
+     0.31875,
+     0.325
+    ],
+    "hip_span_deg": [
+     83.6,
+     83.6
+    ],
+    "volume_share": 0.1016,
+    "fits_20deg_swing": true
+   },
+   "paired": {
+    "s": [
+     0.0875,
+     0.09375
+    ],
+    "hip_span_deg": [
+     22.9,
+     22.9
+    ],
+    "volume_share": 0.0077,
+    "fits_20deg_swing": false,
+    "overlaps_in_random_poses": 0
+   }
+  }
+ }
+]
