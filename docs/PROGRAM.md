@@ -158,4 +158,4 @@ python -m pytest -q                  # fast test suite (set RUN_SLOW=1 for full 
 
 For full simulation replays of the frozen `v2` (`132`) and `v3b` (`46`) archives plus the 4-resolution helicopter refinement (`86` configs), see [EXPERIMENTS.md#reproduce](EXPERIMENTS.md#reproduce).
 
-Designed by 0vvI with Claude Code, Codex and Antigravity. [MIT code](../LICENSE) · [CC BY 4.0 text, figures and media](../LICENSE-docs)
+[MIT code](../LICENSE) · [CC BY 4.0 text, figures and media](../LICENSE-docs)

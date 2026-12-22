@@ -164,3 +164,16 @@ uses the rules as written.
 - **`study/FROZEN_v3b_score.sha256` lists a bare file name.** Check it from `study/v3/`.
 - The checker's corrections to RESULTS.md are applied (H3 "not supported", the 10/14 sensitivity attributed to the
   larger reading on each gear, the derived arm "inconclusive", and two caveats).
+
+## Publication copy, 22 December 2026
+
+This public repository is a cleaned copy of a private one. Before publication, the git history was rewritten to do three
+things:
+- remove the local folder path from 30 archived prompt files, so each picture path now starts at the project folder;
+- drop one internal planning note;
+- add credit lines to five commits made with Antigravity or Codex.
+
+Commit dates and titles are unchanged, but commit IDs are new. The 30 prompts no longer match their original frozen
+hashes. `tools/check_hashes.py` reports them as "local folder path removed" and checks them against new hashes. All
+other archived files are byte-identical. Commit dates come from the author's machine and are not independent proof of
+timing.

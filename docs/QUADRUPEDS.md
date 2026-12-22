@@ -1,6 +1,6 @@
 # One leg at a time is not enough: six public quadruped models
 
-[Overview](../README.md) · [Protocol](QUADRUPED_PROTOCOL.md) ([as committed before the run](https://github.com/0vvI/derived-not-guessed/blob/748b7e318426ddc2db9b70bf50107898bcae00bf/docs/QUADRUPED_PROTOCOL.md)) · [Stored results](quadrupeds.json) · [Code](../tools/quadruped_audit.py) · [Tests](../tests/test_quadruped_audit.py) · [Video](../media/method.mp4)
+[Overview](../README.md) · [Protocol](QUADRUPED_PROTOCOL.md) ([as committed before the run](https://github.com/0vvI/derived-not-guessed/blob/e2965236e0fdce9713cb781987889a8317d15a84/docs/QUADRUPED_PROTOCOL.md)) · [Stored results](quadrupeds.json) · [Code](../tools/quadruped_audit.py) · [Tests](../tests/test_quadruped_audit.py) · [Video](../media/method.mp4)
 
 ![Six models, each at its deepest sampled overlap on the left side](figures/six_robots.png)
 

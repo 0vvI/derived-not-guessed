@@ -1,6 +1,6 @@
 # Protocol: does checking one leg at a time miss collisions in public quadruped models?
 
-Written 21 December 2026, before any clearance was computed on these robots. Version 1 is commit `95e4bce`. This is
+Written 21 December 2026, before any clearance was computed on these robots. Version 1 is commit `7be166d`. This is
 version 2, revised after an outside review of version 1 (GPT-6.3 Astra) and still before any run. Until then we had read
 joint ranges, shape types and keyframes, and rendered the standing poses. Later changes are listed in the results.
 

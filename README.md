@@ -5,7 +5,7 @@ failure in robot simulation models, measures it, and checks repairs over whole r
 
 <img src="media/paired-legs.gif" width="840" alt="Spot simulation model in three panels. Front leg alone: pass, 9 mm gap. Rear leg alone: pass, 3 mm gap. Both together: fail, 89 mm overlap.">
 
-[**Watch the 78-second method video**](media/method.mp4) · [Results](docs/QUADRUPEDS.md) · [Protocol, committed before the run](https://github.com/0vvI/derived-not-guessed/blob/748b7e318426ddc2db9b70bf50107898bcae00bf/docs/QUADRUPED_PROTOCOL.md) · [Results file](docs/quadrupeds.json) · [Checker](tools/quadruped_audit.py) · [Tests](tests/test_quadruped_audit.py)
+[**Watch the 78-second method video**](media/method.mp4) · [Results](docs/QUADRUPEDS.md) · [Protocol, committed before the run](https://github.com/0vvI/derived-not-guessed/blob/e2965236e0fdce9713cb781987889a8317d15a84/docs/QUADRUPED_PROTOCOL.md) · [Results file](docs/quadrupeds.json) · [Checker](tools/quadruped_audit.py) · [Tests](tests/test_quadruped_audit.py)
 
 ## The finding
 
@@ -92,6 +92,14 @@ the sideways hip joints fixed. The percentages depend on uniform sampling and ar
 six models come from three makers. "Verified" relies on MuJoCo's distance routine and is not a formal proof. The box
 check builds on known motion-bound methods; the contribution is the audit, not a new algorithm.
 
-Designed and directed by the repository owner, written with AI coding agents. Code is [MIT](LICENSE); text, figures and
+## Credits
+
+- **Claude Code** wrote the original study, the six-model audit and the method video.
+- **Codex** wrote the paired-leg check on the generated dog, the rover replay, the timestep study and the viewer.
+- **Antigravity** (`agy`) worked with Codex on the dog and humanoid checks and built the W1–W9 research archive.
+
+GPT-6.3 Astra reviewed the six-model audit and this page.
+
+Code is [MIT](LICENSE); text, figures and
 media are [CC BY 4.0](LICENSE-docs). Robot models in the video and figures belong to their makers and come from
 [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) (BSD-3-Clause and Apache-2.0).
