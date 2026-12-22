@@ -1,50 +1,89 @@
-# Protocol: does a one-leg-at-a-time check miss collisions on real quadrupeds?
+# Protocol: does checking one leg at a time miss collisions in public quadruped models?
 
-Written 21 December 2026, before any clearance was computed on these robots. Only the joint ranges, collision-shape
-types and keyframe names had been read. Changes after this commit are listed at the end of the results page.
+Written 21 December 2026, before any clearance was computed on these robots. Version 1 is commit `95e4bce`. This is
+version 2, revised after an outside review of version 1 (GPT-6.3 Astra) and still before any run. Until then we had read
+joint ranges, shape types and keyframes, and rendered the standing poses. Later changes are listed in the results.
 
 ## Question
 
 On our generated robot dog, each leg passed a collision check by itself, yet the front and rear feet on one side could
-occupy the same place. Was that a quirk of one generated mesh? We ask the same question of quadruped models that other
-people built from real robots.
+occupy the same place. Was that a quirk of one generated mesh? We ask the same of simulation models that other people
+built from commercial and research quadrupeds. That separate checks do not cover joint motion is well known. What we
+measure is how often it matters in public models, and what a verified repair costs in range.
 
-## Robots
+## Models
 
-All quadrupeds in MuJoCo Menagerie at commit `c78175e2`. A robot enters the main count if its model gives finite hip and
-knee ranges narrower than one full turn. The others are listed as "no usable range" and are not scored.
-Expected: A1, Go1, Go2, Spot, Barkour v0, Barkour vB in; ANYmal B and C out. One model file per robot (Spot without arm).
+Every quadruped in MuJoCo Menagerie at commit `c78175e250ba36b0c131b8886bdce64eb77bb22a` whose hip-pitch and knee limits
+are enabled and narrower than one full turn: **A1, Go1, Go2, Spot (no arm), Barkour v0 and Barkour vB**. ANYmal B (no
+limits) and ANYmal C (±9.4 rad) have no usable range. The six models come from three makers, so they are not six
+independent designs. Files, joint names and the numeric standing pose are fixed in `tools/quadruped_audit.py`, and the
+results file records every tested shape pair. A model with equality constraints is dropped.
 
 ## Setup
 
-- Moving joints: hip pitch and knee of the front and rear legs on one side (4 joints). The abduction joints and the
-  other side stay at the standing pose. The base is fixed. No dynamics, no floor.
-- Standing pose: the model's own keyframe. If it has none, the keyframe in its companion MJX or scene file.
-- Shapes: the model's own collision shapes, measured with `mj_geomDistance`. MuJoCo uses convex hulls for meshes.
-- Shape pairs ignored: same body, parent and child bodies, pairs excluded by the model, and pairs already touching in
-  the standing pose. Ignored touching pairs are reported.
+- **Moving:** hip pitch and knee of the front and rear legs on one side. The left side is primary and the right side is
+  a replication. Abduction, the other side and the base stay at the standing pose. There are no dynamics and no floor.
+- **Shapes:** the model's own collision shapes (convex hulls for meshes), measured with `mj_geomDistance`. That call
+  applies no contact filter, so ours is explicit: we skip pairs on the same body, parent-child pairs, pairs the model
+  excludes, and pairs whose contact masks disable them.
+- **Pairs touching at the standing pose:** a leg-to-trunk pair that touches while standing is skipped and listed. A
+  front-to-rear pair is never skipped for that reason.
 
 ## Measures
 
-1. **Passes alone.** A front (or rear) leg pose passes if that leg clears the trunk and all other legs at standing pose.
-2. **Fails together (primary).** Draw front and rear poses independently and uniformly from the poses that pass alone.
-   Report the share of 20,000 pairs in which the two legs overlap, with a 95% Wilson interval, and the deepest overlap.
-   Seed 0. The share depends on uniform sampling and is not a rate for any gait.
-3. **Prediction.** The failure appears (share above 0) on at least 4 of the 6 robots. Fewer than 2 would mean our dog was
-   a quirk.
-4. **Repair with a certificate.** Shrink both legs' hip and knee ranges towards the standing pose by one factor
-   s in [0, 1]. For a given s, branch and bound over the 4-joint box returns one of three answers:
-   - *certified*: in every cell, the centre distance exceeds the farthest any leg point can move within the cell;
-   - *counterexample*: a pose with overlap;
-   - *undecided*: the cell budget ran out.
-   Report the largest certified s found by bisection to 0.01, and the smallest s with a counterexample.
-   The movement bound for a cell with half-widths a (hip) and b (knee) is `rho_hip * a + rho_knee * b` per leg, where
-   rho is the largest distance from that joint's axis to any point of the leg shapes it moves, over the knee range.
+1. **Alone.** A front pose passes if that leg clears the fixed shapes and the rear leg at its standing pose. The rear leg
+   is tested the same way.
+2. **Together (primary).** Draw a front pose uniformly from its joint box, and redraw until it passes alone. Do the same
+   for the rear. Repeat for 20,000 pairs, seed 0. Report the share whose front-to-rear overlap exceeds **1 mm**, with a
+   95% Wilson interval, and the deepest *observed* overlap. The interval covers sampling error only. The share depends on
+   uniform sampling and is not a rate for any gait. Secondary: the same with the box halved towards the standing pose.
+3. **Independent check.** The deepest pose for each model and side is recomputed without MuJoCo's collision code, by
+   solving for the distance between the two convex shapes. Curved cylinder walls are replaced by an inscribed prism, so a
+   confirmed overlap is a real one.
+4. **Prediction.** At least 4 of the 6 models have a confirmed overlap on the left side. Zero hits in 20,000 pairs would
+   not prove that no collision exists.
+5. **Range cost.** Shrink the hip and knee ranges of both legs towards the standing pose by one factor s. Find the
+   largest s for which the whole box is verified:
+   - `s_alone`: each leg clear on its own;
+   - `s_paired`: also clear front-to-rear for every combination of the four joints.
 
-## What this can and cannot show
+   The difference is the cost of coupling. Repeat with only the hips shrunk and the knees left at full range. Also report
+   hip range in degrees, the retained share of the four-joint volume (s^4), and whether a ±20° hip swing at the standing
+   knee angle still fits.
 
-It can show whether checking legs one at a time is enough on models of real robots, and how much range a uniform repair
-costs. It says nothing about the robots' own controllers, which are expected to avoid such poses, and it is not a defect
-in the Menagerie models: a joint range is not a promise that all combinations are collision-free. Certificates cover the
-two legs on one side with abduction fixed, in the model's collision shapes, up to the numerical accuracy of the distance
-routine.
+## Verifying a whole box
+
+For a cell with centre q and half-widths h (radians), a shape pair is clear everywhere in the cell if
+
+    gap(q) > sum over the moving joints of rate_j * h_j + 0.1 mm
+
+where the sum covers **both** legs, and rate_j is an upper bound on the distance from joint j's axis to any point of the
+shape. The gap is the signed surface distance. Every pair is tested with its own bound. Cells that fail are split along
+the joint that contributes most. Each box gets one of three answers:
+
+- **verified**: all cells are clear;
+- **counterexample**: some pose touches or overlaps;
+- **undecided**: 300,000 cells were not enough.
+
+Only "verified" raises the lower end of the search over s, and only a counterexample lowers the upper end. We stop at a
+bracket of 0.01, or report the wider bracket. "Verified" is conditional on MuJoCo's distance routine. It is not a proof
+in exact arithmetic.
+
+## Controls
+
+- Planar legs with a closed-form answer, on both sides of the contact angle.
+- Random moves that test the movement bound.
+- Our own dog, foot spheres only: the original limits must give a counterexample and the repaired limits must verify.
+- After repair, 20,000 random poses from the verified box must show no overlap.
+
+## Related work
+
+Configuration space (Lozano-Pérez 1983). Self-collision checking for humanoids (Kuffner et al. 2002). MoveIt's sampled
+self-collision matrix. Motion bounds for exact collision checking of paths (Schwarzer, Saha and Latombe). Certified
+collision-free regions in configuration space (C-IRIS, Amice et al.). Our box check is a simple relative of the last two.
+We claim no new algorithm.
+
+## Limits
+
+This says nothing about the robots' own controllers, which are expected to avoid such poses. It is not a defect in the
+Menagerie models: a joint range is not a promise that every combination is free of collisions.
