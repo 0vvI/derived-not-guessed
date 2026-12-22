@@ -5,7 +5,7 @@ import mujoco
 import numpy as np
 import pytest
 
-from tools.quadruped_audit import Pair, convex_overlap, wilson
+from tools.quadruped_audit import Pair, convex_overlap, points, wilson
 
 LEG = """<body name="{n}t" pos="{x} 0 1"><joint name="{n}h" axis="0 1 0" range="-60 60"/>
 <geom type="capsule" fromto="0 0 0 0 0 -.2" size=".01"/>
@@ -80,6 +80,18 @@ def test_independent_overlap_agrees_with_mujoco():
                 assert convex_overlap(pair, a, b) == pytest.approx(-gap, abs=1e-5)
                 seen += gap < 0
     assert seen > 5
+
+
+@pytest.mark.parametrize("shape", ['type="box" size=".1 .2 .3"', 'type="cylinder" size=".1 .3"'])
+def test_points_bound_flat_shapes(shape):
+    xml = f'<mujoco><worldbody><geom {shape}/><geom type="sphere" size=".05" pos="0 0 .34"/></worldbody></mujoco>'
+    model = mujoco.MjModel.from_xml_string(xml)
+    p, r = points(model, 0)
+    assert r == 0 and p[:, 2].max() == pytest.approx(0.3) and np.linalg.norm(p[:, :2], axis=1).min() >= 0.1
+    data = mujoco.MjData(model)
+    mujoco.mj_kinematics(model, data)
+    fake = type("P", (), dict(model=model, data=data))
+    assert convex_overlap(fake, 0, 1) == pytest.approx(0.01, abs=1e-6)
 
 
 def test_our_dog_fails_before_the_repair_and_verifies_after():

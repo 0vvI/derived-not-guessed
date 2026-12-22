@@ -58,8 +58,8 @@ ROBOTS = (
 
 def points(model, g):
     """Points and a radius whose swept hull contains the geom, in the geom frame."""
-    kind, size = model.geom_type[g], model.geom_size[g]
     T = mujoco.mjtGeom
+    kind, size = T(int(model.geom_type[g])), model.geom_size[g]
     if kind == T.mjGEOM_MESH:
         k = model.geom_dataid[g]
         a = model.mesh_vertadr[k]
