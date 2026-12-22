@@ -26,7 +26,8 @@ predicted at least four of six.
 
 - Each share is out of 20,000 pairs in which both poses had passed alone, with a gap above zero. A collision means more
   than 1 mm of overlap. The interval covers sampling error only.
-- The independent check uses the same shapes and pose as MuJoCo but a different calculation.
+- The independent check uses the same pose and shape data as MuJoCo but a different calculation. Cylinders
+  become 64-sided prisms that fit inside them.
 - "Half range" halves every joint range towards the standing pose. The failure is rarer there but does not go away.
 - The right side is close to a mirror image and uses the same random seed. It is a consistency check, not a replication.
 - No tested pair touched at the standing pose, so none was skipped for that reason.
@@ -56,7 +57,8 @@ We shrink the hip and knee ranges towards the standing pose until the whole box 
 - Shrinking evenly around the standing pose is therefore an expensive repair. We have not looked for the best fixed
   limits, and we have not measured how much useful motion a check on the pair of legs would recover.
 - The last column shrinks only the hips and keeps the full knee range. It leaves 2–38° of hip motion. The knees alone nearly use up the clearance on Spot.
-- After the repair, 20,000 random poses from each verified box showed no contact, front to rear or with fixed parts.
+- After the repair, we drew 20,000 random poses from each box verified for both legs together. None of the tested pairs
+  touched, front to rear or against fixed parts.
 
 "Verified" is conditional on MuJoCo's distance routine, with 0.1 mm of slack. The [protocol](QUADRUPED_PROTOCOL.md)
 gives the bound. Brackets on the shrink factor are in the [stored results](quadrupeds.json).
@@ -76,8 +78,9 @@ earlier, simpler bound gave 8 mm. This covers the foot spheres only.
 3. **A 200-pair timing run** came before the 20,000-pair run. Nothing was changed between them.
 4. **Code review after the results.** A second outside review (GPT-6.3 Astra) found defects in the checker. A verified
    end point could be rounded upwards, shapes with contact disabled were treated as still, the random check after repair
-   skipped fixed parts, and a verified shrink factor of zero was dropped. All are fixed, each with a test. The rerun gave
-   the same numbers.
+   skipped fixed parts, and a verified shrink factor of zero was dropped. All are fixed, and tests cover the first, second and
+   fourth in the search. The rerun gave the same numbers. A third pass found that a box given in low precision could be
+   wrongly verified. That is fixed and tested, and the audit never used such a box.
 5. **Skipped pairs.** The code skips any moving-to-fixed pair that touches while standing, not only pairs with the trunk
    as the protocol says. No model had such a pair.
 

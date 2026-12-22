@@ -23,10 +23,10 @@ All six contain the same failure.
 | Google Barkour vB | 3.5% | 36 mm |
 
 Each row takes 20,000 random pairs of front and rear poses on the left side. Every pose had already passed alone. A
-collision means more than 1 mm of overlap. A separate calculation, without MuJoCo's collision code, gave the same depth
-at each model's deepest pose.
+collision means more than 1 mm of overlap. A separate calculation, without MuJoCo's collision code, gave the same depth,
+to 0.1 mm, at each model's deepest sampled pose.
 
-This is not a defect in the robots or their models, and we tested no controllers. The mistake is to conclude that two
+This alone does not show a defect in the robots or their models, and we tested no controllers. The mistake is to conclude that two
 poses are safe together because each one passed separately.
 
 ## The method

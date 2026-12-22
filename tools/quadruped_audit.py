@@ -165,6 +165,7 @@ class Pair:
         Returns (verdict, pose, cells used). The verdict is verified, counterexample or undecided.
         """
         pairs = self.cross if pairs is None else pairs
+        box = np.asarray(box, dtype=float)
         if not (np.all(np.isfinite(box)) and np.isfinite(margin)):
             raise ValueError("Box and margin must be finite")
         for g in {g for p in pairs for g in p if g in self.joint_of and g not in self.reach}:
@@ -378,7 +379,7 @@ def report(rows):
     for r in rows:
         f = r["full_range"]
         s = [r["shrink_all"][k]["s"][0] for k in ("alone", "paired")]
-        print(f"{r['robot']:22s} {r['side']:5s}  {100 * f['share']:5.1f}% of pairs   {f['deepest_mm']:6.1f} mm   {s[0]:.3f} -> {s[1]:.3f}")
+        print(f"{r['robot']:22s} {r['side']:5s}  {100 * f['share']:5.1f}% of pairs   {f['deepest_mm']:6.1f} mm   {math.floor(1000 * s[0]) / 1000:.3f} -> {math.floor(1000 * s[1]) / 1000:.3f}")
 
 
 def main():

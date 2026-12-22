@@ -149,6 +149,12 @@ def test_integer_pose_budget_and_nan():
         pair.certify(box, margin=math.nan)
 
 
+def test_low_precision_box_is_not_wrongly_verified():
+    t = 0.50048828125
+    box = np.array([[-t, -.5], [0, 0], [.5, t], [0, 0]], dtype=np.float16)
+    assert legs(0.42386).certify(box)[0] == "counterexample"
+
+
 def test_wilson():
     assert wilson(0, 20)[0] == 0.0
     assert wilson(5, 10) == pytest.approx([0.2366, 0.7634], abs=1e-4)
