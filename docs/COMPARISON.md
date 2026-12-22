@@ -1,6 +1,6 @@
 # Where does derivation help?
 
-[Project overview](../README.md) · [Rover data](rover_swaps.csv) · [Joint data](joint_results.csv) · [Robot joint limits](ROBOTS.md) · [Validation checks](FOLLOWUP.md)
+[Project overview](../README.md) · [W1–W9 campaign](STUDY_V4.md) · [Rover data](rover_swaps.csv) · [Joint data](joint_results.csv) · [Robot joint limits](ROBOTS.md) · [Validation checks](FOLLOWUP.md)
 
 > **Note:** The later dog and humanoid joint-limit comparisons and fresh 24-prediction Claude 5.5 text-only check use a different kinematic design and are documented separately in [ROBOTS.md](ROBOTS.md) (not pooled with the Rover matched-swap study below).
 

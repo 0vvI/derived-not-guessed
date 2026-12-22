@@ -1,6 +1,6 @@
 # Experiment record
 
-[Overview](../README.md) · [Matched comparisons](COMPARISON.md) · [Validation](FOLLOWUP.md) · [Replay instructions](#reproduce)
+[Overview](../README.md) · [W1–W9 campaign](STUDY_V4.md) · [Matched comparisons](COMPARISON.md) · [Validation](FOLLOWUP.md) · [Replay instructions](#reproduce)
 
 These exploratory studies use one mesh per machine. We revised the tests after seeing results, including the v2 rover course and v3b aircraft drop. The sections below keep the versions separate. The original demo shows the earlier single-leg check. The [paired-leg test](FOLLOWUP.md#two-legs-moving-together) found a collision it missed.
 

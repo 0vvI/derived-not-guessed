@@ -1,6 +1,6 @@
 # When a passing simulation hides a failure
 
-[Overview](../README.md) · [Robot joint limits](ROBOTS.md) · [Original results](RESULTS.md) · [Protocol history](PREREGISTRATION.md)
+[Overview](../README.md) · [W1–W9 campaign](STUDY_V4.md) · [Robot joint limits](ROBOTS.md) · [Original results](RESULTS.md) · [Protocol history](PREREGISTRATION.md)
 
 The [original study](../study) asks whether a fixed rule can choose useful physical parameters for generated machines. Its most useful result is a way to test the evaluator itself. Change which parts may move, the resolution of the solver, or the information available to the comparison method. Each change affects what we can conclude.
 
