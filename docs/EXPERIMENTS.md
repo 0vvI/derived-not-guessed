@@ -64,7 +64,7 @@ These exploratory studies use one mesh per machine. We revised the tests after s
 
 In v2, 12 of 14 guessed fighter answers failed, all of them in the drop test. Lift equal to weight was held for
 1.5 τ, so after the first bounce the airframe floated up and fell back hard when the lift was ramped off. The v3b
-test cuts lift when the airframe root first stops descending after tyre contact. Under it **all 44 fighter answers pass**, guessed ones included.
+test cuts lift when the airframe root first stops descending after tyre contact. Under it **all 44 fighter answers pass**, up from 27 under v2.
 
 ![Strut travel of one fighter answer under the two lift models.](figures/lift_artefact.png)
 
@@ -126,7 +126,7 @@ The v2 and v3b scores below remain reproducible. The follow-up narrows their int
 
 | Check | Result |
 |---|---|
-| Two legs move together | The dog’s derived limits allow **80.6 mm of overlap** between two foot spheres. A narrower range preserves the required poses and gives over **8 mm** of clearance for those spheres at full size. |
+| Two legs move together | The dog’s derived limits allow **80.6 mm of overlap** between two foot spheres. A narrower range preserves the required poses and gives over **13 mm** (first bound: 8 mm) of clearance for those spheres at full size. |
 | Refine the timestep | In the helicopter grid, **0, 13, then 15 of 20** settings pass at each size as the timestep pair gets finer. The original exclusion depended on resolution. |
 | Supply measured inputs | On nine biped designs, the simulator-tuned rule wins two shove comparisons and ties seven against a model given measurements and requirements. It loses three static comparisons and ties six. A general advantage remains unresolved. |
 
