@@ -56,7 +56,7 @@ These exploratory studies use one mesh per machine. We revised the tests after s
 | **v1** | prespecified | **The frozen tests as written could not answer the question:** on each machine, every parameter set failed one test, the derived one included. Under the ¾ dog crouch the code actually ran (D-7) the dog separated: derived 2/2, predictions 10/28. Totals: derived 2/6, predictions 10/84. |
 | **v2** | repaired after the v1 results were seen (post-hoc) | Derived **6/6**, guessed (W) **5/42**. Exploratory, on the v1 answers: plain 18/42, informed 37/42 plus 1 inconclusive. |
 | **v3** | blind, frozen before measurement | Halted before any prediction. Under the frozen drop test the derived arm was inconclusive in all 4 cells (it never settled within 3 τ at either time step), and almost no setting of a parameter grid could pass it. |
-| **v3b** | one change to the drop test; post-hoc with respect to the v3 derived results, blind to every prediction | **Bomber:** W 1/14, plain 13/14 (+1 inconclusive), informed 10/14 (+4 inconclusive), derived 2/2. The helicopter passed 0 of 20 settings in the existence gate and was dropped. The bomber's centre of mass was moved forward (V3-D1, below). |
+| **v3b** | one change to the drop test; post-hoc with respect to the v3 derived results, blind to every prediction | **Bomber:** W 1/14, plain 13/14 (+1 inconclusive), informed 10/14 (+4 inconclusive), derived 2/2. The helicopter passed 0 of 20 settings at each size in the existence gate and was dropped. The bomber's centre of mass was moved forward (V3-D1, below). |
 
 ### 1. A failure that came from the test
 
@@ -184,7 +184,7 @@ python tools/rover_swaps.py --rerun # replay the exploratory rover substitutions
 
 ```
 study/              the code and data as run, minus a local path in 30 prompts (layout kept so paths resolve)
-  prereg*.json      pre-registrations; FROZEN*.sha256 = their hashes
+  prereg*.json      local protocol records; FROZEN*.sha256 = original hash manifests
   predict/          prompts (cells/, cells_w/) and raw answers (raw/)
   results/          scores, tables, attribution and mass checks
   v3/               the blind test: aircraft proxy, v3b drop test, prompts, answers, scores

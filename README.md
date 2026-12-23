@@ -62,15 +62,15 @@ python tools/quadruped_audit.py --menagerie scratch/menagerie
 
 ## Other ways a test misled us
 
-<img src="media/rover-comparison.gif" width="640" alt="Two suspension setups of a 7 m rover crossing bars. The lower one passes its travel limit.">
+<img src="media/rover-comparison.gif" width="640" alt="Two suspension setups of a 7 m rover crossing bars. The lower one exceeds its travel limit.">
 
 The dog came out of a wider question: can an AI model guess the physical settings of a 3D machine, or should they be
 computed from its geometry? The answers depended heavily on the test.
 
-- **The load model.** Changing when lift was released in a landing test raised aircraft passes from 27 to 44 out of 44,
+- **The load model.** Changing when lift was released in a landing test raised fighter-jet passes from 27 to 44 out of 44,
   with no change to the settings.
-- **The timestep.** The coarsest timestep passed 0 of 20 helicopter settings and left 18 undecided. The finest passed
-  15.
+- **The timestep.** Each setting is run at two timesteps, and the two must agree. At each machine size, the coarsest pair
+  passed 0 of 20 helicopter settings and left 18 undecided. The finest pair passed 15.
 - **The information given.** In the rover study, 3 of 14 guesses from appearance passed. Guesses given the measurements and the
   requirements passed 14 of 14, the same as computed settings. On these tests we found no advantage for computing them.
 

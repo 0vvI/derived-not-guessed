@@ -30,5 +30,13 @@ def test_fighter_transition():
     new = json.loads((ROOT / "study/v3/results/regress_fighter_b.json").read_text())
     before = [v["functional_v2"] for k, v in old.items() if "stealth_fighter" in k]
     assert (sum(before), len(before)) == (27, 44)
-    assert "raised aircraft passes from 27 to 44 out of 44" in " ".join(README.split())
+    assert "raised fighter-jet passes from 27 to 44 out of 44" in " ".join(README.split())
     assert new
+
+
+def test_coarsest_timestep_pair():
+    grid = json.loads((ROOT / "study/v3/results/feasibility_b.json").read_text())["grid"]
+    for size in ("full", "tabletop"):
+        verdicts = [row[3] for row in grid if row[0] == f"helicopter__{size}"]
+        assert (len(verdicts), verdicts.count("pass"), verdicts.count("inconclusive")) == (20, 0, 18)
+    assert "coarsest pair passed 0 of 20 helicopter settings and left 18 undecided" in " ".join(README.split())
