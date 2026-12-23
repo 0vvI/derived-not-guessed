@@ -13,7 +13,7 @@ We first saw this on a generated 3D robot dog: every leg passed its own check, y
 see whether that was a quirk of one mesh, we ran the same test on six public models of commercial and research robots.
 All six contain the same failure.
 
-| Public model (MuJoCo Menagerie) | Pairs that pass alone but collide together | Deepest overlap found |
+| Public model (MuJoCo Menagerie) | Pairs that pass alone but collide together | Deepest overlap in the sample |
 |---|---:|---:|
 | Unitree A1 | 3.5% | 35 mm |
 | Unitree Go1 | 3.8% | 43 mm |

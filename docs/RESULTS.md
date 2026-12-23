@@ -209,7 +209,7 @@ this v2 version replaces it.
   - Their nose load shares (12–20%) are close to the derived 19%, so a misread load split is not the cause.
   - Swapping in the derived damping alone fixes 6 of 12. No single swap fixes the other 6.
 - **Rover (11 failing):**
-  - Ten bottom out on the logs (R3 stop strikes). Their declared bump is 55–98% of the clearance, and their springs
+  - Ten trigger the stop-strike criterion on the logs (R3); nine of them exceed their nominal bump travel. Their declared bump is 55–98% of the clearance, and their springs
     are softer per kilogram than the derived ones.
   - Single swaps fix: mass 9, springs 5, travel 3, damping 3. The mass swap fixes because it stiffens the springs
     relative to the load; it is not evidence of a wrong mass.
@@ -288,7 +288,7 @@ this v2 version replaces it.
 **Machines and measurement:**
 - The bomber (28 m) and helicopter (14 m) from PB2.
 - **The bomber's uniform-density centre of mass lies 1.5 m behind its main wheels (V3-D1).** Its results use a
-  centre of mass moved forward so the nose gear carries 10% of the weight, and are labelled as a deviation.
+  centre of mass moved forward so the nose gear carries about 10% of the sprung weight, and are labelled as a deviation.
 - **Two independent stroke readings differed by more than 20% on every gear, so the smaller was used:**
   - bomber nose 0.010 and main 0.006 mesh units (0.34 and 0.20 m);
   - helicopter main 0.005 and tail 0.009 (0.07 and 0.13 m).

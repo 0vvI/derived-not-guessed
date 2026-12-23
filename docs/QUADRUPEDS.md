@@ -9,7 +9,7 @@ predicted at least four of six.
 
 ## How often, and how deep
 
-| Model | Side | Collide together, share of pairs (95% interval) | Same, half range | Deepest, mm | Independent check, mm |
+| Model | Side | Collide together, share of pairs (95% interval) | Same, half range | Deepest, full range, mm | Independent check, full range, mm |
 |---|---|---:|---:|---:|---:|
 | Unitree A1 | left | 691 = 3.455% (3.21–3.72) | 1.590% | 34.9 | 34.9 |
 | Unitree Go1 | left | 766 = 3.830% (3.57–4.10) | 0.990% | 43.1 | 43.1 |
@@ -29,6 +29,8 @@ predicted at least four of six.
 - The independent check uses the same pose and shape data as MuJoCo but a different calculation. Cylinders
   become 64-sided prisms that fit inside them.
 - "Half range" halves every joint range towards the standing pose. The failure is rarer there but does not go away.
+- The depths are the deepest pairs found in the full-range samples, not proven maxima. On Go1 the half-range sample found
+  a slightly deeper pair, 43.7 mm.
 - The right side is close to a mirror image and uses the same random seed. It is a consistency check, not a replication.
 - No tested pair touched at the standing pose, so none was skipped for that reason.
 
@@ -36,7 +38,7 @@ predicted at least four of six.
 
 We shrink the hip and knee ranges towards the standing pose until the whole box is verified.
 
-| Model | Side | Hip range in the model | Verified, legs alone | Verified, legs together | Extra loss from coupling | Four-joint volume kept | ±20° swing fits | Hips-only repair |
+| Model | Side | Front-hip range in the model | Verified, legs alone | Verified, legs together | Extra loss from coupling | Four-joint volume kept | ±20° swing fits | Hips-only repair |
 |---|---|---:|---:|---:|---:|---:|---|---:|
 | Unitree A1 | left | 300° | 128° | **69°** | 46% | 0.3% | yes | 34° |
 | Unitree Go1 | left | 297° | 110° | **65°** | 41% | 0.2% | no | 30° |
@@ -56,6 +58,8 @@ We shrink the hip and knee ranges towards the standing pose until the whole box 
   `1 - s_paired / s_alone`, computed before rounding. The volume kept is `s_paired^4`.
 - Shrinking evenly around the standing pose is therefore an expensive repair. We have not looked for the best fixed
   limits, and we have not measured how much useful motion a check on the pair of legs would recover.
+- Hip ranges are rounded and are those of the front hip. The rear hip differs slightly on Barkour v0 (255°) and on Spot's
+  right side (183° against 180° in front).
 - The last column shrinks only the hips and keeps the full knee range. It leaves 2–38° of hip motion. The knees alone nearly use up the clearance on Spot.
 - After the repair, we drew 20,000 random poses from each box verified for both legs together. None of the tested pairs
   touched, front to rear or against fixed parts.

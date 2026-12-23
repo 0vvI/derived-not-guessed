@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Matched comparisons](COMPARISON.md) · [Validation checks](FOLLOWUP.md) · [Robot joint limits](ROBOTS.md) · [Original study](EXPERIMENTS.md)
 
-After freezing the initial four-machine archive (`study/`, tag `v0.1-frozen`), a nine-wave follow-up campaign (**W1–W9**) tested whether the original findings hold under stricter evaluators, altered operating courses, new mechanism families, and fresh rigged characters. Every wave kept its protocol hashes and development/test splits separate from `study/`. Compact CSV exports in `docs/` allow offline recounting of the helicopter blind test, rover transfer runs, three-family pilot, two-biped replication, and all W4–W9 rigged-humanoid comparisons without external assets or API calls.
+After freezing the initial archive (`study/`, tag `v0.1-frozen`: four machines with predictions, plus a helicopter with derived settings only), a nine-wave follow-up campaign (**W1–W9**) tested whether the original findings hold under stricter evaluators, altered operating courses, new mechanism families, and fresh rigged characters. Every wave kept its protocol hashes and development/test splits separate from `study/`. Compact CSV exports in `docs/` allow offline recounting of the helicopter blind test, rover transfer runs, three-family pilot, two-biped replication, and selected W4–W9 rigged-humanoid comparisons without external assets or API calls. The CSVs cover the arms listed in their headers. Other comparisons are reported as summaries.
 
 ![Follow-up campaign overview across helicopter blind test, W4-W6 biped ablation, and W7 shoves vs static tasks.](figures/study_v4_overview.png)
 
@@ -52,7 +52,7 @@ To test whether settings tuned for the v2 course generalize, W2A ran **720 arm-c
 | All 42 archived v0.1 predictions | 336 | **38** (28/42 pass 0) | 148 | 149 |
 | Contact/load sweep `CL` (44 arms) | 352 | 50 | 180 | 168 |
 
-**Key lesson:** `D`'s damping was sized for a `2.62 m/s` ledge landing that did not bind (actual chassis landing `0.88 m/s`, peak `0.56` of bump travel); on faster, loaded, staggered, or irregular log runs, `D` repeatedly struck its bump stops (`593` strike steps on `C2` full size). Conversely, baseline `B` and the archived `informed` answers cleared almost every course under the original 4-test suite (`16/16` and `110/112`) but fell just below the new `0.85` speed requirement. Data: [`docs/rover_transfer.csv`](rover_transfer.csv).
+**Key lesson:** `D`'s damping was sized for a `2.62 m/s` ledge landing that did not bind (chassis speed at first landing was `0.88 m/s`; front-axle compression peaked at 56% of bump travel, and the rear axle reached 78% during the drop test); on faster, loaded, staggered, or irregular log runs, `D` repeatedly triggered the stop-strike criterion (`593` strike steps on `C2` full size). Conversely, baseline `B` and the archived `informed` answers cleared almost every course under the original 4-test suite (`16/16` and `110/112`) but fell just below the new `0.85` speed requirement. Data: [`docs/rover_transfer.csv`](rover_transfer.csv).
 
 ---
 
@@ -73,13 +73,13 @@ After W1 showed the helicopter had been excluded by the v3 half-step resolution 
 | Condition | Total | v4 pass | v4 fail | v4 inconclusive | v3 inconclusive (old rule) | Primary failure mode (v4) |
 |---|---:|---:|---:|---:|---:|---|
 | Withheld (`W`, appearance + layout) | 14 | **0** | 14 | 0 | 0 | All 14 fail `v2_F0_contact` (declared travel > stroke) |
-| Plain (`+` measured geometry) | 14 | **2** | 12 | 0 | 13 | All 12 fail `v2_F2_drop` (bottoming without landing brief) |
+| Plain (`+` measured geometry) | 14 | **2** | 12 | 0 | 13 | All 12 fail `v2_F2_drop` (landing speed not stated in their brief) |
 | Informed (`+` landing requirements) | 14 | **14** | 0 | 0 | 14 | None (Gemini `6/6`, GPT `6/6`, Opus `2/2`) |
 | Derived (`D`) | 2 | **2** | 0 | 0 | 2 | None |
 
 - **Per predictor (v4):** Gemini `W 0/6 · plain 0/6 · informed 6/6`; GPT `W 0/6 · plain 1/6 · informed 6/6`; Opus `W 0/2 · plain 1/2 · informed 2/2`. Full size and tabletop tied at `8/21` predictor passes each.
 - **Evaluator impact:** The v3 half-step rule would have flagged **29 of 44** answers inconclusive (including both derived sets and all 14 informed answers); the v4 band rule resolved all 44 cleanly.
-- **Interpretation:** On the helicopter, geometry alone (`plain`) was not enough (`2/14` — missing the `3.05 m/s` landing brief caused struts to bottom out), whereas geometry plus the brief (`informed 14/14`) completely matched `D (2/2)`. Data: [`docs/helicopter_blind.csv`](helicopter_blind.csv).
+- **Interpretation:** On the helicopter, geometry alone (`plain`) was not enough: 12 of 14 answers failed the `3.05 m/s` drop, a speed their brief did not state. Geometry plus the brief (`informed 14/14`) passed every test, as did `D (2/2)`. Data: [`docs/helicopter_blind.csv`](helicopter_blind.csv).
 
 ---
 
@@ -119,7 +119,7 @@ To separate **geometry**, **explicit requirements**, and **simulation calibratio
   - Replacing the leaking 3D voxel fill with a leak-checked ray fill where needed expanded the qualified pool from **6 → 9** characters (leaving all 6 W4/W5 qualifiers unchanged).
   - **Replication (`C2–C8`):** `A 28/40` → `R 38/40` (`+25.4 pp`, `3/0/0`) → **`E 40/40` = `D2 40/40`** (`E − A = +30.2 pp`, `3/0/0`). Under the common-range rescore, `E − A` dropped to **`+2.38 pp`**.
 
-Full per-case data and recount script: [`docs/joint_results.csv`](joint_results.csv), [`tools/joint_results.py`](../tools/joint_results.py), and [`docs/COMPARISON.md`](COMPARISON.md#joint-limits-and-controller-gains).
+Exported per-case outcomes and recount script: [`docs/joint_results.csv`](joint_results.csv), [`tools/joint_results.py`](../tools/joint_results.py), and [`docs/COMPARISON.md`](COMPARISON.md#joint-limits-and-controller-gains).
 
 ---
 
@@ -140,7 +140,7 @@ Because W5–W6 reached a ceiling (`D2 = E = 100%`) on static poses, W7 added **
 - **Primary contrast `H7.1 (D3 − E, shoves)` = `+6.94 pp`** (`2 wins, 0 losses, 7 ties`, exact Wilcoxon `p = 0.25`, **unresolved**). Removing the single tightest character (`zs_skeleton_deckhand`, which accounts for 80% of the sum) reduces the mean lead to **`+1.56 pp`**.
 - **Static tradeoff:** `D3 − E` on statics was **`−6.35 pp`** (`0/3/6`, `p = 0.25`): calibrating on the largest shove capped `D3`'s stiffness on `N04`, `U03` and `zs_skeleton_deckhand`, causing 8 static droop failures (`C6`/`C3`) while `E` missed `0`. On `zs_skeleton_deckhand`, stiff probes (`k30`, `k100`, `D2`) passed `C6` while soft probes (`k5`, `k10`, `D3`) passed `C9`, exposing an inherent one-multiplier tradeoff.
 
-Full per-case data and recount script: [`docs/bipeds.csv`](bipeds.csv), [`tools/paired.py`](../tools/paired.py), and [`docs/FOLLOWUP.md`](FOLLOWUP.md#what-happens-with-comparable-inputs).
+Exported per-case outcomes and recount script: [`docs/bipeds.csv`](bipeds.csv), [`tools/paired.py`](../tools/paired.py), and [`docs/FOLLOWUP.md`](FOLLOWUP.md#what-happens-with-comparable-inputs).
 
 ---
 
@@ -166,4 +166,10 @@ python tools/foot_clearance.py     # W1 paired dog foot collision & continuous b
 python tools/plot_study_v4.py      # regenerate docs/figures/study_v4_overview.png
 ```
 
-With access to the full local research workspace, `python tools/study_v4_recount.py --source PATH_TO_RUNS --check`, `python tools/joint_results.py --source PATH_TO_RUNS`, and `python tools/paired.py --source PATH_TO_RUNS` verify byte-for-byte agreement with the raw verdicts and score files.
+With the original run folders (not in this repository), these commands compare regenerated CSV exports against the shipped tables:
+
+```sh
+python tools/study_v4_recount.py --source PATH_TO_RUNS --check
+python tools/joint_results.py --source PATH_TO_RUNS | cmp - docs/joint_results.csv
+python tools/paired.py --source PATH_TO_RUNS | cmp - docs/bipeds.csv
+```

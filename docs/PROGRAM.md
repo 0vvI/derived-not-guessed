@@ -30,7 +30,7 @@ Each study track uses its own protocol and denominator; counts are kept strictly
 
 ## 1. Robot dog
 
-**Watch the front and rear feet on the same side.** On the left, each leg passes the archived single-leg check in isolation. Move both legs together and the foot spheres overlap by **80.6 mm** (centers 0.17 mm apart). On the right, the closest sampled pose leaves a **14.1 mm gap**.
+**Watch the front and rear feet on the same side.** On the left, each leg passes the archived single-leg check in isolation. Move both legs together and the foot spheres overlap by **80.6 mm** (centers 0.103 mm apart). On the right, the closest sampled pose leaves a **14.1 mm gap**.
 
 <img src="../media/dog-clearance.gif" width="840" alt="Two views of the 0.9 m robot dog. The highlighted foot circles nearly coincide on the left and stay apart on the right.">
 
@@ -86,7 +86,7 @@ The aircraft tests revealed two decisive evaluator effects—one from the **load
 <img src="../media/fighter_artefact.gif" width="840" alt="Same fighter answer under two drop tests: v2 above where holding lift causes a second hard drop and failure; v3b below where cutting lift after touchdown makes it pass.">
 
 - **Fighter lift-model artefact (18 m):** Under `v2`, 12 of 14 withheld answers failed because lift `= weight` was held for `1.5 τ`, floating the airframe upward off its springs and dropping it hard a second time. Cutting lift when descent first stops (`v3b`) raised fighter passes from **27/44 to 44/44**, withheld guesses included (`2/14 → 14/14`) ([lift clip](../media/fighter_lift_artefact.mp4) · [strut traces](figures/lift_artefact.png)).
-- **Blind bomber test (`v3b`, 28 m):** 13 of 14 withheld answers failed on a single geometric check (`F0`): declaring `1.2–2.8×` more strut travel than the measured stroke, even though no drop used more than 56% of stroke. That separation also depended on measurement: two careful stroke readings differed by `2.7×`, and taking the larger reading per gear raised withheld passes from `1/14` to `10/14` ([bomber envelope figure](figures/bomber_envelope.png)).
+- **Blind bomber test (`v3b`, 28 m):** 13 of 14 withheld answers failed on a single geometric check (`F0`): declaring main-gear travel of `1.2–2.8×` the measured stroke. In their drops, peak compression above the pictured position stayed below 56% of the measured stroke. That separation also depended on measurement: two careful stroke readings differed by `2.7×`, and taking the larger reading per gear raised withheld passes from `1/14` to `10/14` ([bomber envelope figure](figures/bomber_envelope.png)).
 - **Helicopter timestep convergence (`W1`) & blind test (`W2H`, 14 m):** Under `v3b`'s coarse `(dt, dt/2)` 2% rule, the helicopter existence grid scored **0/20** (18 inconclusive) and was excluded. Refining to `(dt/2, dt/4)` and `(dt/4, dt/8)` raised passes to **13/20 → 15/20** per size (and moved bomber plain `13 → 14/14`, informed `10 → 14/14`). Running the prespecified **W2H helicopter blind test** (42 predictions from Gemini, GPT, Opus + 2 derived) under the v4 three-level band rule yielded **Withheld `0/14` (all `F0`), Plain `2/14` (12 fail `F2` drop), Informed `14/14`, Derived `2/2`** (`0` inconclusive vs `29/44` under the old `v3` rule). Increasing ground-contact stiffness 16× (`W1B`) raised strut-damper energy share from `64% → 86%` while flipping **0 of 46** verdicts.
 
 [Timestep study](FOLLOWUP.md#when-the-timestep-changes-the-verdict) · [W2H blind helicopter record](STUDY_V4.md#w2h--prespecified-helicopter-blind-test) · [W2H CSV](helicopter_blind.csv)

@@ -13,12 +13,12 @@ These exploratory studies use one mesh per machine. We revised the tests after s
 | Robot dog | 0.9 m | 4 legs, hip and knee hinges, PD hold | single-leg sweep with the other legs at rest, crouch and swing, hold its stance |
 | Bomber (blind test) | 28 m | nose gear and two mains | rest, 3.05 m/s drop under the v3b lift model, settle |
 
-- **One proxy, two kinds of numbers.** Both arms use the same geometry measured from the hero mesh, the same centre
-  of mass and the same simulator settings. Only the parameter values differ.
+- **One proxy, two kinds of numbers.** Both arms use the same geometry measured from the hero mesh, the same
+  main-body centre-of-mass location and the same simulator settings. Only the parameter values differ.
 - **Derived arm:** fixed rules, no model asked.
   - Spring k = static load ÷ droop, so the machine rests in its pictured pose.
-  - Damping c = 2ζ√(km), with ζ the smallest value from 0.3 up that keeps the test impact inside the travel. v2
-    raised the fighter's to at least 1, after the v1 results.
+  - Damping c = 2ζ√(km), with ζ the smallest value from 0.3 up that keeps the test impact inside the travel.
+    After v1, the derived rule imposed a minimum ζ of 1.0 on the v2 fighter and the v3/v3b aircraft.
   - Dog joint limits: a contact sweep of the hero mesh on a 1° hip × knee grid. Each sweep moves one leg with
     its neighbors at rest. The four free boxes are intersected and shrunk by 2° (D-9).
 - **Predicted arm:**
@@ -73,8 +73,8 @@ test cuts lift when the airframe root first stops descending after tyre contact.
 ![Bomber: declared travel and peak compression relative to the measured stroke.](figures/bomber_envelope.png)
 
 On the one unseen machine that reached predictions, 13 of 14 guessed answers fail for a single reason: they declare
-more strut travel than the mesh shows, by 1.2 to 2.8 times. In the drop itself no guessed strut uses more than 56%
-of the measured stroke. The separation also rests on one measurement. Two careful readings of the main-gear stroke
+main-gear travel of 1.2 to 2.8 times the measured stroke. In their drops, peak compression above the pictured position
+stayed below 56% of the measured stroke. The separation also rests on one measurement. Two careful readings of the main-gear stroke
 differed by 2.7 times, and with the larger reading on each gear 10 of 14 guessed answers pass.
 
 ### 3. Joint limits: where the parts touch
@@ -116,7 +116,7 @@ The direction of the size difference varies with the comparison. The blind bombe
   - The dog shows its limit: plain answers, given the geometry but no contact map, still failed the contact check.
 - **Not closeness to a real machine.** There is no real machine, so "better" means passing the functional tests,
   not being closer to true values.
-- **Dynamics are mixed.** Under the revised lift model, nearly every aircraft answer passed the dynamic drop test. On the rover's run over bars, a post-hoc test, guessed suspensions bottomed out in 10 of 14 answers.
+- **Dynamics are mixed.** Under the revised lift model, nearly every aircraft answer passed the dynamic drop test. On the rover's run over bars, a post-hoc test, 10 of 14 guessed suspensions triggered the stop-strike criterion, including nine that exceeded nominal bump travel.
 - **By construction.** The derivation reuses the measured stroke and the single-leg clearance map tested
   by the evaluator. Plain and informed answers receive the stroke. These checks cannot establish physical fidelity.
 
@@ -203,7 +203,8 @@ tools/              hash check, rescoring, collision and timestep checks, biped 
   and no significance tests.
 - **Different inputs.** GPT saw a text description; the other models saw pictures.
 - **Moved centre of mass (V3-D1).** At uniform density the bomber's centre of mass fell behind its main wheels. Its
-  results use a centre of mass moved forward so the nose gear carries 10% of the weight.
+  results use a centre of mass moved forward, so the static load calculation assigns approximately 10% of the sprung
+  weight to the nose gear.
 - **Tests revised.** The v2 tests and the v3b drop test were written after earlier results were seen. The
   prespecified v3 analysis has no machine left after the v3b gate.
 
