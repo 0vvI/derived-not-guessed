@@ -465,6 +465,11 @@ def fig_f3(out, v3b_path):
     nose3, main3 = ratios(z3)
     lift2 = z2["lift"]
     lift3 = z3["lift"]
+    # a strike is q > bump - 0.02 (bump + droop), as in study/sim.py; here as a fraction of bump
+    stop = 1 - 0.02 * (bump + z2["droop"]) / bump
+    check(abs(stop[1] - stop[2]) < 1e-9, f"F3: the two main struts have different stops {stop}")
+    lowest = min(v.min() for v in (nose2, main2, nose3, main3))
+    check(lowest > -0.6, f"F3: a trace leaves the axis at {lowest:.3f}")
     xmin = -0.4
     xmax = float(min(t2.max(), t3.max(), 6.0))
     check(xmax >= 4.0, f"F3: x range ends at {xmax:.2f} tau")
@@ -485,21 +490,26 @@ def fig_f3(out, v3b_path):
         ax = ax_inches(fig, W_IN, H, x0, y - hh, w, hh)
         ax.plot(t, nose, color=INK, linewidth=1.2)
         ax.plot(t, main, color=DERIVED, linewidth=1.2)
-        ax.axhline(0.98, color=MUTED, linewidth=0.8, linestyle=(0, (3, 2)))
+        ax.axhline(stop[0], color=INK, linewidth=0.8, linestyle=(0, (3, 2)))      # nose 0.969, main 0.970
+        ax.axhline(stop[1], color=DERIVED, linewidth=0.8, linestyle=(3, (3, 2)))
         ax.set_xlim(xmin, xmax)
-        ax.set_ylim(-0.1, 1.95)
-        ax.set_yticks([0, 0.5, 1.0, 1.5])
+        ax.set_ylim(-0.85, 1.95)
+        ax.set_yticks([-0.5, 0, 0.5, 1.0, 1.5])
         ax.set_xticklabels([])
         ax.grid(axis="both", color=GRID, linewidth=0.6)
         ax.set_axisbelow(True)
         ax.text(0.01, 0.95, name, transform=ax.transAxes, ha="left", va="top", fontsize=10,
                 fontweight="bold", color=INK)
-        xe = xmax - 0.05
-        ax.text(xe, nose[np.argmin(np.abs(t - xe))] + 0.12, "nose", ha="right", va="bottom", fontsize=9,
-                color=INK)
-        ax.text(xe, main[np.argmin(np.abs(t - xe))] - 0.14, "main (larger of two)", ha="right", va="top",
-                fontsize=9, color=DERIVED)
-        ax.text(xmin + 0.05, 0.98 + 0.03, "stop strike", ha="left", va="bottom", fontsize=8.5, color=MUTED)
+        if name.startswith("v2"):          # label the flat stretch in flight: the traces cross further right
+            ax.text(1.5, -0.44, "main (larger of two)", ha="center", va="bottom", fontsize=9, color=DERIVED)
+            ax.text(1.5, -0.62, "nose", ha="center", va="top", fontsize=9, color=INK)
+        else:
+            xe = xmax - 0.05
+            ax.text(xe, nose[np.argmin(np.abs(t - xe))] + 0.12, "nose", ha="right", va="bottom", fontsize=9,
+                    color=INK)
+            ax.text(xe, main[np.argmin(np.abs(t - xe))] - 0.14, "main (larger of two)", ha="right", va="top",
+                    fontsize=9, color=DERIVED)
+        ax.text(xmin + 0.05, stop[1] + 0.03, "stop strike", ha="left", va="bottom", fontsize=8.5, color=MUTED)
         ax.set_ylabel("strut ÷ bump stop", fontsize=9.5)
         y = y - hh - 0.32
     ax_l = ax_inches(fig, W_IN, H, x0, y - 1.25, w, 1.25)

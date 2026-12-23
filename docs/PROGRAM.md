@@ -112,7 +112,7 @@ Following `v0.1-frozen`, nine waves expanded testing to **articulated arms**, **
 
 <img src="figures/main_result.png" width="760" alt="Pass share by condition across v1, v2 and v3b test versions.">
 
-- **Full walkthrough video:** [`media/demo.mp4`](../media/demo.mp4) (103 s Blender EEVEE walkthrough of the original rover, fighter and single-leg dog tests; predates the paired-leg and timestep checks).
+- **Full walkthrough video:** [`media/demo.mp4`](../media/demo.mp4) (103 s Blender EEVEE walkthrough of the original rover, fighter and single-leg dog tests; its counts predate the paired-leg and timestep checks).
 - **Offline interactive 3-case viewer:** Run `python tools/make_viewer.py --start dog` and open `scratch/Derived-not-guessed.html` to scrub the Robot dog, Humanoid and Rover comparisons offline with live condition switches.
 
 ---

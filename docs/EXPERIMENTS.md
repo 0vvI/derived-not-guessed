@@ -92,7 +92,7 @@ collide.
   [collision inside those limits](FOLLOWUP.md#two-legs-moving-together).
 - This check was rebuilt after the dog answers were scored (D-6): the first version read hollow solids.
 
-![Robot dog, 0.9 m, sweeping its declared joint limits. Left: limits derived from the model; right: Gemini's guess from four pictures.](../media/dog.gif)
+![Robot dog, 0.9 m, sweeping one rear leg through its declared joint limits while the others rest. Left: limits derived from the model, no overlap. Right: Gemini's guess from four pictures, up to 39.4 mm of overlap for this leg.](../media/dog.gif)
 
 ### 4. Scale
 
@@ -136,8 +136,9 @@ The v2 and v3b scores below remain reproducible. The follow-up narrows their int
 
 ## Clips
 
-- [`media/demo.mp4`](../media/demo.mp4): a 103-second walkthrough of the original tests. The dog sequence checks one
-  moving leg at a time. The closing counts predate the paired-leg and timestep checks.
+- [`media/demo.mp4`](../media/demo.mp4): a 103-second walkthrough of the original tests. The dog sequence moves one
+  leg at a time, as that check scores it. The counts are those of the original tests, before the paired-leg and timestep
+  checks.
 - [`media/fighter_lift_artefact.mp4`](../media/fighter_lift_artefact.mp4): one fighter answer under the two drop tests.
 - The clips are MuJoCo proxy runs baked onto the hero models in Blender 5.0 (EEVEE). The rover and dog clips show
   the derived machine beside the median failing answer, not the worst.

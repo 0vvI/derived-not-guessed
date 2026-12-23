@@ -3,7 +3,7 @@
 **Two leg poses can each pass a collision test on their own and still collide when combined.** This project finds that
 failure in robot simulation models, measures it, and checks repairs over whole ranges of motion instead of sampled poses.
 
-<img src="media/paired-legs.gif" width="840" alt="Spot simulation model in three panels. Front leg alone: pass, 9 mm gap. Rear leg alone: pass, 3 mm gap. Both together: fail, 89 mm overlap.">
+<img src="media/paired-legs.gif" width="840" alt="Spot simulation model in three panels. Front leg alone: pass, 9 mm gap. Rear leg alone: pass, 3 mm gap. Both together: fail, 89 mm overlap, front foot inside rear thigh.">
 
 [**Watch the 78-second method video**](media/method.mp4) · [Results](docs/QUADRUPEDS.md) · [Protocol, committed before the run](https://github.com/0vvI/derived-not-guessed/blob/e2965236e0fdce9713cb781987889a8317d15a84/docs/QUADRUPED_PROTOCOL.md) · [Results file](docs/quadrupeds.json) · [Checker](tools/quadruped_audit.py) · [Tests](tests/test_quadruped_audit.py)
 
@@ -63,6 +63,8 @@ python tools/quadruped_audit.py --menagerie scratch/menagerie
 ## Other ways a test misled us
 
 <img src="media/rover-comparison.gif" width="640" alt="Two suspension setups of a 7 m rover crossing bars. The lower one exceeds its travel limit.">
+
+*The same rover with computed settings (top, 92% of its suspension travel used) and with one AI guess (bottom, 104%).*
 
 The dog came out of a wider question: can an AI model guess the physical settings of a 3D machine, or should they be
 computed from its geometry? The answers depended heavily on the test.

@@ -3,6 +3,7 @@
     python tools/make_method_video.py --menagerie scratch/menagerie --out media/method.mp4
     python tools/make_method_video.py --menagerie scratch/menagerie --still 21.0 --out frame.png
     python tools/make_method_video.py --menagerie scratch/menagerie --triptych --out triptych.mp4
+    python tools/make_method_video.py --menagerie scratch/menagerie --figures --out docs/figures
 """
 import argparse
 from functools import lru_cache
@@ -170,8 +171,11 @@ class Film:
         self.scenes = [(5, self.title), (7, self.front), (7, self.rear), (10, self.both), (10, self.robots),
                        (8, self.question), (13, self.method), (12, self.repair), (6, self.end)]
         self.seconds = sum(s for s, _ in self.scenes)
-        self.tiles = [s.shot(s.worst, 1.3) for s in self.six]
-        self.tile_marks = [s.project(s.contact(s.worst)[1]) for s in self.six]
+        self.tiles, self.tile_marks = [], []
+        for s in self.six:
+            s.see_through(0.45)
+            self.tiles.append(s.shot(s.worst, 1.3))
+            self.tile_marks.append(s.project(s.contact(s.worst)[1]))
 
     def frame(self, t):
         for seconds, scene in self.scenes:
@@ -210,8 +214,8 @@ class Film:
     def both(self, t, n):
         s = self.hero
         q = s.stand + ease(t / 3.5) * (s.worst - s.stand)
-        gap, _ = s.contact(q)
-        _, where = s.contact(s.worst)
+        gap, touch = s.contact(q)
+        _, where = s.contact(s.worst)                           # the camera zooms towards the final contact
         k = ease((t - 4) / 2)
         s.see_through(1 - 0.6 * k)
         im = s.shot(q, 1.0 + 1.1 * k, where, 0.75 * k)
@@ -219,8 +223,9 @@ class Film:
         d = ImageDraw.Draw(im)
         caption(d, "Now both legs, in the same two poses", "Each pose passed by itself.")
         if gap < 0:
-            ring(d, *s.project(where), 60 + 45 * k, BAD)
-            text(d, (110, H - 210), f"overlap  {-1000 * gap:.0f} mm", 40, BAD, True)
+            ring(d, *s.project(touch), 60 + 45 * k, BAD)
+            depth = f"  {-1000 * gap:.0f} mm" if t >= 3.5 else ""   # only the scored pose gets a number
+            text(d, (110, H - 210), "overlap" + depth, 40, BAD, True)
             if t > 3.5:
                 badge(d, 110, H - 140, "FAIL", BAD)
         return im
@@ -238,7 +243,7 @@ class Film:
             ring(d, x + mark[0], y + mark[1] - 20, 30, BAD)
             text(d, (x + 50, y + 325), row["robot"], 28, DIM)
             text(d, (x + 50, y + 360), f"{100 * row['full_range']['share']:.1f}%", 40, bold=True)
-            text(d, (x + 185, y + 367), f"deepest found {row['full_range']['deepest_mm']:.0f} mm", 30, BAD)
+            text(d, (x + 185, y + 367), f"deepest sampled {row['full_range']['deepest_mm']:.0f} mm", 30, BAD)
         return im
 
     def question(self, t, n):
@@ -335,6 +340,61 @@ def write(path, frames, size):
     writer.close()
 
 
+def figure_six(film):
+    """The six models at their deepest sampled poses, in two columns that stay readable on a narrow page."""
+    im = Image.new("RGB", (1240, 1330), BG)
+    d = ImageDraw.Draw(im)
+    for i, (tile, mark, row) in enumerate(zip(film.tiles, film.tile_marks, ROWS)):
+        x, y = 30 + 600 * (i % 2), 20 + 435 * (i // 2)
+        im.paste(tile.crop((0, 20, 580, 320)), (x, y))
+        ring(d, x + mark[0], y + mark[1] - 20, 34, BAD)
+        text(d, (x + 30, y + 300), row["robot"], 34, bold=True)
+        text(d, (x + 30, y + 344), f"{100 * row['full_range']['share']:.1f}% collide", 34)
+        text(d, (x + 275, y + 344), f"deepest {row['full_range']['deepest_mm']:.0f} mm", 34, BAD)
+    return im
+
+
+def figure_box(film):
+    """The box map alone, with labels large enough for a narrow page. Collisions are hatched as well as red."""
+    im = Image.new("RGB", (1240, 1130), BG)
+    x0, y0, side = 200, 40, 900
+    d = ImageDraw.Draw(im)
+    low, span = film.box[:, 0], np.ptp(film.box, axis=1)
+    fill = {"clear": (38, 112, 100), "hit": (142, 58, 52), "open": (70, 82, 94)}
+    mask = Image.new("L", im.size)
+    m = ImageDraw.Draw(mask)
+    for c, h, state in film.cells:
+        u, v = (c - h - low) / span * side, (c + h - low) / span * side
+        box = (x0 + u[0], y0 + side - v[1], x0 + v[0], y0 + side - u[1])
+        d.rectangle(box, fill=fill[state], outline=BG if box[2] - box[0] > 11 else None, width=1)
+        m.rectangle(box, fill=255 if state == "hit" else 0)
+    hatch = Image.new("RGB", im.size, fill["hit"])
+    hd = ImageDraw.Draw(hatch)
+    for k in range(-im.height, im.width, 22):
+        hd.line((k, im.height, k + im.height, 0), fill=(222, 130, 116), width=3)
+    im.paste(hatch, mask=mask)
+    d.rectangle((x0, y0, x0 + side, y0 + side), outline=DIM, width=2)
+    deg = np.degrees(film.box)
+    for i, anchor in ((0, "la"), (1, "ra")):
+        text(d, (x0 + side * i, y0 + side + 12), f"{deg[0, i]:.0f}°", 38, FRONT, anchor=anchor)
+    text(d, (x0 + side / 2, y0 + side + 12), "front hip angle", 40, FRONT, anchor="ma")
+    text(d, (x0 - 14, y0 + side), f"{deg[1, 0]:.0f}°", 38, REAR, anchor="rb")
+    text(d, (x0 - 14, y0), f"{deg[1, 1]:.0f}°", 38, REAR, anchor="rt")
+    label = Image.new("RGB", (340, 54), BG)
+    text(ImageDraw.Draw(label), (170, 27), "rear hip angle", 40, REAR, anchor="mm")
+    im.paste(label.rotate(90, expand=True), (x0 - 90, y0 + side // 2 - 170))
+    for x, key, name in ((60, "clear", "whole box clear"), (450, "hit", "collision at centre"), (890, "open", "split further")):
+        swatch = (x, 1050, x + 40, 1090)
+        d.rectangle(swatch, fill=fill[key])
+        if key == "hit":
+            im.paste(hatch.crop(swatch), swatch[:2])
+        text(d, (x + 54, 1070), name, 38, anchor="lm")
+    return im
+
+
+LOOP = 6.5                                                      # seconds; starts and ends on the finished picture
+
+
 def triptych(root, t):
     """Front alone, rear alone, both: the whole finding in one picture."""
     global _panel
@@ -342,9 +402,10 @@ def triptych(root, t):
         s = _panel
     except NameError:
         s = _panel = Stage(root, HERO, 640, 480)
-    im = Image.new("RGB", (W, 700), BG)
+    im = Image.new("RGB", (W, 760), BG)
     d = ImageDraw.Draw(im)
-    k = ease((t - 0.4) / 2.2)
+    text(d, (50, 22), "Boston Dynamics Spot, public simulation model", 34, DIM)
+    k = 1 - ease((t - 1.8) / 0.7) if t < 2.7 else ease((t - 2.7) / 2.0)
     for i, (name, legs) in enumerate((("Front leg alone", (0,)), ("Rear leg alone", (1,)), ("Both together", (0, 1)))):
         q = s.stand.copy()
         for leg in legs:
@@ -353,18 +414,20 @@ def triptych(root, t):
         gap = 1000 * (s.contact(q)[0] if both else s.pair.clearance(q, s.pair.alone[legs[0]]))
         if both:
             s.see_through(1 - 0.55 * k)
-        im.paste(s.shot(q, 1.25), (640 * i, 95))
+        im.paste(s.shot(q, 1.25), (640 * i, 155))
         s.see_through(1)
-        text(d, (640 * i + 50, 40), name, 44, bold=True)
+        text(d, (640 * i + 50, 90), name, 48, bold=True)
         if both and gap < 0:
             x, y = s.project(s.contact(q)[1])
-            ring(d, 640 * i + x, 95 + y, 42, BAD)
+            ring(d, 640 * i + x, 155 + y, 42, BAD)
         if k == 1:
-            badge(d, 640 * i + 50, 590, "FAIL" if gap < 0 else "PASS", BAD if gap < 0 else GOOD)
-        text(d, (640 * i + 240, 625), f"{abs(gap):.0f} mm {'overlap' if gap < 0 else 'gap'}", 38,
-             BAD if gap < 0 else INK, anchor="lm")
+            badge(d, 640 * i + 50, 650, "FAIL" if gap < 0 else "PASS", BAD if gap < 0 else GOOD)
+        if both and gap < 0 and k == 1:
+            text(d, (640 * i + 50, 148), "front foot inside rear thigh", 34, BAD)
+        number = f"{abs(gap):.0f} mm " if gap >= 0 or k == 1 else ""   # only the scored pose gets a depth
+        text(d, (640 * i + 240, 685), number + ("overlap" if gap < 0 else "gap"), 42, BAD if gap < 0 else INK, anchor="lm")
         if i:
-            d.line((640 * i, 40, 640 * i, 660), fill=(45, 62, 77), width=2)
+            d.line((640 * i, 90, 640 * i, 720), fill=(45, 62, 77), width=2)
     return im
 
 
@@ -374,10 +437,15 @@ def main():
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--still", type=float, nargs="+", help="save frames at these times instead, stacked")
     parser.add_argument("--triptych", action="store_true", help="render the three-panel loop used in the README")
+    parser.add_argument("--figures", action="store_true", help="write box_check.png and six_robots.png into --out")
     args = parser.parse_args()
     if args.triptych:
-        return write(args.out, (triptych(args.menagerie, i / FPS) for i in range(5 * FPS)), (W, 700))
+        return write(args.out, (triptych(args.menagerie, i / FPS) for i in range(int(LOOP * FPS))), (W, 760))
     film = Film(args.menagerie)
+    if args.figures:
+        figure_box(film).save(args.out / "box_check.png", optimize=True)
+        figure_six(film).save(args.out / "six_robots.png", optimize=True)
+        return
     if args.still:
         frames = [film.frame(t).resize((W // 2, H // 2)) for t in args.still]
         sheet = Image.new("RGB", (W, H // 2 * math.ceil(len(frames) / 2)))
