@@ -209,9 +209,9 @@ tools/              hash check, rescoring, collision and timestep checks, biped 
 
 ## How this was built
 
-Designed and directed by 0vvI. The code was written with AI coding agents (Claude Code and Codex). The predicted arm
-uses Gemini, GPT and Claude models as the subjects of the study. Results were checked by fresh-context Claude agents
-that recomputed the tables from the score files; that is an internal check, not peer review.
+The AI coding agents used and what each one wrote are listed in the [README](../README.md#credits). The predicted arm uses
+Gemini, GPT and Claude models as the subjects of the study. Results were checked by fresh-context Claude agents that
+recomputed the tables from the score files; that is an internal check, not peer review.
 
 ## Licence
 
