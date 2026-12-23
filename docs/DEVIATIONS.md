@@ -1,5 +1,7 @@
 # Deviations from the pre-registrations
 
+> "Pre-registered" in this file means fixed in a local file before the run. Nothing was filed with an outside registry.
+
 Part 1: deviations from prereg.json (v1 and v2). Part 2: deviations from prereg_v3.json and prereg_v3b.json (v3, v3b).
 
 ## Part 1 · v1 and v2

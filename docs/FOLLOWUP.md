@@ -4,7 +4,7 @@
 
 The [original study](../study) asks whether a fixed rule can choose useful physical parameters for generated machines. Its most useful result is a way to test the evaluator itself. Change which parts may move, the resolution of the solver, or the information available to the comparison method. Each change affects what we can conclude.
 
-The first two checks below are **post hoc**. The biped comparison uses a separate protocol. None replaces the archived scores. Run commands from the repository root after [installing the dependencies](../README.md#reproduce).
+The first two checks below are **post hoc**. The biped comparison uses a separate protocol. None replaces the archived scores. Run commands from the repository root after [installing the dependencies](../README.md#try-it).
 
 ## Two legs moving together
 

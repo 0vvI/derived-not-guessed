@@ -70,7 +70,7 @@ Most of the improvement comes when the requirements become explicit. In a separa
 
 ## Reproduce
 
-After [installation](../README.md#reproduce), run from the repository root.
+After [installation](../README.md#try-it), run from the repository root.
 
 ```sh
 python tools/rover_swaps.py

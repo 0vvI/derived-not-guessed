@@ -71,7 +71,7 @@ computed from its geometry? The answers depended heavily on the test.
   with no change to the settings.
 - **The timestep.** The coarsest timestep passed 0 of 20 helicopter settings and left 18 undecided. The finest passed
   15.
-- **The information given.** Guesses from appearance passed 3 of 14 rover tests. Guesses given the measurements and the
+- **The information given.** In the rover study, 3 of 14 guesses from appearance passed. Guesses given the measurements and the
   requirements passed 14 of 14, the same as computed settings. On these tests we found no advantage for computing them.
 
 [Rover study](docs/COMPARISON.md) · [Full research record, including null results](docs/PROGRAM.md)
@@ -83,7 +83,8 @@ computed from its geometry? The answers depended heavily on the test.
 | Six public quadrupeds | Code and results; models are a free download | Everything |
 | Generated dog and rover | Measured geometry, saved AI answers, simulator | Simulation and scoring; not the original mesh measurements |
 | Aircraft | Measured geometry, saved AI answers, simulator | Simulation and scoring; not the original mesh measurements |
-| Two-legged characters | Pass/fail tables only | The counts, not the simulations |
+| Humanoid joint limits (2D check) | Saved AI answers and the checker | Scoring of the saved answers |
+| Later studies: changed rover courses, blind helicopter test, found models, moving two-legged characters | Outcome tables only | The counts, not the simulations |
 
 ## Limits
 

@@ -286,7 +286,7 @@ def fig_f1(out):
         ("derived", "Derived by rule"),
     ]
     panels = [
-        ("v1 · frozen tests (pre-registered; dog crouch as run, D-7)", "v1", False),
+        ("v1 · frozen tests (prespecified; dog crouch as run, D-7)", "v1", False),
         ("v2 · repaired tests (post-hoc); plain and informed exploratory", "v2", True),
         ("v3b · blind test, bomber only", "v3b", False),
     ]

@@ -1,8 +1,10 @@
 # Pre-registration record
 
+> "Pre-registered" in this file means fixed in a local file before the run. Nothing was filed with an outside registry.
+
 File times are authoritative; stated times inside the files are not (see DEVIATIONS).
 
-Times are file modification times, to the second, in EST. The copies in `study/` keep the contents of the originals but not these times.
+Times are file modification times, to the second, in EST. The copies in `study/` keep the contents of the originals but not these times. The exception is 30 picture prompts, whose local folder path was removed before publication, so they no longer match the hashes below ([DEVIATIONS](DEVIATIONS.md#publication-copy-22-december-2026)).
 
 ## Frozen lists
 

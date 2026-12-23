@@ -1,6 +1,7 @@
 # Derived, not guessed: results (18 Dec 2026, draft 3)
 
 > **Historical results.** See the [later checks](FOLLOWUP.md) for the paired-leg counterexample, timestep sensitivity and biped comparison.
+> "Pre-registered" in this file means fixed in a local file before the run. Nothing was filed with an outside registry.
 
 Status: draft 3. The v2 part is a labelled deviation.
 

@@ -72,7 +72,7 @@ earlier, simpler bound gave 8 mm. This covers the foot spheres only.
 ## Changes after the protocol
 
 1. **A crash before any result.** A shape-type comparison failed on box shapes. Fixed, with tests for box and cylinder.
-2. **The independent check was too weak.** As registered, it could confirm that two solid shapes cross but not how
+2. **The independent check was too weak.** As first specified, it could confirm that two solid shapes cross but not how
    deeply. After the first full run we added the depth from the Minkowski difference of the two shapes for that case.
    No other number changed.
 3. **A 200-pair timing run** came before the 20,000-pair run. Nothing was changed between them.

@@ -11,10 +11,10 @@ After freezing the initial four-machine archive (`study/`, tag `v0.1-frozen`), a
 | Wave | Scope & mechanism families | Scale / runs | Primary question | Verified headline outcome | Offline data / script |
 |---|---|---:|---|---|---|
 | **W1** | Aircraft (helicopter, bomber, fighter) + robot dog | 170 sets × 4 timesteps; 116,964 dog poses/side; 46 contact runs | Do evaluator artifacts explain v2/v3b verdicts? | Helicopter grid `0→13→15/20`; dog paired mesh collisions `2.7%` (up to `30.5 mm`); 16× stiffer ground contact flips `0/46` verdicts | [`tools/refine.py`](../tools/refine.py), [`tools/foot_clearance.py`](../tools/foot_clearance.py), [`dog_pairs.csv`](dog_pairs.csv) |
-| **W2A** | Six-wheel rover across 8 modified obstacle courses | 90 arm-sizes × 8 cases × 3 timesteps (**2,160 runs**) | Do v2 rover parameters transfer to faster, loaded or staggered courses? | Derived `D` passes `2/16` under 6 tests (`4/16` under v2 4 tests); baseline `B` `0/16` (`16/16` v2); archived v0.1 answers `38/336` | [`rover_transfer.csv`](rover_transfer.csv), [`tools/study_v4_recount.py`](../tools/study_v4_recount.py) |
+| **W2A** | Six-wheel rover on one nominal and seven modified obstacle courses | 90 arm-sizes × 8 cases × 3 timesteps (**2,160 runs**) | Do v2 rover parameters transfer to faster, loaded or staggered courses? | Derived `D` passes `2/16` under 6 tests: `2/2` nominal, `0/14` modified (`4/16` under v2 4 tests); baseline `B` `0/16` (`16/16` v2); archived v0.1 answers `38/336` | [`rover_transfer.csv`](rover_transfer.csv), [`tools/study_v4_recount.py`](../tools/study_v4_recount.py) |
 | **W2B** | Controlled fixtures: struts, articulated arms, legs | 3,136 fixture test rows | Do evaluators & analytic rules pass known-answer checks? | Exposes `derive.peak_from` 12% overdamped bug (`ζ = 1.5`, unaffected for `ζ ≤ 1`); hidden stops bind only inside used travel | Summarized below |
-| **W2H** | Pre-registered **helicopter blind test** (14 m & 0.30 m) | 42 predictions (Gemini, GPT, Opus) + 2 derived | Does the v4 band rule resolve the helicopter and separate arms? | **Derived `2/2`, Informed `14/14`, Plain `2/14`, Withheld `0/14`** (0 inconclusive vs 29/44 under old v3 rule) | [`helicopter_blind.csv`](helicopter_blind.csv), [`tools/study_v4_recount.py`](../tools/study_v4_recount.py) |
-| **W2C** | Found-asset 3-family pilot: APC, loader arm, biped | 3 assets × 2 sizes × 8 arms × 8 cases (384 arm-cases) | Does `D` beat `W` and informed `A` across mechanism families? | `D − W` mean `+0.54` (APC `0`, biped `+0.63`, loader `+1.00`); `D − A` near zero (`+0.08` registered, `−0.39` stated tests only) | [`pilot_families.csv`](pilot_families.csv), [`tools/study_v4_recount.py`](../tools/study_v4_recount.py) |
+| **W2H** | Prespecified **helicopter blind test** (14 m & 0.30 m) | 42 predictions (Gemini, GPT, Opus) + 2 derived | Does the v4 band rule resolve the helicopter and separate arms? | **Derived `2/2`, Informed `14/14`, Plain `2/14`, Withheld `0/14`** (0 inconclusive vs 29/44 under old v3 rule) | [`helicopter_blind.csv`](helicopter_blind.csv), [`tools/study_v4_recount.py`](../tools/study_v4_recount.py) |
+| **W2C** | Found-asset 3-family pilot: APC, loader arm, biped | 3 assets × 2 sizes × 8 arms × 8 cases (384 arm-cases) | Does `D` beat `W` and informed `A` across mechanism families? | `D − W` mean `+0.54` (APC `0`, biped `+0.63`, loader `+1.00`); `D − A` near zero (`+0.08` on all prespecified tests, `−0.39` stated tests only) | [`pilot_families.csv`](pilot_families.csv), [`tools/study_v4_recount.py`](../tools/study_v4_recount.py) |
 | **W3** | Two-biped replication (`clockwork_guardian`, `alien_humanoid`) | 2 assets × 2 sizes × 8 arms × 8 cases (256 arm-cases) | Does the pilot biped `D − W` gap replicate on two unseen bipeds? | **Did not replicate** (`+0.125`, `0`): static `D1` fails dynamically (`30/32`); geometric layer still separates `D` from `W`/`G` | [`pilot_families.csv`](pilot_families.csv), [`tools/study_v4_recount.py`](../tools/study_v4_recount.py) |
 | **W4** | Five qualifying rigged humans (of 19 screened) | 5 assets × 2 sizes × 7 arms, 64 eligible C2–C8 cases | Does simulation-calibrated `D2` beat `W`, `D1` and nominal brief `A`? | `D2` passes **63/64** vs `K10` 59, Gemini `A` 42, GPT `A` 40, `D1` 0, `W` 0 (`D2 − A = +34.12 pp`, one-sided exact `p = 0.031`) | [`joint_results.csv`](joint_results.csv), [`tools/joint_results.py`](../tools/joint_results.py) |
 | **W5** | Information ablation (`A → R → E → S`) on 6 rigged humans | 6 assets × 2 sizes (78 eligible C2–C8 cases; GPT text) | Does giving the predictor the full rules (`R`), measurements (`E`) or sim loop (`S`) close `D2 − A`? | **Gap closed:** `A 48/78 → R 74/78 → E 78/78 = D2 = S` (0 sim-loop violations); common-range rescore cuts `E − A` `+39.0 → +2.6 pp` | [`joint_results.csv`](joint_results.csv), [`tools/joint_results.py`](../tools/joint_results.py) |
@@ -38,7 +38,7 @@ Four diagnostic checks audited the `v0.1-frozen` conclusions on the unchanged si
 
 ---
 
-## W2A · Six-wheel rover transfer across eight courses
+## W2A · Six-wheel rover transfer: one nominal and seven modified courses
 
 To test whether settings tuned for the v2 course generalize, W2A ran **720 arm-cases** (90 arm-size configurations × 8 obstacle courses × 3 timesteps = **2,160 MuJoCo simulations**) using the exact v0.1 rover XML and dynamics (verified to `1e-9` on 320 metric leaves). Courses ranged from nominal (`C1`) through +10% speed (`C2`), +20% payload (`C3`), tighter log spacing (`C4`), combined boundaries (`C5–C6`), half-staggered bars (`C7`), and irregular bars (`C8`), adding two new checks: achieved/commanded speed `≥ 0.85` and payload acceleration.
 
@@ -66,9 +66,9 @@ Before expanding to unseen assets, W2B built synthetic known-answer fixtures acr
 
 ---
 
-## W2H · Pre-registered helicopter blind test
+## W2H · Prespecified helicopter blind test
 
-After W1 showed the helicopter had been excluded by the v3 half-step resolution rule rather than physical infeasibility, W2H ran a pre-registered blind test (`14 m` full size and `0.30 m` tabletop) across **42 fresh predictions** (18 Gemini 4 Hydrogen with 4 views, 18 GPT-6.3 Astra text-only, 6 Claude Opus 5.5 with 4 views) plus **2 derived** runs, judged by the v4 three-level band rule (`dt`, `dt/2`, `dt/4`) with the old v3 half-step rule recorded alongside.
+After W1 showed the helicopter had been excluded by the v3 half-step resolution rule rather than physical infeasibility, W2H ran a prespecified blind test (`14 m` full size and `0.30 m` tabletop) across **42 fresh predictions** (18 Gemini 4 Hydrogen with 4 views, 18 GPT-6.3 Astra text-only, 6 Claude Opus 5.5 with 4 views) plus **2 derived** runs, judged by the v4 three-level band rule (`dt`, `dt/2`, `dt/4`) with the old v3 half-step rule recorded alongside.
 
 | Condition | Total | v4 pass | v4 fail | v4 inconclusive | v3 inconclusive (old rule) | Primary failure mode (v4) |
 |---|---:|---:|---:|---:|---:|---|
@@ -89,7 +89,7 @@ W2C tested three distinct found hero assets across three mechanism families—**
 
 | Study & asset (family) | `D` | `B` | Gemini `A` | GPT `A` | Plain `G` (Gem, GPT) | Withheld `W` (Gem, GPT) |
 |---|---|---|---|---|---|---|
-| **W2C** `ai_apc_ugv` (wheeled, 6 registered tests) | `0F / 0F` | `2F / 2F` | `0F / 0F` | `0F / 0F` | `0F, 0F / 0F, 1F` | `0F, 0F / 0F, 0F` |
+| **W2C** `ai_apc_ugv` (wheeled, 6 prespecified tests) | `0F / 0F` | `2F / 2F` | `0F / 0F` | `0F / 0F` | `0F, 0F / 0F, 1F` | `0F, 0F / 0F, 0F` |
 | **W2C** `ai_apc_ugv` (4 v2 tests, secondary) | `0F / 0F` | `3F / 3F` | `7P / 7P` | `7P / 7P` | `0F, 0F / 0F, 1F` | `0F, 0F / 0F, 0F` |
 | **W2C** `ai_loader_crane` (articulated arm) | `7P / 7P` | `7P / 7P` | `5P / 7P` | `6P / 7P` | `0F, 0F / 0F, 0F` | `0F, 0F / 0F, 0F` |
 | **W2C** `ai_biped_enforcer` (legs) | `4P / 4P` | `4P / 4P` | `6P / 0F` | `5P / 2F` | `0F, 0F / 0F, 0F` | `0F, 0F / 0F, 0F` |
@@ -97,7 +97,7 @@ W2C tested three distinct found hero assets across three mechanism families—**
 | **W3** `clockwork_guardian` (legs, `4.0 m`) | `0F / 0F` | `0F / 0F` | `2F / 0F` | `0F / 0F` | `0F, 0F / 0F, 0F` | `0F, 0F / 0F, 0F` |
 
 **What W2C and W3 exposed:**
-1. **Unstated tests distort `D − A`.** In W2C, `D − W` averaged `+0.54` (biped `+0.63`, loader `+1.00`, APC `0`), whereas `D − A` averaged `+0.08` on registered tests and dropped to **`−0.39`** when evaluated only on requirements actually stated in the informed brief (APC speed/payload and biped torque caps had been omitted from `A`).
+1. **Unstated tests distort `D − A`.** In W2C, `D − W` averaged `+0.54` (biped `+0.63`, loader `+1.00`, APC `0`), whereas `D − A` averaged `+0.08` on all prespecified tests and dropped to **`−0.39`** when evaluated only on requirements actually stated in the informed brief (APC speed/payload and biped torque caps had been omitted from `A`).
 2. **Scale consistency of `D`.** Across all five machines, `D` produced identical verdicts at full and `0.30 m` tabletop sizes by Froude scaling, whereas informed biped predictions lost cases at tabletop scale (`6P, 5P → 0F, 2F` on Enforcer; `6P → 0F` on `alien_humanoid`).
 3. **Why static biped gains (`D1`) collapsed in W3.** The W2C biped `D − W` gap did not replicate (`+0.125` on `alien_humanoid`, `0` on `clockwork_guardian`). `D1` passed every geometric check (`32/32`) while `W` and `G` failed `L1` collisions (`0/128`), but `D1`'s static hip gain on the `4.0 m` guardian (`kp_hip = 344 N·m/rad`) sat below the trunk's per-hip gravity stiffness (`m·g·h / 2 ≈ 495 N·m/rad`), causing a `50.9°` collapse. A development mechanism probe confirmed stiffness was short at both hip and knee (`k×10` passed every dev case), motivating simulation-calibrated `D2` in W4.
 4. **Brief-rounding and mass-ratio effects in W3.** Stating crouch targets in whole degrees (`38°` for `38.1°`) caused literal `gpt:A` answers to fail `L3` by `0.1°`; meanwhile, `149` of `150` failing predictor `L4` rows were torque-cap violations strongly sorted by predicted-to-chassis mass ratio (`≥ 2.5×` failed nearly every case). Data: [`docs/pilot_families.csv`](pilot_families.csv).
@@ -110,7 +110,7 @@ To separate **geometry**, **explicit requirements**, and **simulation calibratio
 
 - **W4 (5 qualifying designs of 19: `N01_pale_alien`, `N02A_city_man`, `N04_police_officer`, `U03_galley_oarsman`, `act_smuggler`; 64 eligible `C2–C8` cases):**
   - `D2` kept `D1`'s collision-free ranges and masses and selected a single stiffness multiplier `λ` (`15–30`) by simulating unloaded stance and crouch.
-  - Registered primary `H4.1 (D2 − W)` = **`+98.3 pp`** (`5/0/0`, one-sided exact Wilcoxon `p = 0.031`); `H4.2 (D2 − A)` = **`+34.12 pp`** (`5/0/0`, `p = 0.031`, `D2 63/64` vs `K10 59/64`, Gemini `A 42/64`, GPT `A 40/64`, `D1 0/64`, `W 0/64`).
+  - Prespecified primary `H4.1 (D2 − W)` = **`+98.3 pp`** (`5/0/0`, one-sided exact Wilcoxon `p = 0.031`); `H4.2 (D2 − A)` = **`+34.12 pp`** (`5/0/0`, `p = 0.031`, `D2 63/64` vs `K10 59/64`, Gemini `A 42/64`, GPT `A 40/64`, `D1 0/64`, `W 0/64`).
 - **W5 (6 designs — added `EG12_power`; 78 eligible `C2–C8` cases, 90 `C1–C8`; GPT text stage):**
   - Progressive arms: `A` (W4 nominal brief) → `R` (+ full tests & case families) → `E` (+ measured masses & collision-free ranges) → `S` (`E` + up to 6 rounds of a simulator feedback loop).
   - **Result (`C2–C8`):** `A 48/78` → `R 74/78` (`+33.8 pp`, `p = 0.031`) → **`E 78/78` = `D2 78/78` = `S 78/78`** (`D2 − E = 0`, gap closed). Across all 12 `S` cells, every one of the 23 tested candidates satisfied every limit on the first check (0 violations reported).
@@ -147,7 +147,7 @@ Full per-case data and recount script: [`docs/bipeds.csv`](bipeds.csv), [`tools/
 ## W8 & W9 · Garment-aware intake, out-of-pool ceiling (`ZU14c`), `S1st`, and proxy-mass audit
 
 - **W8 — Garment-aware skin-weight intake (7 rejected clothed humans, split 3 dev / 4 held-out):** Assigning vertices to legs only when leg skin weight `≥ 0.8` cleared knee-level garment bridges on **6 of 7** characters (`5 of 7` passed `Q3`), but **0 of 7 qualified** overall because clothing still failed whole-mesh fill (`Q5`, 5 of 7) and inflated thigh capsules (`Q6`). Crucially, the post-run audit caught a **frame-centering bug** in `Q3` (the separation zone was centered at `y = 0` rather than the rig's hip midline): fixing the zone center admitted **`ZU14_zombie_astronaut`** (1.80 m, `142.9 kg` clothed proxy) without altering any W7 asset.
-- **W9 — Out-of-pool replication on `ZU14c` (22 feasible `C2–C12` cells):** `D2`, `D3`, `K10`, `GPT E`, and `GPT R` all passed **22/22** feasible cells (`0` misses across every reading; `A` missed `4` static cells). By the pre-registered ceiling rule, `ZU14c` carries no discriminating signal on W7's contrast—confirming that future studies must calibrate task difficulty on development sets so designs avoid ceiling effects.
+- **W9 — Out-of-pool replication on `ZU14c` (22 feasible `C2–C12` cells):** `D2`, `D3`, `K10`, `GPT E`, and `GPT R` all passed **22/22** feasible cells (`0` misses across every reading; `A` missed `4` static cells). By the prespecified ceiling rule, `ZU14c` carries no discriminating signal on W7's contrast—confirming that future studies must calibrate task difficulty on development sets so designs avoid ceiling effects.
 - **W9 — `S1st` ("statics-first") objective:** Selecting the smallest `D3`-ladder rung satisfying all static corners produced identical picks to `D2` on `ZU14c` (`λ = 3`) and retrospectively matched `D2` across W7's nine designs (**6 misses** vs `D3`'s 10; better than `D2` on `N02A`, worse on `U03` tabletop).
 - **W9 — Proxy-mass bias audit:** Comparing proxy segment masses against the mesh's own below-hip fill revealed that capsule end-caps and oversized foot boxes made each proxy leg **`1.39–1.70×` heavier** than the mesh fill on 6 of 9 designs—whereas `GPT A`'s human-like mass splits tracked the mesh proportions more closely than the proxy chassis did.
 
@@ -155,7 +155,7 @@ Full per-case data and recount script: [`docs/bipeds.csv`](bipeds.csv), [`tools/
 
 ## Reproduce offline recounts
 
-All archived W1–W9 summary tables shipped in `docs/` can be verified offline with no external assets or API keys:
+The following recounts and checks run offline, with no external assets or API keys. W2B and W8 are reported as summaries only.
 
 ```sh
 python tools/study_v4_recount.py   # W2H helicopter blind (44), W2A rover transfer (720), W2C & W3 pilots (640)

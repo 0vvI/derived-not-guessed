@@ -53,7 +53,7 @@ These exploratory studies use one mesh per machine. We revised the tests after s
 
 | Version | Status | Result |
 |---|---|---|
-| **v1** | pre-registered | **The frozen tests as written could not answer the question:** on each machine, every parameter set failed one test, the derived one included. Under the ¾ dog crouch the code actually ran (D-7) the dog separated: derived 2/2, predictions 10/28. Totals: derived 2/6, predictions 10/84. |
+| **v1** | prespecified | **The frozen tests as written could not answer the question:** on each machine, every parameter set failed one test, the derived one included. Under the ¾ dog crouch the code actually ran (D-7) the dog separated: derived 2/2, predictions 10/28. Totals: derived 2/6, predictions 10/84. |
 | **v2** | repaired after the v1 results were seen (post-hoc) | Derived **6/6**, guessed (W) **5/42**. Exploratory, on the v1 answers: plain 18/42, informed 37/42 plus 1 inconclusive. |
 | **v3** | blind, frozen before measurement | Halted before any prediction. Under the frozen drop test the derived arm was inconclusive in all 4 cells (it never settled within 3 τ at either time step), and almost no setting of a parameter grid could pass it. |
 | **v3b** | one change to the drop test; post-hoc with respect to the v3 derived results, blind to every prediction | **Bomber:** W 1/14, plain 13/14 (+1 inconclusive), informed 10/14 (+4 inconclusive), derived 2/2. The helicopter passed 0 of 20 settings in the existence gate and was dropped. The bomber's centre of mass was moved forward (V3-D1, below). |
@@ -172,17 +172,18 @@ python tools/rover_swaps.py --rerun # replay the exploratory rover substitutions
 
 **Not reproducible from this repository:**
 - The hero meshes and the design pictures are not included, so the geometry measurement and the dog's contact sweep
-  cannot be rerun from scratch. Archived picture prompts preserve the original local image paths for hash
-  verification. Replay uses saved answers and never reads these paths.
+  cannot be rerun from scratch. Before publication, the local folder path was removed from 30 archived
+  picture prompts, which are checked against new hashes ([DEVIATIONS](DEVIATIONS.md)). Replay uses saved answers and never reads these paths.
 - Their outputs ship (`study/measure/geom.json`, `study/v3/measure/geom_v3.json`, `study/results/dog_contact*.npz`),
   so the v2 and v3b scoring runs without the original assets. Re-rendering the clips requires additional assets.
-- The biped studies include [joint results](joint_results.csv) and [shove outcomes](bipeds.csv) for recounting. Their simulation pipeline
-  and raw model calls are outside this release.
+- The biped studies include [joint results](joint_results.csv) and [shove outcomes](bipeds.csv) for recounting. So do the
+  changed rover courses, the blind helicopter test and the found-model pilots ([STUDY_V4](STUDY_V4.md)). The simulation
+  pipelines and raw model calls of all these later studies are outside this release.
 
 ## Repository layout
 
 ```
-study/              the code and data exactly as run (layout kept so paths resolve)
+study/              the code and data as run, minus a local path in 30 prompts (layout kept so paths resolve)
   prereg*.json      pre-registrations; FROZEN*.sha256 = their hashes
   predict/          prompts (cells/, cells_w/) and raw answers (raw/)
   results/          scores, tables, attribution and mass checks
@@ -204,7 +205,7 @@ tools/              hash check, rescoring, collision and timestep checks, biped 
 - **Moved centre of mass (V3-D1).** At uniform density the bomber's centre of mass fell behind its main wheels. Its
   results use a centre of mass moved forward so the nose gear carries 10% of the weight.
 - **Tests revised.** The v2 tests and the v3b drop test were written after earlier results were seen. The
-  pre-registered v3 analysis has no machine left after the v3b gate.
+  prespecified v3 analysis has no machine left after the v3b gate.
 
 ## How this was built
 
@@ -214,5 +215,5 @@ that recomputed the tables from the score files; that is an internal check, not 
 
 ## Licence
 
-Code: MIT ([LICENSE](../LICENSE)). This README, the text in `docs/`, the figures and the media: CC BY 4.0
+Code: MIT ([LICENSE](../LICENSE)). The README, the text in `docs/`, the figures and the media: CC BY 4.0
 ([LICENSE-docs](../LICENSE-docs)).
