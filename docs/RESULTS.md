@@ -202,15 +202,16 @@ scaled to the answer's own total mass, and reruns. The v1 swap analysis named in
 this v2 version replaces it.
 
 - **Fighter (12 failing):**
-  - The nose strut bottoms at 1.1–2.0× its declared travel. Nine also keep bouncing for 3.1–3.8 τ (F3); three fail
-    F2 only.
+  - The nose strut bottoms at 1.1–2.0× its declared travel. Nine also keep bouncing for 3.1–3.8 τ at the base
+    time step (F3; one of them settles in time at half the step); three fail F2 only.
   - The agents declare 27–82% of the visible stroke and choose ζ 0.35–0.7. The two passing answers have ζ 0.5 and
     0.7; the derived v2 rule uses 1.0.
   - Their nose load shares (12–20%) are close to the derived 19%, so a misread load split is not the cause.
   - Swapping in the derived damping alone fixes 6 of 12. No single swap fixes the other 6.
 - **Rover (11 failing):**
-  - Ten trigger the stop-strike criterion on the logs (R3); nine of them exceed their nominal bump travel. Their declared bump is 55–98% of the clearance, and their springs
-    are softer per kilogram than the derived ones.
+  - Ten trigger the stop-strike criterion on the logs (R3); nine of them exceed their nominal bump travel. Nine declare a
+    bump of 55–98% of the clearance; the tenth, Gemini tabletop s3, declares up to 109%. Their springs are softer per
+    kilogram than the derived ones, except one rear axle (GPT full s3, 4% stiffer).
   - Single swaps fix: mass 9, springs 5, travel 3, damping 3. The mass swap fixes because it stiffens the springs
     relative to the load; it is not evidence of a wrong mass.
   - One (Opus tabletop) passes R3 but fails R0: its tyres would enter the body.
