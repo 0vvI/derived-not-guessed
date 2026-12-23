@@ -140,10 +140,11 @@ The v2 and v3b scores below remain reproducible. The follow-up narrows their int
   leg at a time, as that check scores it. The counts are those of the original tests, before the paired-leg and timestep
   checks.
 - [`media/fighter_lift_artefact.mp4`](../media/fighter_lift_artefact.mp4): one fighter answer under the two drop tests.
-- The clips are MuJoCo proxy runs baked onto the hero models in Blender 5.0 (EEVEE). The rover and dog clips show
+- The rover and fighter clips are MuJoCo proxy runs baked onto the hero models in Blender 5.0 (EEVEE). The dog clip moves
+  a simplified hero model through the tested angles and is drawn with MuJoCo's own renderer. The rover and dog clips show
   the derived machine beside the median failing answer, not the worst.
-- The surroundings are photographed HDRIs, textures and props from Poly Haven (CC0), placed for the camera; they are
-  set dressing only and play no part in the simulation. The demo illustrates the simulated motion.
+- In the rover and fighter clips, the surroundings are photographed HDRIs, textures and props from Poly Haven (CC0),
+  placed for the camera; they are set dressing only and play no part in the simulation. The demo illustrates the simulated motion.
 
 ## Reproduce
 
